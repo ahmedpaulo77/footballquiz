@@ -1851,6 +1851,200 @@
           "en": "I scored the goal that won my club the league after years of waiting — their first English league title under its modern name."
         }
       ]
+    },
+    {
+      "id": "lamela",
+      "answer": {
+        "ar": "إريك لاميلا",
+        "en": "Erik Lamela"
+      },
+      "clues": [
+        {
+          "ar": "لعبت في ثلاثة من الدوريات الخمسة الكبرى: إيطاليا وإنجلترا وإسبانيا.",
+          "en": "I played in three of Europe's top five leagues: Italy, England and Spain."
+        },
+        {
+          "ar": "لعبت مع باولينيو، وراكيتيتش، وبويان، وبيانيتش، وجو هارت، وبيل، ومارسيال، وأورتيغا.",
+          "en": "I played alongside Paulinho, Rakitić, Bojan, Pjanić, Joe Hart, Bale, Martial and Ortega."
+        },
+        {
+          "ar": "كسبت الدوري الأوروبي مرة واحدة (2023)، وكنت وصيف البطولة القارية مع منتخبي مرتين في سنتين متتاليتين.",
+          "en": "I won the Europa League once (2023) and finished runner-up in the continental championship with my national team twice in consecutive years."
+        },
+        {
+          "ar": "أنا صاحب هدف بوشكاش 2021.",
+          "en": "I won the 2021 Puskás Award."
+        },
+        {
+          "ar": "أفضل موسم تهديفي ليا كان مع روما، وسجلت 15 هدف في الدوري.",
+          "en": "My best scoring season was with Roma, where I scored 15 league goals."
+        },
+        {
+          "ar": "سجلت هدفين في مرمى مصر في كأس العالم للشباب 2011، وكنت سبب خروجهم من البطولة.",
+          "en": "I scored twice against Egypt at the 2011 U-20 World Cup and was the reason they went out."
+        }
+      ]
+    },
+    {
+      "id": "iturbe",
+      "answer": {
+        "ar": "خوان إيتوربي",
+        "en": "Juan Iturbe"
+      },
+      "clues": [
+        {
+          "ar": "لعبت في دوري إيطاليا وإنجلترا والبرازيل والبرتغال والمكسيك والأرجنتين، وكذلك دوري بلدي في باراغواي.",
+          "en": "I played in Italy, England, Brazil, Portugal, Mexico, Argentina and my home league in Paraguay."
+        },
+        {
+          "ar": "لعبت كوبا أمريكا مرتين بس: 2016 و2019.",
+          "en": "I played the Copa América only twice: 2016 and 2019."
+        },
+        {
+          "ar": "لعبت مع منتخب الأرجنتين تحت 20 سنة في كأس العالم 2011، وكنت سبب الفوز بعد ما حصلت على ركلة جزاء.",
+          "en": "I played for Argentina's U-20 side at the 2011 World Cup and was the reason we won after I won a penalty."
+        },
+        {
+          "ar": "لعبت مع آدم سميث، وجوشوا كينج، ولويس سواريز، ولوكا توني، وتوتي، ولانزيني، وهالك.",
+          "en": "I played alongside Adam Smith, Joshua King, Luis Suárez, Luca Toni, Totti, Lanzini and Hulk."
+        },
+        {
+          "ar": "أفضل موسم ليا كان 2013-14 مع هيلاس فيرونا، سجلت 8 أهداف، وبسبب كده رحت روما بس ما نجحتش، وطلعت إعارة لبورنموث لعبت ماتشين بس في الدوري.",
+          "en": "My best season was 2013-14 at Hellas Verona, where I scored eight goals — that took me to Roma, where it didn't work out, and I went on loan to Bournemouth and played only two league games."
+        },
+        {
+          "ar": "أنا من باراغواي، وما شاركتش في أي بطولة كبرى في مسيرتي رغم إن كان فيه رهان كبير عليّا من أيام بورتو.",
+          "en": "I'm Paraguayan, and I never played in a major tournament despite the big bet placed on me back in my Porto days."
+        }
+      ]
+    },
+    {
+      "id": "butland",
+      "answer": {
+        "ar": "جاك بوتلاند",
+        "en": "Jack Butland"
+      },
+      "clues": [
+        {
+          "ar": "لعبت طول مسيرتي في دوري بلدي، ما عدا 3 سنين في اسكتلندا.",
+          "en": "I spent my whole career in my own country's league, apart from three years in Scotland."
+        },
+        {
+          "ar": "لعبت مع كلاين، وساكو، وإيزي، وشاكيري، وكراوتش، وخيسي، ومحمد بلومي، وهليب، وراشفورد، ولاندسترام.",
+          "en": "I played alongside Clyne, Sakho, Eze, Shaqiri, Crouch, Jesé, Mohamed Belloumi, Hleb, Rashford and Lundstram."
+        },
+        {
+          "ar": "كنت في قائمة منتخبي في بطولة قارية وكأس عالم، وما لعبتش في أي منهما، ولعبت أولمبياد 2012.",
+          "en": "I was in my national squad for a continental tournament and a World Cup but played in neither, and I played at the 2012 Olympics."
+        },
+        {
+          "ar": "كسبت جايزة أفضل لاعب في ستوك سيتي مرتين، ومع رينجرز مرة.",
+          "en": "I was named Player of the Year at Stoke City twice and at Rangers once."
+        },
+        {
+          "ar": "كنت وصيف كأس إنجلترا 2022-23 مع مانشستر يونايتد.",
+          "en": "I was an FA Cup runner-up in 2022-23 with Manchester United."
+        }
+      ]
+    },
+    {
+      "id": "sanogo",
+      "answer": {
+        "ar": "يحيى سانوغو",
+        "en": "Yaya Sanogo"
+      },
+      "clues": [
+        {
+          "ar": "لعبت في دوريين بس من الخمسة الكبار: إنجلترا وفرنسا.",
+          "en": "I played in only two of Europe's top five leagues: England and France."
+        },
+        {
+          "ar": "ما كسبتش في حياتي غير كأس إنجلترا مرة، والسوبر، وكأس العالم للشباب.",
+          "en": "In my whole career I won only the FA Cup once, a super cup and the U-20 World Cup."
+        },
+        {
+          "ar": "لعبت مع ويلي بولي، وهالر، وألاين تراوري، وجنابري، وجيرو، وإيميليانو مارتينيز، وبولاسي، وميليك، وأندريه أونانا، وإبراهيم سانغاريه.",
+          "en": "I played alongside Willy Boly, Haller, Alain Traoré, Gnabry, Giroud, Emiliano Martínez, Bolasie, Milik, André Onana and Ibrahim Sangaré."
+        },
+        {
+          "ar": "سجلت هدف واحد بس في مسيرتي مع أرسنال، وكان في دوري أبطال أوروبا أمام بوروسيا دورتموند.",
+          "en": "I scored only one goal in my Arsenal career, and it came in the Champions League against Borussia Dortmund."
+        },
+        {
+          "ar": "أول مباراة ليا مع أرسنال كانت ودية، وقدرت أسجل هاتريك.",
+          "en": "My first match for Arsenal was a friendly, and I managed to score a hat-trick."
+        },
+        {
+          "ar": "جنسيتي التانية كوت ديفوار.",
+          "en": "My second nationality is Ivory Coast."
+        }
+      ]
+    },
+    {
+      "id": "digne",
+      "answer": {
+        "ar": "لوكاس ديني",
+        "en": "Lucas Digne"
+      },
+      "clues": [
+        {
+          "ar": "لعبت في 4 من الدوريات الخمسة الكبرى (ما عدا ألمانيا)، ودي كل الدوريات اللي لعبت فيها.",
+          "en": "I played in four of Europe's top five leagues (all but Germany), and those are the only leagues I played in."
+        },
+        {
+          "ar": "لعبت مع فابيان رويز، وكفاراتسخيليا، ولافيتزي، وآشلي يونج، وكوتينيو، وفيران توريس، وإدريسا غاي، ولوكمان، وراشفورد، وميسي، وصلاح، وواتكينز، وهازارد، وباييت.",
+          "en": "I played alongside Fabián Ruiz, Kvaratskhelia, Lavezzi, Ashley Young, Coutinho, Ferran Torres, Idrissa Gueye, Lookman, Rashford, Messi, Salah, Watkins, Hazard and Payet."
+        },
+        {
+          "ar": "كسبت الدوري الفرنسي 3 مرات، والإسباني مرة، والدوري الأوروبي مرة.",
+          "en": "I won the French league three times, the Spanish league once and the Europa League once."
+        },
+        {
+          "ar": "خسرت نهائي دوري الأمم مرة، وكسبت كأس العالم للشباب مرة (2013).",
+          "en": "I lost the Nations League final once and won the U-20 World Cup once (2013)."
+        },
+        {
+          "ar": "كسبت جايزة أفضل لاعب في فريقي موسم 2018-19 بالمشاركة مع إدريسا غاي.",
+          "en": "I was my club's Player of the Year in 2018-19, sharing it with Idrissa Gueye."
+        },
+        {
+          "ar": "الفريق المشترك بيني وبين إدريسا غاي 4: باريس سان جيرمان، وليل، وأستون فيلا، وإيفرتون.",
+          "en": "Idrissa Gueye and I shared four clubs: PSG, Lille, Aston Villa and Everton."
+        }
+      ]
+    },
+    {
+      "id": "sabaly",
+      "answer": {
+        "ar": "يوسوف صبالي",
+        "en": "Youssouf Sabaly"
+      },
+      "clues": [
+        {
+          "ar": "أنا لعبت في دوريين بس من الخمسة (فرنسا وإسبانيا)، ولعبت في الدوري القطري.",
+          "en": "I played in only two of the top five leagues (France and Spain), and I also played in Qatar."
+        },
+        {
+          "ar": "بدايتي مع ناشئين باريس سان جيرمان، ولعبت لكل فئات منتخب فرنسا، لكني مثلت منتخب تاني في الكبار.",
+          "en": "I came through PSG's youth ranks and played for every France youth level, but I represented another country at senior level."
+        },
+        {
+          "ar": "لعبت مع فيراتي في فريقين، وأنتوني، وأيوزي بيريز، وبوبكر سوماري، ومالكوم، ومارتن برايثوايت، وإيسكو.",
+          "en": "I played alongside Verratti at two clubs, plus Antony, Ayoze Pérez, Boubakary Soumaré, Malcom, Martin Braithwaite and Isco."
+        },
+        {
+          "ar": "لعبت مع منتخب بلدي كأس عالم مرتين وبطولة قارية مرتين، وكنت وصيف في واحدة منهم.",
+          "en": "I played two World Cups and two continental tournaments for my country and finished runner-up in one of them."
+        },
+        {
+          "ar": "كنت في فريق البطولة القارية 2019، وفي فريق الكونفرنس 2024-25، والاتنين كنت وصيف فيهم.",
+          "en": "I was in the Team of the Tournament at the 2019 AFCON and in the Conference League Team of the Season 2024-25 — and I was runner-up in both."
+        },
+        {
+          "ar": "لعبت كأس أمم أفريقيا 2019 و2023 وما كسبتهاش، بس منتخبي كسب 2021 و2025.",
+          "en": "I played the 2019 and 2023 Africa Cup of Nations without winning it, but my country won it in 2021 and 2025."
+        }
+      ]
     }
   ]
 }

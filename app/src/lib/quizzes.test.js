@@ -77,8 +77,8 @@ describe('لعبة «من أنا؟»', () => {
 
   it('فيها الـ٥٢ لاعب بتوع ملف Clues', () => {
     expect(arQuiz.kind).toBe('clues');
-    expect(arQuiz.questions).toHaveLength(52);
-    expect(enQuiz.questions).toHaveLength(52);
+    expect(arQuiz.questions).toHaveLength(58);
+    expect(enQuiz.questions).toHaveLength(58);
   });
 
   it('كل لاعب عنده من ٥ لـ٩ تلميحات', () => {
