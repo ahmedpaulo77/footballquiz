@@ -1,0 +1,1 @@
+import{c as e,j as t,r as o}from"./styles-BHTpZkXS.js";import{A as r}from"./App-DXdLlUlI.js";e.createRoot(document.getElementById("root")).render(t.jsx(o.StrictMode,{children:t.jsx(r,{initialQuizId:"one-question"})}));
