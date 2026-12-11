@@ -6112,6 +6112,6434 @@
       ],
       "known": 30,
       "gulf": false
+    },
+    {
+      "id": "mikel-john-obi",
+      "answer": "Mikel John Obi",
+      "clubs": [
+        "Lyn",
+        "Chelsea",
+        "Tianjin TEDA",
+        "Middlesbrough",
+        "Trabzonspor",
+        "Stoke City",
+        "Kuwait SC"
+      ],
+      "known": 29
+    },
+    {
+      "id": "renato-santos",
+      "answer": "Renato Santos",
+      "clubs": [
+        "Guarani",
+        "Santos",
+        "Sevilla",
+        "Botafogo",
+        "Santos"
+      ],
+      "known": 95
+    },
+    {
+      "id": "tony-popovic",
+      "answer": "Tony Popovic",
+      "clubs": [
+        "Sydney United",
+        "Sanfrecce Hiroshima",
+        "Crystal Palace",
+        "Al Arabi",
+        "Sydney FC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "faustino-asprilla",
+      "answer": "Faustino Asprilla",
+      "clubs": [
+        "Cúcuta Deportivo",
+        "Atlético Nacional",
+        "Parma",
+        "Newcastle United",
+        "Parma",
+        "Palmeiras",
+        "Fluminense",
+        "Atlante",
+        "Atlético Nacional",
+        "Universidad de Chile",
+        "Estudiantes La Plata",
+        "Cortuluá"
+      ],
+      "known": 50
+    },
+    {
+      "id": "thomas-helveg",
+      "answer": "Thomas Helveg",
+      "clubs": [
+        "Odense",
+        "Udinese",
+        "AC Milan",
+        "Inter Milan",
+        "Norwich City",
+        "Borussia Mönchengladbach",
+        "Odense"
+      ],
+      "known": 50
+    },
+    {
+      "id": "tamer-abdul-hamid",
+      "answer": "Tamer Abdul Hamid",
+      "clubs": [
+        "Mansoura",
+        "Zamalek"
+      ],
+      "known": 50
+    },
+    {
+      "id": "khaled-el-ghandour",
+      "answer": "Khaled El-Ghandour",
+      "clubs": [
+        "Zamalek",
+        "Kazma",
+        "Zamalek",
+        "Tersana"
+      ],
+      "known": 50
+    },
+    {
+      "id": "haytham-farouk",
+      "answer": "Haytham Farouk",
+      "clubs": [
+        "Olympic Club",
+        "Feyenoord",
+        "Helsingborgs IF",
+        "KV Oostende",
+        "Zamalek",
+        "Ismaily",
+        "El-Tersana",
+        "Al Masry"
+      ],
+      "known": 50
+    },
+    {
+      "id": "mohamed-salah-abo-greisha",
+      "answer": "Mohamed Salah Abo Greisha",
+      "clubs": [
+        "Ismaily",
+        "Haras El Hodoud",
+        "Ismaily",
+        "Al Tadhamon",
+        "Ismaily"
+      ],
+      "known": 50
+    },
+    {
+      "id": "demetrio-albertini",
+      "answer": "Demetrio Albertini",
+      "clubs": [
+        "AC Milan",
+        "Calcio Padova",
+        "Atlético Madrid",
+        "Lazio",
+        "Atalanta",
+        "Barcelona"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "dino-baggio",
+      "answer": "Dino Baggio",
+      "clubs": [
+        "Torino",
+        "Inter Milan",
+        "Juventus",
+        "Parma",
+        "Lazio",
+        "Blackburn Rovers",
+        "Ancona"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "angelo-peruzzi",
+      "answer": "Angelo Peruzzi",
+      "clubs": [
+        "Roma",
+        "Hellas Verona",
+        "Juventus",
+        "Inter Milan",
+        "Lazio"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "lee-woon-jae",
+      "answer": "Lee Woon-jae",
+      "clubs": [
+        "Suwon Samsung Bluewings",
+        "Sangmu",
+        "Jeonnam Dragons"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "noureddine-naybet",
+      "answer": "Noureddine Naybet",
+      "clubs": [
+        "Wydad Casablanca",
+        "FC Nantes",
+        "Sporting CP",
+        "Deportivo La Coruña",
+        "Tottenham Hotspur"
+      ],
+      "known": 50
+    },
+    {
+      "id": "youssef-chippo",
+      "answer": "Youssef Chippo",
+      "clubs": [
+        "KAC Kénitra",
+        "Al Hilal",
+        "Al Arabi",
+        "Porto",
+        "Coventry City",
+        "Al Sadd",
+        "Al-Wakrah"
+      ],
+      "known": 50
+    },
+    {
+      "id": "santiago-canizares",
+      "answer": "Santiago Cañizares",
+      "clubs": [
+        "Real Madrid",
+        "Elche",
+        "Mérida",
+        "Celta Vigo",
+        "Real Madrid",
+        "Valencia"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "brad-friedel",
+      "answer": "Brad Friedel",
+      "clubs": [
+        "Brøndby",
+        "Galatasaray",
+        "Columbus Crew",
+        "Liverpool",
+        "Blackburn Rovers",
+        "Aston Villa",
+        "Tottenham Hotspur"
+      ],
+      "known": 50
+    },
+    {
+      "id": "roberto-ayala",
+      "answer": "Roberto Ayala",
+      "clubs": [
+        "Ferro Carril Oeste",
+        "River Plate",
+        "Napoli",
+        "AC Milan",
+        "Valencia",
+        "Villarreal",
+        "Real Zaragoza",
+        "Racing Club"
+      ],
+      "known": 50
+    },
+    {
+      "id": "javier-zanetti",
+      "answer": "Javier Zanetti",
+      "clubs": [
+        "Talleres",
+        "Banfield",
+        "Inter Milan"
+      ],
+      "known": 50
+    },
+    {
+      "id": "matias-almeyda",
+      "answer": "Matías Almeyda",
+      "clubs": [
+        "River Plate",
+        "Sevilla",
+        "Lazio",
+        "Parma",
+        "Inter Milan",
+        "Brescia",
+        "Quilmes",
+        "Lyn",
+        "Fénix",
+        "River Plate"
+      ],
+      "known": 50
+    },
+    {
+      "id": "claudio-lopez",
+      "answer": "Claudio López",
+      "clubs": [
+        "Racing Club",
+        "Valencia",
+        "Lazio",
+        "Club América",
+        "Kansas City Wizards",
+        "Colorado Rapids"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ariel-ortega",
+      "answer": "Ariel Ortega",
+      "clubs": [
+        "River Plate",
+        "Valencia",
+        "Sampdoria",
+        "Parma",
+        "River Plate",
+        "Fenerbahçe",
+        "Newell's Old Boys",
+        "River Plate",
+        "Independiente Rivadavia",
+        "All Boys",
+        "Defensores de Belgrano"
+      ],
+      "known": 50,
+      "loans": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "chokri-el-ouaer",
+      "answer": "Chokri El Ouaer",
+      "clubs": [
+        "Espérance de Tunis",
+        "Genoa",
+        "Espérance de Tunis"
+      ],
+      "known": 50
+    },
+    {
+      "id": "kaies-ghodhbane",
+      "answer": "Kaies Ghodhbane",
+      "clubs": [
+        "Étoile du Sahel",
+        "Bani Yas",
+        "Diyarbakırspor",
+        "Samsunspor",
+        "Konyaspor",
+        "Étoile du Sahel"
+      ],
+      "known": 50
+    },
+    {
+      "id": "zoubair-baya",
+      "answer": "Zoubair Baya",
+      "clubs": [
+        "Étoile du Sahel",
+        "SC Freiburg",
+        "Beşiktaş",
+        "Étoile du Sahel",
+        "CS M'saken"
+      ],
+      "known": 50
+    },
+    {
+      "id": "khaled-badra",
+      "answer": "Khaled Badra",
+      "clubs": [
+        "JS Kairouan",
+        "Espérance de Tunis",
+        "Denizlispor",
+        "Genoa",
+        "Al-Ahli",
+        "Espérance de Tunis",
+        "Al-Ahli"
+      ],
+      "known": 50
+    },
+    {
+      "id": "maher-kanzari",
+      "answer": "Maher Kanzari",
+      "clubs": [
+        "Stade Tunisien",
+        "Espérance de Tunis",
+        "Al Ahli Saudi",
+        "Al Nasr (Dubai)",
+        "Dubai CSC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "riadh-bouazizi",
+      "answer": "Riadh Bouazizi",
+      "clubs": [
+        "Étoile du Sahel",
+        "Bursaspor",
+        "Gaziantepspor",
+        "Kayseri Erciyesspor",
+        "CA Bizertin"
+      ],
+      "known": 50
+    },
+    {
+      "id": "radhi-jaidi",
+      "answer": "Radhi Jaïdi",
+      "clubs": [
+        "Espérance de Tunis",
+        "Bolton Wanderers",
+        "Birmingham City",
+        "Southampton"
+      ],
+      "known": 50
+    },
+    {
+      "id": "patrick-vieira",
+      "answer": "Patrick Vieira",
+      "clubs": [
+        "Cannes",
+        "AC Milan",
+        "Arsenal",
+        "Juventus",
+        "Inter Milan",
+        "Manchester City"
+      ],
+      "known": 50
+    },
+    {
+      "id": "vikash-dhorasoo",
+      "answer": "Vikash Dhorasoo",
+      "clubs": [
+        "Le Havre",
+        "Lyon",
+        "Bordeaux",
+        "AC Milan",
+        "Paris Saint-Germain",
+        "Livorno"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "robert-pires",
+      "answer": "Robert Pires",
+      "clubs": [
+        "Stade de Reims",
+        "FC Metz",
+        "Marseille",
+        "Arsenal",
+        "Villarreal",
+        "Aston Villa",
+        "FC Goa"
+      ],
+      "known": 50
+    },
+    {
+      "id": "vincent-candela",
+      "answer": "Vincent Candela",
+      "clubs": [
+        "Toulouse FC",
+        "Guingamp",
+        "Roma",
+        "Bolton Wanderers",
+        "Udinese",
+        "Siena",
+        "ACR Messina"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "olivier-dacourt",
+      "answer": "Olivier Dacourt",
+      "clubs": [
+        "RC Strasbourg",
+        "Everton",
+        "RC Lens",
+        "Leeds United",
+        "Roma",
+        "Inter Milan",
+        "Fulham",
+        "Standard Liège"
+      ],
+      "known": 50,
+      "loans": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "sylvain-wiltord",
+      "answer": "Sylvain Wiltord",
+      "clubs": [
+        "Stade Rennais",
+        "Deportivo La Coruña",
+        "Stade Rennais",
+        "Bordeaux",
+        "Arsenal",
+        "Lyon",
+        "Stade Rennais",
+        "Marseille",
+        "FC Metz",
+        "FC Nantes"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "abdullah-alwaked",
+      "answer": "Abdullah Alwaked",
+      "clubs": [
+        "Al Shabab",
+        "Al-Ahli",
+        "Al Ittihad",
+        "Al Nassr"
+      ],
+      "known": 50
+    },
+    {
+      "id": "khamis-al-owairan",
+      "answer": "Khamis Al-Owairan",
+      "clubs": [
+        "Al Hilal",
+        "Al Ittihad"
+      ],
+      "known": 50
+    },
+    {
+      "id": "gaizka-mendieta",
+      "answer": "Gaizka Mendieta",
+      "clubs": [
+        "Castellón",
+        "Valencia",
+        "Lazio",
+        "Barcelona",
+        "Middlesbrough"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "richard-kingson",
+      "answer": "Richard Kingson",
+      "clubs": [
+        "Great Olympics",
+        "Galatasaray",
+        "Sakaryaspor",
+        "Göztepe",
+        "Antalyaspor",
+        "Elazığspor",
+        "Ankaraspor",
+        "Hammarby",
+        "Birmingham City",
+        "Wigan Athletic",
+        "Blackpool",
+        "Doxa Katokopias",
+        "Balıkesirspor",
+        "Great Olympics"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "ahmed-felix-aboagye",
+      "answer": "Ahmed Felix Aboagye",
+      "clubs": [
+        "Al Ahly",
+        "Olympiacos F.C.",
+        "Al-Nasr Sports Club",
+        "Qatar Sports Club",
+        "Liberty Professionals F.C.",
+        "Zamalek",
+        "Al Arabi Kuwait",
+        "Mahindra United",
+        "Kingfisher East Bengal FC",
+        "Cần Thơ FC",
+        "Khatoco Khánh Hoà",
+        "Club Valencia",
+        "Mumbai FC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "alessandro-nesta",
+      "answer": "Alessandro Nesta",
+      "clubs": [
+        "Lazio",
+        "AC Milan",
+        "Montreal Impact",
+        "Chennaiyin"
+      ],
+      "known": 50
+    },
+    {
+      "id": "fabio-cannavaro",
+      "answer": "Fabio Cannavaro",
+      "clubs": [
+        "Napoli",
+        "Parma",
+        "Inter Milan",
+        "Juventus",
+        "Real Madrid",
+        "Juventus",
+        "Shabab Al-Ahli"
+      ],
+      "known": 50
+    },
+    {
+      "id": "marco-delvecchio",
+      "answer": "Marco Delvecchio",
+      "clubs": [
+        "Inter Milan",
+        "Venezia",
+        "Udinese",
+        "Roma",
+        "Brescia",
+        "Parma",
+        "Ascoli"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "cuauhtemoc-blanco",
+      "answer": "Cuauhtémoc Blanco",
+      "clubs": [
+        "Club América",
+        "Necaxa",
+        "Real Valladolid",
+        "Veracruz",
+        "Chicago Fire",
+        "Santos Laguna",
+        "Veracruz",
+        "Irapuato",
+        "Dorados",
+        "BUAP",
+        "Puebla",
+        "Club América"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "jorge-campos",
+      "answer": "Jorge Campos",
+      "clubs": [
+        "Pumas UNAM",
+        "Atlante",
+        "LA Galaxy",
+        "Atlante",
+        "LA Galaxy",
+        "Cruz Azul",
+        "Pumas UNAM",
+        "Chicago Fire",
+        "Pumas UNAM",
+        "Tigres UANL",
+        "Atlante",
+        "Pumas UNAM",
+        "Puebla",
+        "México FC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "pavel-pardo",
+      "answer": "Pável Pardo",
+      "clubs": [
+        "Atlas",
+        "Club América",
+        "VfB Stuttgart",
+        "Club América",
+        "Chicago Fire"
+      ],
+      "known": 50
+    },
+    {
+      "id": "flavio-conceicao",
+      "answer": "Flávio Conceição",
+      "clubs": [
+        "Palmeiras",
+        "Deportivo La Coruña",
+        "Real Madrid",
+        "Borussia Dortmund",
+        "Galatasaray",
+        "Panathinaikos"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "bebeto",
+      "answer": "Bebeto",
+      "clubs": [
+        "Vitória",
+        "Flamengo",
+        "Vasco da Gama",
+        "Deportivo La Coruña",
+        "Flamengo",
+        "Sevilla",
+        "Vitória",
+        "Cruzeiro",
+        "Botafogo",
+        "Toros Neza",
+        "Kashima Antlers",
+        "Vitória",
+        "Vasco da Gama",
+        "Al Ittihad"
+      ],
+      "known": 50
+    },
+    {
+      "id": "juninho-paulista",
+      "answer": "Juninho Paulista",
+      "clubs": [
+        "São Paulo",
+        "Middlesbrough",
+        "Atlético Madrid",
+        "Middlesbrough",
+        "Vasco da Gama",
+        "Flamengo",
+        "Middlesbrough",
+        "Celtic",
+        "Palmeiras",
+        "Flamengo",
+        "Sydney FC",
+        "Ituano"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "savio-bortoleino",
+      "answer": "Sávio Bortoleino",
+      "clubs": [
+        "Flamengo",
+        "Real Madrid",
+        "Bordeaux",
+        "Real Zaragoza",
+        "Flamengo",
+        "Real Sociedad",
+        "Levante",
+        "Desportiva Capixaba",
+        "Anorthosis",
+        "Avaí"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "rivaldo",
+      "answer": "Rivaldo",
+      "clubs": [
+        "Santa Cruz",
+        "Mogi Mirim",
+        "Corinthians",
+        "Palmeiras",
+        "Deportivo La Coruña",
+        "Barcelona",
+        "AC Milan",
+        "Cruzeiro",
+        "Olympiacos",
+        "AEK Athens",
+        "Bunyodkor",
+        "São Paulo",
+        "Kabuscorp",
+        "São Caetano",
+        "Mogi Mirim"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        11
+      ]
+    },
+    {
+      "id": "ronaldo-nazario",
+      "answer": "Ronaldo Nazario",
+      "clubs": [
+        "Cruzeiro",
+        "PSV Eindhoven",
+        "Barcelona",
+        "Inter Milan",
+        "Real Madrid",
+        "AC Milan",
+        "Corinthians"
+      ],
+      "known": 50
+    },
+    {
+      "id": "yoshikatsu-kawaguchi",
+      "answer": "Yoshikatsu Kawaguchi",
+      "clubs": [
+        "Yokohama F. Marinos",
+        "Portsmouth",
+        "Nordsjælland",
+        "Júbilo Iwata",
+        "FC Gifu",
+        "SC Sagamihara"
+      ],
+      "known": 50
+    },
+    {
+      "id": "wilson-oruma",
+      "answer": "Wilson Oruma",
+      "clubs": [
+        "RC Lens",
+        "Nancy",
+        "Samsunspor",
+        "Nîmes",
+        "Servette",
+        "FC Sochaux",
+        "Marseille",
+        "Guingamp",
+        "Kavala"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "pius-ikedia",
+      "answer": "Pius Ikedia",
+      "clubs": [
+        "Bendel Insurance",
+        "ASEC Mimosas",
+        "Ajax",
+        "FC Groningen",
+        "RBC Roosendaal",
+        "AZ",
+        "RKC Waalwijk",
+        "Metalurh Donetsk",
+        "RBC Roosendaal",
+        "AZAL",
+        "Mağusa Türk Gücü",
+        "OFC Oostzaan"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "taribo-west",
+      "answer": "Taribo West",
+      "clubs": [
+        "Sharks",
+        "Enugu Rangers",
+        "Julius Berger",
+        "Auxerre",
+        "Inter Milan",
+        "AC Milan",
+        "Derby County",
+        "1. FC Kaiserslautern",
+        "Partizan",
+        "Al Arabi",
+        "Plymouth Argyle",
+        "Paykan"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "emmanuel-amunike",
+      "answer": "Emmanuel Amunike",
+      "clubs": [
+        "Zamalek",
+        "Sporting CP",
+        "Barcelona",
+        "Albacete",
+        "Busan i.cons",
+        "Al Wehdat",
+        "Al-Najma"
+      ],
+      "known": 50
+    },
+    {
+      "id": "tijani-babangida",
+      "answer": "Tijani Babangida",
+      "clubs": [
+        "Roda JC",
+        "VVV-Venlo",
+        "Ajax",
+        "Gençlerbirliği",
+        "Al-Ittihad Jeddah",
+        "Changchun Yatai"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "jay-jay-okocha",
+      "answer": "Jay-Jay Okocha",
+      "clubs": [
+        "Borussia Neunkirchen",
+        "Eintracht Frankfurt",
+        "Fenerbahçe",
+        "Paris Saint-Germain",
+        "Bolton Wanderers",
+        "Qatar SC",
+        "Hull City"
+      ],
+      "known": 50
+    },
+    {
+      "id": "garba-lawal",
+      "answer": "Garba Lawal",
+      "clubs": [
+        "Espérance de Tunis",
+        "Roda JC",
+        "Levski Sofia",
+        "Elfsborg",
+        "Santa Clara",
+        "Iraklis",
+        "Changsha Ginde",
+        "Julius Berger",
+        "Lobi Stars"
+      ],
+      "known": 50
+    },
+    {
+      "id": "daniel-amokachi",
+      "answer": "Daniel Amokachi",
+      "clubs": [
+        "Ranchers Bees",
+        "Club Brugge",
+        "Everton",
+        "Beşiktaş"
+      ],
+      "known": 50
+    },
+    {
+      "id": "sunday-oliseh",
+      "answer": "Sunday Oliseh",
+      "clubs": [
+        "Julius Berger",
+        "RFC Liège",
+        "Reggiana",
+        "1. FC Köln",
+        "Ajax",
+        "Juventus",
+        "Borussia Dortmund",
+        "VfL Bochum",
+        "Genk"
+      ],
+      "known": 50,
+      "loans": [
+        7
+      ]
+    },
+    {
+      "id": "morgan-de-sanctis",
+      "answer": "Morgan De Sanctis",
+      "clubs": [
+        "Delfino Pescara",
+        "Juventus",
+        "Udinese",
+        "Sevilla",
+        "Galatasaray",
+        "Napoli",
+        "Roma",
+        "AS Monaco"
+      ],
+      "known": 50
+    },
+    {
+      "id": "gennaro-gattuso",
+      "answer": "Gennaro Gattuso",
+      "clubs": [
+        "Perugia",
+        "Rangers",
+        "Salernitana",
+        "AC Milan",
+        "Sion"
+      ],
+      "known": 50
+    },
+    {
+      "id": "christian-abbiati",
+      "answer": "Christian Abbiati",
+      "clubs": [
+        "Monza",
+        "Borgosesia",
+        "AC Milan",
+        "Juventus",
+        "Torino",
+        "Atlético Madrid"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "gianluca-zambrotta",
+      "answer": "Gianluca Zambrotta",
+      "clubs": [
+        "Como",
+        "Bari",
+        "Juventus",
+        "Barcelona",
+        "AC Milan",
+        "Chiasso"
+      ],
+      "known": 50
+    },
+    {
+      "id": "andrea-pirlo",
+      "answer": "Andrea Pirlo",
+      "clubs": [
+        "Brescia",
+        "Inter Milan",
+        "Reggina",
+        "Brescia",
+        "AC Milan",
+        "Juventus",
+        "New York City FC"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "massimo-ambrosini",
+      "answer": "Massimo Ambrosini",
+      "clubs": [
+        "Cesena",
+        "AC Milan",
+        "L.R. Vicenza",
+        "Fiorentina"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "yakubu-ayegebni",
+      "answer": "Yakubu Ayegebni",
+      "clubs": [
+        "Maccabi Haifa",
+        "Hapoel Kfar Saba",
+        "Portsmouth",
+        "Middlesbrough",
+        "Everton",
+        "Leicester City",
+        "Blackburn Rovers",
+        "Guangzhou R&F",
+        "Al Rayyan",
+        "Reading",
+        "Kayserispor",
+        "Coventry City"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "david-pizarro",
+      "answer": "David Pizarro",
+      "clubs": [
+        "Santiago Wanderers",
+        "Udinese",
+        "Universidad de Chile",
+        "Inter Milan",
+        "Roma",
+        "Manchester City",
+        "Fiorentina",
+        "Santiago Wanderers",
+        "Universidad de Chile"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "ivan-zamorano",
+      "answer": "Iván Zamorano",
+      "clubs": [
+        "Cobresal",
+        "St. Gallen",
+        "Sevilla",
+        "Real Madrid",
+        "Inter Milan",
+        "Club América",
+        "Colo Colo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jaouad-zairi",
+      "answer": "Jaouad Zairi",
+      "clubs": [
+        "Gueugnon",
+        "FC Sochaux",
+        "Al Ittihad",
+        "Boavista",
+        "FC Nantes",
+        "Asteras Tripolis",
+        "Olympiacos",
+        "PAS Giannina",
+        "Anorthosis Famagusta",
+        "Salalah",
+        "Monts d'Or Azergues Foot",
+        "Football Club Vaulx-en-Velin",
+        "Zakynthos"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "salaheddine-bassir",
+      "answer": "Salaheddine Bassir",
+      "clubs": [
+        "Raja Casablanca",
+        "Al Hilal",
+        "Deportivo La Coruña",
+        "Lille",
+        "Aris Thessaloniki"
+      ],
+      "known": 50
+    },
+    {
+      "id": "abdeslam-ouaddou",
+      "answer": "Abdeslam Ouaddou",
+      "clubs": [
+        "Nancy",
+        "Fulham",
+        "Stade Rennais",
+        "Olympiacos",
+        "Valenciennes",
+        "Nancy",
+        "Lekhwiya",
+        "Qatar SC",
+        "Nancy"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "joan-capdevila",
+      "answer": "Joan Capdevila",
+      "clubs": [
+        "Tàrrega",
+        "Espanyol",
+        "Atlético Madrid",
+        "Deportivo La Coruña",
+        "Villarreal",
+        "Benfica",
+        "Espanyol",
+        "NorthEast United",
+        "Lierse",
+        "Santa Coloma"
+      ],
+      "known": 50
+    },
+    {
+      "id": "raul-tamudo",
+      "answer": "Raúl Tamudo",
+      "clubs": [
+        "Espanyol",
+        "Alavés",
+        "Lleida",
+        "Real Sociedad",
+        "Rayo Vallecano",
+        "Pachuca",
+        "Rayo Vallecano",
+        "Sabadell"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "albert-luque",
+      "answer": "Albert Luque",
+      "clubs": [
+        "Mallorca",
+        "Málaga",
+        "Deportivo La Coruña",
+        "Newcastle United",
+        "Ajax",
+        "Málaga"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "park-ji-sung",
+      "answer": "Park Ji-sung",
+      "clubs": [
+        "Kyoto Purple Sanga",
+        "PSV Eindhoven",
+        "Manchester United",
+        "Queens Park Rangers",
+        "PSV Eindhoven"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lee-chun-soo",
+      "answer": "Lee Chun-Soo",
+      "clubs": [
+        "Ulsan Hyundai Horang-i",
+        "Real Sociedad",
+        "Numancia",
+        "Ulsan Hyundai Horang-i",
+        "Feyenoord",
+        "Suwon Samsung Bluewings",
+        "Jeonnam Dragons",
+        "Al Nassr",
+        "Omiya Ardija",
+        "Incheon United"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "lee-young-pyo",
+      "answer": "Lee Young-pyo",
+      "clubs": [
+        "Anyang LG Cheetahs",
+        "PSV Eindhoven",
+        "Tottenham Hotspur",
+        "Borussia Dortmund",
+        "Al Hilal",
+        "Vancouver Whitecaps"
+      ],
+      "known": 50
+    },
+    {
+      "id": "albert-meyong",
+      "answer": "Albert Meyong",
+      "clubs": [
+        "Canon Yaoundé",
+        "Ravenna",
+        "Vitória Setúbal",
+        "Belenenses",
+        "Levante",
+        "Albacete",
+        "Belenenses",
+        "Braga",
+        "Vitória Setúbal",
+        "Kabuscorp",
+        "Vitória Setúbal",
+        "Comércio Indústria"
+      ],
+      "known": 50,
+      "loans": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "samuel-eto-o",
+      "answer": "Samuel Eto'o",
+      "clubs": [
+        "Real Madrid",
+        "Leganés",
+        "Espanyol",
+        "Mallorca",
+        "Barcelona",
+        "Inter Milan",
+        "Anzhi",
+        "Chelsea",
+        "Everton",
+        "Sampdoria",
+        "Antalyaspor",
+        "Konyaspor",
+        "Qatar SC"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "patrick-m-boma",
+      "answer": "Patrick M'Boma",
+      "clubs": [
+        "Paris Saint-Germain",
+        "Châteauroux",
+        "FC Metz",
+        "Gamba Osaka",
+        "Cagliari",
+        "Parma",
+        "Sunderland",
+        "Al Ittihad",
+        "Tokyo Verdy",
+        "Vissel Kobe"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "daniel-ngom-kome",
+      "answer": "Daniel Ngom Kome",
+      "clubs": [
+        "Levante",
+        "Numancia",
+        "Getafe",
+        "Ciudad Murcia",
+        "Mallorca",
+        "Valladolid",
+        "CD Tenerife"
+      ],
+      "known": 50
+    },
+    {
+      "id": "patrick-suffo",
+      "answer": "Patrick Suffo",
+      "clubs": [
+        "FC Nantes",
+        "Sheffield United",
+        "Numancia",
+        "Al Hilal",
+        "Coventry City",
+        "Dubai Club",
+        "Odd Grenland",
+        "Maccabi Petah Tikva",
+        "Ashdod",
+        "Puertollano",
+        "Wrexham",
+        "Bedworth Liberal",
+        "Alvis",
+        "Coventry United"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "lauren-etame",
+      "answer": "Lauren Etame",
+      "clubs": [
+        "Levante",
+        "Mallorca",
+        "Arsenal",
+        "Portsmouth",
+        "Córdoba"
+      ],
+      "known": 50
+    },
+    {
+      "id": "joel-epalle",
+      "answer": "Joël Epalle",
+      "clubs": [
+        "Ethnikos Piraeus",
+        "Panachaiki",
+        "Aris Thessaloniki",
+        "Panathinaikos",
+        "Iraklis",
+        "VfL Bochum",
+        "FK Baku",
+        "Iraklis",
+        "Sarawak FA"
+      ],
+      "known": 50
+    },
+    {
+      "id": "marek-heinz",
+      "answer": "Marek Heinz",
+      "clubs": [
+        "AFK Lázně Bohdaneč",
+        "Sigma Olomouc",
+        "Hamburger SV",
+        "Arminia Bielefeld",
+        "Baník Ostrava",
+        "Borussia Mönchengladbach",
+        "Galatasaray",
+        "Saint-Étienne",
+        "FC Nantes",
+        "1. FC Brno",
+        "Kapfenberger SV",
+        "Ferencváros",
+        "Sigma Olomouc",
+        "1. SC Znojmo",
+        "HFK Olomouc"
+      ],
+      "known": 50,
+      "loans": [
+        0,
+        3,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "radoslav-kovac",
+      "answer": "Radoslav Kováč",
+      "clubs": [
+        "Sigma Olomouc",
+        "Sparta Prague",
+        "Spartak Moscow",
+        "West Ham United",
+        "Basel",
+        "Slovan Liberec",
+        "Sparta Prague"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "tomas-ujfalusi",
+      "answer": "Tomáš Ujfaluši",
+      "clubs": [
+        "Sigma Olomouc",
+        "Hamburger SV",
+        "Fiorentina",
+        "Atlético Madrid",
+        "Galatasaray",
+        "Sparta Prague"
+      ],
+      "known": 50
+    },
+    {
+      "id": "milan-baros",
+      "answer": "Milan Baroš",
+      "clubs": [
+        "Baník Ostrava",
+        "Liverpool",
+        "Aston Villa",
+        "Lyon",
+        "Portsmouth",
+        "Galatasaray",
+        "Baník Ostrava",
+        "Antalyaspor",
+        "Baník Ostrava",
+        "Slovan Liberec",
+        "Baník Ostrava"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "petr-cech",
+      "answer": "Petr Čech",
+      "clubs": [
+        "Chmel Blšany",
+        "Sparta Prague",
+        "Stade Rennais",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "known": 50
+    },
+    {
+      "id": "bashar-abdullah",
+      "answer": "Bashar Abdullah",
+      "clubs": [
+        "Al-Salmiyah",
+        "Al Hilal",
+        "Al Arabi",
+        "Al Rayyan",
+        "Al Ain",
+        "Kuwait SC"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "helton",
+      "answer": "Helton",
+      "clubs": [
+        "Vasco da Gama",
+        "União Leiria",
+        "Porto",
+        "União Leiria"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lucio",
+      "answer": "Lúcio",
+      "clubs": [
+        "Internacional",
+        "Bayer Leverkusen",
+        "Bayern Munich",
+        "Inter Milan",
+        "Juventus",
+        "São Paulo",
+        "Palmeiras",
+        "Goiás"
+      ],
+      "known": 50
+    },
+    {
+      "id": "seigo-narazaki",
+      "answer": "Seigo Narazaki",
+      "clubs": [
+        "Yokohama Flügels",
+        "Nagoya Grampus"
+      ],
+      "known": 50
+    },
+    {
+      "id": "yuji-nakazawa",
+      "answer": "Yuji Nakazawa",
+      "clubs": [
+        "Tokyo Verdy",
+        "Yokohama F. Marinos"
+      ],
+      "known": 50
+    },
+    {
+      "id": "quinton-fortune",
+      "answer": "Quinton Fortune",
+      "clubs": [
+        "Mallorca",
+        "Atlético Madrid",
+        "Manchester United",
+        "Bolton Wanderers",
+        "Brescia",
+        "Doncaster Rovers"
+      ],
+      "known": 50
+    },
+    {
+      "id": "aaron-mokoena",
+      "answer": "Aaron Mokoena",
+      "clubs": [
+        "Ajax",
+        "Germinal Beerschot",
+        "Genk",
+        "Blackburn Rovers",
+        "Portsmouth",
+        "Bidvest Wits"
+      ],
+      "known": 50
+    },
+    {
+      "id": "mohamed-sissoko",
+      "answer": "Mohamed Sissoko",
+      "clubs": [
+        "Auxerre",
+        "Valencia",
+        "Liverpool",
+        "Juventus",
+        "Paris Saint-Germain",
+        "Fiorentina",
+        "Levante",
+        "Shanghai Shenhua",
+        "Pune City",
+        "Ternana",
+        "Mitra Kukar",
+        "Atlético San Luis",
+        "Kitchee",
+        "FC Sochaux"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "omar-bravo",
+      "answer": "Omar Bravo",
+      "clubs": [
+        "Guadalajara",
+        "Deportivo La Coruña",
+        "Tigres UANL",
+        "Guadalajara",
+        "Sporting Kansas City",
+        "Cruz Azul",
+        "Atlas",
+        "Guadalajara",
+        "North Carolina",
+        "Phoenix Rising",
+        "UdeG"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "guillermo-ochoa",
+      "answer": "Guillermo Ochoa",
+      "clubs": [
+        "Club América",
+        "San Luis",
+        "Ajaccio",
+        "Málaga",
+        "Granada",
+        "Standard Liège",
+        "Club América",
+        "Salernitana",
+        "AVS",
+        "AEL Limassol"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "george-owu",
+      "answer": "George Owu",
+      "clubs": [
+        "Sekondi Hasaacas",
+        "Asante Kotoko",
+        "Ashanti Gold",
+        "Al Masry",
+        "Ebusua Dwarfs",
+        "Sekondi Hasaacas",
+        "Ashanti Gold"
+      ],
+      "known": 50
+    },
+    {
+      "id": "john-mensah",
+      "answer": "John Mensah",
+      "clubs": [
+        "Bellinzona",
+        "Genoa",
+        "Chievo Verona",
+        "Modena",
+        "Cremonese",
+        "Stade Rennais",
+        "Lyon",
+        "Sunderland",
+        "Stade Rennais",
+        "Asante Kotoko",
+        "Nitra",
+        "AFC Eskilstuna"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "asamoah-gyan",
+      "answer": "Asamoah Gyan",
+      "clubs": [
+        "Liberty Professionals",
+        "Udinese",
+        "Modena",
+        "Stade Rennais",
+        "Sunderland",
+        "Shabab Al-Ahli",
+        "Shanghai SIPG",
+        "Al Ain",
+        "Kayserispor",
+        "NorthEast United",
+        "Legon Cities"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "john-paintsil",
+      "answer": "John Paintsil",
+      "clubs": [
+        "Berekum Arsenal",
+        "Liberty Professionals",
+        "Berekum Arsenal",
+        "Maccabi Tel Aviv",
+        "Hapoel Tel Aviv",
+        "West Ham United",
+        "Fulham",
+        "Leicester City",
+        "Hapoel Tel Aviv",
+        "Santos",
+        "Maritzburg United"
+      ],
+      "known": 50
+    },
+    {
+      "id": "marco-amelia",
+      "answer": "Marco Amelia",
+      "clubs": [
+        "Livorno",
+        "Lecce",
+        "Parma",
+        "Palermo",
+        "Genoa",
+        "AC Milan",
+        "Rocca Priora",
+        "Perugia",
+        "Lupa Castelli Romani",
+        "Chelsea",
+        "L.R. Vicenza"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "giorgio-chiellini",
+      "answer": "Giorgio Chiellini",
+      "clubs": [
+        "Livorno",
+        "Roma",
+        "Fiorentina",
+        "Juventus",
+        "Los Angeles FC"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "daniele-bonera",
+      "answer": "Daniele Bonera",
+      "clubs": [
+        "Brescia",
+        "Parma",
+        "AC Milan",
+        "Villarreal"
+      ],
+      "known": 50
+    },
+    {
+      "id": "daniele-de-rossi",
+      "answer": "Daniele De Rossi",
+      "clubs": [
+        "Roma",
+        "Boca Juniors"
+      ],
+      "known": 50
+    },
+    {
+      "id": "alberto-gilardino",
+      "answer": "Alberto Gilardino",
+      "clubs": [
+        "Piacenza",
+        "Hellas Verona",
+        "Parma",
+        "AC Milan",
+        "Fiorentina",
+        "Genoa",
+        "Bologna",
+        "Guangzhou Evergrande",
+        "Fiorentina",
+        "Palermo",
+        "Empoli",
+        "Delfino Pescara",
+        "Spezia"
+      ],
+      "known": 50,
+      "loans": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "andrea-barzagli",
+      "answer": "Andrea Barzagli",
+      "clubs": [
+        "Pistoiese",
+        "Ascoli",
+        "Chievo Verona",
+        "Palermo",
+        "VfL Wolfsburg",
+        "Juventus"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "yoshito-okubo",
+      "answer": "Yoshito Ōkubo",
+      "clubs": [
+        "Cerezo Osaka",
+        "Mallorca",
+        "Vissel Kobe",
+        "VfL Wolfsburg",
+        "Vissel Kobe",
+        "Kawasaki Frontale",
+        "FC Tokyo",
+        "Kawasaki Frontale",
+        "Júbilo Iwata",
+        "Tokyo Verdy",
+        "Cerezo Osaka"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "willy-caballero",
+      "answer": "Willy Caballero",
+      "clubs": [
+        "Boca Juniors",
+        "Elche",
+        "Arsenal de Sarandí",
+        "Málaga",
+        "Manchester City",
+        "Chelsea",
+        "Southampton"
+      ],
+      "known": 50
+    },
+    {
+      "id": "fabricio-coloccini",
+      "answer": "Fabricio Coloccini",
+      "clubs": [
+        "Boca Juniors",
+        "AC Milan",
+        "San Lorenzo",
+        "Alavés",
+        "Atlético Madrid",
+        "Villarreal",
+        "Deportivo La Coruña",
+        "Newcastle United",
+        "San Lorenzo",
+        "Aldosivi"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "nicolas-burdisso",
+      "answer": "Nicolás Burdisso",
+      "clubs": [
+        "Boca Juniors",
+        "Inter Milan",
+        "Roma",
+        "Genoa",
+        "Torino",
+        "Boca Juniors"
+      ],
+      "known": 50
+    },
+    {
+      "id": "javier-saviola",
+      "answer": "Javier Saviola",
+      "clubs": [
+        "River Plate",
+        "Barcelona",
+        "AS Monaco",
+        "Sevilla",
+        "Real Madrid",
+        "Benfica",
+        "Málaga",
+        "Olympiacos",
+        "Hellas Verona",
+        "River Plate"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "gabriel-heinze",
+      "answer": "Gabriel Heinze",
+      "clubs": [
+        "Newell's Old Boys",
+        "Real Valladolid",
+        "Sporting CP",
+        "Paris Saint-Germain",
+        "Manchester United",
+        "Real Madrid",
+        "Marseille",
+        "Roma",
+        "Newell's Old Boys"
+      ],
+      "known": 50
+    },
+    {
+      "id": "kily-gonzalez",
+      "answer": "Kily González",
+      "clubs": [
+        "Rosario Central",
+        "Boca Juniors",
+        "Real Zaragoza",
+        "Valencia",
+        "Inter Milan",
+        "Rosario Central",
+        "San Lorenzo",
+        "Rosario Central"
+      ],
+      "known": 50
+    },
+    {
+      "id": "andres-d-alessandro",
+      "answer": "Andrés D'Alessandro",
+      "clubs": [
+        "River Plate",
+        "VfL Wolfsburg",
+        "Portsmouth",
+        "Real Zaragoza",
+        "San Lorenzo",
+        "Internacional",
+        "River Plate",
+        "Nacional",
+        "Internacional"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "lucho-gonzalez",
+      "answer": "Lucho González",
+      "clubs": [
+        "Huracán",
+        "River Plate",
+        "Porto",
+        "Marseille",
+        "Porto",
+        "Al Rayyan",
+        "River Plate",
+        "Athletico Paranaense"
+      ],
+      "known": 50
+    },
+    {
+      "id": "luke-wilkshire",
+      "answer": "Luke Wilkshire",
+      "clubs": [
+        "Middlesbrough",
+        "Bristol City",
+        "FC Twente",
+        "Dynamo Moscow",
+        "Feyenoord",
+        "Terek Grozny",
+        "Dynamo Moscow",
+        "Sydney FC",
+        "Wollongong Wolves"
+      ],
+      "known": 50
+    },
+    {
+      "id": "tim-cahill",
+      "answer": "Tim Cahill",
+      "clubs": [
+        "Sydney United",
+        "Millwall",
+        "Everton",
+        "New York Red Bulls",
+        "Shanghai Shenhua",
+        "Melbourne City",
+        "Hangzhou Greentown",
+        "Millwall"
+      ],
+      "known": 50
+    },
+    {
+      "id": "milos-krasic",
+      "answer": "Miloš Krasić",
+      "clubs": [
+        "Vojvodina",
+        "CSKA Moscow",
+        "Juventus",
+        "Fenerbahçe",
+        "Bastia",
+        "Lechia Gdańsk"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "karim-haggui",
+      "answer": "Karim Haggui",
+      "clubs": [
+        "RC Strasbourg",
+        "Bayer Leverkusen",
+        "Hannover 96",
+        "VfB Stuttgart",
+        "Fortuna Düsseldorf",
+        "FC St. Gallen"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jose-clayton",
+      "answer": "Jose Clayton",
+      "clubs": [
+        "Étoile du Sahel",
+        "Bastia",
+        "Stade Tunisien",
+        "Espérance de Tunis",
+        "Al Sadd",
+        "Sakaryaspor",
+        "Stade Gabésien"
+      ],
+      "known": 50
+    },
+    {
+      "id": "noor-sabri",
+      "answer": "Noor Sabri",
+      "clubs": [
+        "Al-Kadhimiya",
+        "Al-Zawraa",
+        "Al-Quwa Al-Jawiya",
+        "Al-Talaba",
+        "Mes Kerman",
+        "Duhok",
+        "Al-Talaba",
+        "Al-Quwa Al-Jawiya",
+        "Zakho",
+        "Al-Najaf",
+        "Al Naft",
+        "Al-Quwa Al-Jawiya",
+        "Naft Al-Wasat",
+        "Al-Shorta",
+        "Al-Minaa",
+        "Al-Talaba",
+        "Naft Al-Wasat",
+        "Hajer",
+        "Al-Najaf",
+        "Naft Maysan",
+        "Samarra"
+      ],
+      "known": 50
+    },
+    {
+      "id": "bassim-abbas",
+      "answer": "Bassim Abbas",
+      "clubs": [
+        "Al-Zawraa",
+        "Esteghlal Ahvaz",
+        "Al-Talaba",
+        "Al-Nejmeh",
+        "Al Arabi",
+        "Umm Salal",
+        "Al-Talaba",
+        "Diyarbakırspor",
+        "Konyaspor",
+        "Baghdad",
+        "Al-Kahrabaa",
+        "Al-Shorta"
+      ],
+      "known": 50,
+      "loans": [
+        0
+      ]
+    },
+    {
+      "id": "nashat-akram",
+      "answer": "Nashat Akram",
+      "clubs": [
+        "Salahaddin",
+        "Al-Shorta",
+        "Al-Zawraa",
+        "Al Nassr",
+        "Al Shabab",
+        "Al Ain",
+        "Al Gharafa",
+        "FC Twente",
+        "Al-Wakrah",
+        "Lekhwiya",
+        "Al-Wakrah",
+        "Al Nasr (Dubai)",
+        "Al-Shorta",
+        "Dalian Aerbin",
+        "Al-Shorta",
+        "Erbil"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "salih-sadir",
+      "answer": "Salih Sadir",
+      "clubs": [
+        "Al-Najaf",
+        "Al-Talaba",
+        "Zamalek",
+        "Ansar",
+        "Ahed",
+        "Rah Ahan",
+        "Al-Safa",
+        "Paykan",
+        "Al-Najaf",
+        "Erbil",
+        "Duhok",
+        "Zakho",
+        "Al-Zawraa",
+        "Duhok",
+        "Al-Talaba",
+        "Naft Al-Wasat",
+        "Al-Minaa",
+        "Al-Quwa Al-Jawiya",
+        "Naft Al-Wasat",
+        "Al-Najaf"
+      ],
+      "known": 50
+    },
+    {
+      "id": "emad-mohammed",
+      "answer": "Emad Mohammed",
+      "clubs": [
+        "Al-Zawraa",
+        "Al Ittihad",
+        "Al-Zawraa",
+        "Al Ittihad",
+        "Al-Wakrah",
+        "Foolad",
+        "Sepahan",
+        "Zamalek",
+        "Shahin Bushehr",
+        "Sepahan",
+        "Al-Zawraa"
+      ],
+      "known": 50,
+      "loans": [
+        8
+      ]
+    },
+    {
+      "id": "younis-mahmoud",
+      "answer": "Younis Mahmoud",
+      "clubs": [
+        "Kirkuk",
+        "Al-Talaba",
+        "Al Wahda",
+        "Al Khor",
+        "Al Gharafa",
+        "Al Arabi",
+        "Al-Wakrah",
+        "Al Sadd",
+        "Al-Ahli",
+        "Erbil",
+        "Al-Talaba"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "hawar-mulla-mohammed",
+      "answer": "Hawar Mulla Mohammed",
+      "clubs": [
+        "Mosul",
+        "Al-Quwa Al-Jawiya",
+        "Ansar",
+        "Apollon Limassol",
+        "Al Ain",
+        "Al Khor",
+        "Anorthosis",
+        "Persepolis",
+        "Erbil",
+        "Esteghlal",
+        "Zob Ahan",
+        "Zakho",
+        "Erbil",
+        "Al-Quwa Al-Jawiya"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "badr-el-kaddouri",
+      "answer": "Badr El Kaddouri",
+      "clubs": [
+        "Wydad Casablanca",
+        "Dynamo Kyiv",
+        "Celtic"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "elamine-erbate",
+      "answer": "Elamine Erbate",
+      "clubs": [
+        "Raja Casablanca",
+        "Al Ittihad Tripoli",
+        "Qatar",
+        "Al Dhafra",
+        "Marseille",
+        "Al Wahda",
+        "Moghreb Tétouan",
+        "Arles-Avignon",
+        "Raja Casablanca"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "raul-meireles",
+      "answer": "Raul Meireles",
+      "clubs": [
+        "Boavista",
+        "AVS",
+        "Porto",
+        "Liverpool",
+        "Chelsea",
+        "Fenerbahçe"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "bruno-alves",
+      "answer": "Bruno Alves",
+      "clubs": [
+        "Porto",
+        "Farense",
+        "Vitória de Guimarães",
+        "AEK Athens",
+        "Zenit Saint Petersburg",
+        "Fenerbahçe",
+        "Cagliari",
+        "Rangers",
+        "Parma",
+        "Famalicão",
+        "Apollon Smyrnis"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ricardo-costa",
+      "answer": "Ricardo Costa",
+      "clubs": [
+        "Porto",
+        "VfL Wolfsburg",
+        "Lille",
+        "Valencia",
+        "Al-Sailiya",
+        "PAOK",
+        "Granada",
+        "Luzern",
+        "Tondela",
+        "Boavista"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "answer": "Cristiano Ronaldo",
+      "clubs": [
+        "Sporting CP",
+        "Manchester United",
+        "Real Madrid",
+        "Juventus",
+        "Manchester United",
+        "Al Nassr"
+      ],
+      "known": 50
+    },
+    {
+      "id": "fernando-meira",
+      "answer": "Fernando Meira",
+      "clubs": [
+        "Vitória de Guimarães",
+        "Benfica",
+        "VfB Stuttgart",
+        "Galatasaray",
+        "Zenit St. Petersburg",
+        "Real Zaragoza"
+      ],
+      "known": 50
+    },
+    {
+      "id": "hugo-viana",
+      "answer": "Hugo Viana",
+      "clubs": [
+        "Sporting CP",
+        "Newcastle United",
+        "Sporting CP",
+        "Valencia",
+        "CA Osasuna",
+        "Braga",
+        "Al-Ahli",
+        "Al Wasl"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "hugo-almeida",
+      "answer": "Hugo Almeida",
+      "clubs": [
+        "Porto",
+        "União Leiria",
+        "Boavista",
+        "Werder Bremen",
+        "Beşiktaş",
+        "Cesena",
+        "Kuban Krasnodar",
+        "Anzhi",
+        "Hannover 96",
+        "AEK Athens",
+        "Hajduk Split",
+        "Académica"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "luis-boa-morte",
+      "answer": "Luís Boa Morte",
+      "clubs": [
+        "Sporting CP",
+        "Lourinhanense",
+        "Arsenal",
+        "Southampton",
+        "Fulham",
+        "West Ham United",
+        "AEL",
+        "Orlando Pirates",
+        "Chesterfield"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "jose-bosingwa",
+      "answer": "José Bosingwa",
+      "clubs": [
+        "Boavista",
+        "Freamunde",
+        "Porto",
+        "Chelsea",
+        "Queens Park Rangers",
+        "Trabzonspor"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "danny",
+      "answer": "Danny",
+      "clubs": [
+        "Marítimo",
+        "Sporting CP",
+        "Marítimo",
+        "Dynamo Moscow",
+        "Zenit St. Petersburg",
+        "Slavia Prague",
+        "Marítimo"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "jose-sosa",
+      "answer": "Jose Sosa",
+      "clubs": [
+        "Estudiantes",
+        "Bayern Munich",
+        "Estudiantes",
+        "Napoli",
+        "Metalist Kharkiv",
+        "Atlético Madrid",
+        "Beşiktaş",
+        "AC Milan",
+        "Trabzonspor",
+        "Fenerbahçe",
+        "Estudiantes"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "federico-fazio",
+      "answer": "Federico Fazio",
+      "clubs": [
+        "Ferro Carril Oeste",
+        "Sevilla",
+        "Tottenham Hotspur",
+        "Sevilla",
+        "Roma",
+        "Salernitana"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ever-banega",
+      "answer": "Éver Banega",
+      "clubs": [
+        "Boca Juniors",
+        "Valencia",
+        "Atlético Madrid",
+        "Newell's Old Boys",
+        "Valencia",
+        "Sevilla",
+        "Inter Milan",
+        "Sevilla",
+        "Al Shabab",
+        "Newell's Old Boys",
+        "Defensa y Justicia"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ezequiel-lavezzi",
+      "answer": "Ezequiel Lavezzi",
+      "clubs": [
+        "Estudiantes",
+        "San Lorenzo",
+        "Napoli",
+        "Paris Saint-Germain",
+        "Hebei China Fortune"
+      ],
+      "known": 50
+    },
+    {
+      "id": "nicolas-pareja",
+      "answer": "Nicolas Pareja",
+      "clubs": [
+        "Argentinos Juniors",
+        "Anderlecht",
+        "Espanyol",
+        "Spartak Moscow",
+        "Sevilla",
+        "Atlas"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "oscar-ustari",
+      "answer": "Oscar Ustari",
+      "clubs": [
+        "Independiente",
+        "Getafe",
+        "Boca Juniors",
+        "Almería",
+        "Sunderland",
+        "Newell's Old Boys",
+        "Atlas",
+        "Liverpool (Montevideo)",
+        "Pachuca",
+        "Audax Italiano",
+        "Inter Miami"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lautaro-acosta",
+      "answer": "Lautaro Acosta",
+      "clubs": [
+        "Lanús",
+        "Sevilla",
+        "Racing Santander",
+        "Boca Juniors",
+        "Lanús"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "angel-di-maria",
+      "answer": "Ángel Di María",
+      "clubs": [
+        "Rosario Central",
+        "Benfica",
+        "Real Madrid",
+        "Manchester United",
+        "Paris Saint-Germain",
+        "Juventus",
+        "Benfica",
+        "Rosario Central"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lionel-messi",
+      "answer": "Lionel Messi",
+      "clubs": [
+        "Barcelona",
+        "Paris Saint-Germain",
+        "Inter Miami"
+      ],
+      "known": 50
+    },
+    {
+      "id": "sergio-romero",
+      "answer": "Sergio Romero",
+      "clubs": [
+        "Racing Club",
+        "AZ",
+        "Sampdoria",
+        "AS Monaco",
+        "Manchester United",
+        "Venezia",
+        "Boca Juniors",
+        "Argentinos Juniors"
+      ],
+      "known": 50
+    },
+    {
+      "id": "sergio-aguero",
+      "answer": "Sergio Agüero",
+      "clubs": [
+        "Independiente",
+        "Atlético Madrid",
+        "Manchester City",
+        "Barcelona"
+      ],
+      "known": 50
+    },
+    {
+      "id": "sol-bamba",
+      "answer": "Sol Bamba",
+      "clubs": [
+        "Paris Saint-Germain",
+        "Dunfermline Athletic",
+        "Hibernian",
+        "Leicester City",
+        "Trabzonspor",
+        "Palermo",
+        "Leeds United",
+        "Cardiff City",
+        "Middlesbrough"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "salomon-kalou",
+      "answer": "Salomon Kalou",
+      "clubs": [
+        "Feyenoord",
+        "Excelsior",
+        "Chelsea",
+        "Lille",
+        "Hertha BSC",
+        "Botafogo",
+        "Arta/Solar7"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "gervinho",
+      "answer": "Gervinho",
+      "clubs": [
+        "Beveren",
+        "Le Mans",
+        "Lille",
+        "Arsenal",
+        "Roma",
+        "Hebei China Fortune",
+        "Parma",
+        "Trabzonspor",
+        "Aris Thessaloniki"
+      ],
+      "known": 50
+    },
+    {
+      "id": "aleksandar-kolarov",
+      "answer": "Aleksandar Kolarov",
+      "clubs": [
+        "Čukarički",
+        "OFK Beograd",
+        "Lazio",
+        "Manchester City",
+        "Roma",
+        "Inter Milan"
+      ],
+      "known": 50
+    },
+    {
+      "id": "dusan-tadic",
+      "answer": "Dušan Tadić",
+      "clubs": [
+        "Vojvodina",
+        "FC Groningen",
+        "FC Twente",
+        "Southampton",
+        "Ajax",
+        "Fenerbahçe",
+        "Al-Wehda",
+        "NEC Nijmegen"
+      ],
+      "known": 50
+    },
+    {
+      "id": "maya-yoshida",
+      "answer": "Maya Yoshida",
+      "clubs": [
+        "Nagoya Grampus",
+        "VVV-Venlo",
+        "Southampton",
+        "Sampdoria",
+        "Schalke 04",
+        "LA Galaxy"
+      ],
+      "known": 50
+    },
+    {
+      "id": "yuto-nagatomo",
+      "answer": "Yuto Nagatomo",
+      "clubs": [
+        "FC Tokyo",
+        "Cesena",
+        "Inter Milan",
+        "Galatasaray",
+        "Marseille",
+        "FC Tokyo"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "atsuto-uchida",
+      "answer": "Atsuto Uchida",
+      "clubs": [
+        "Kashima Antlers",
+        "Schalke 04",
+        "Union Berlin",
+        "Kashima Antlers"
+      ],
+      "known": 50
+    },
+    {
+      "id": "keisuke-honda",
+      "answer": "Keisuke Honda",
+      "clubs": [
+        "Nagoya Grampus",
+        "VVV-Venlo",
+        "CSKA Moscow",
+        "AC Milan",
+        "Pachuca",
+        "Melbourne Victory",
+        "Vitesse",
+        "Botafogo",
+        "Neftçi Baku"
+      ],
+      "known": 50
+    },
+    {
+      "id": "shinji-okazaki",
+      "answer": "Shinji Okazaki",
+      "clubs": [
+        "Shimizu S-Pulse",
+        "VfB Stuttgart",
+        "Mainz 05",
+        "Leicester City",
+        "Málaga",
+        "SD Huesca",
+        "Cartagena",
+        "Sint-Truiden"
+      ],
+      "known": 50
+    },
+    {
+      "id": "shinji-kagawa",
+      "answer": "Shinji Kagawa",
+      "clubs": [
+        "Cerezo Osaka",
+        "Borussia Dortmund",
+        "Manchester United",
+        "Borussia Dortmund",
+        "Beşiktaş",
+        "Real Zaragoza",
+        "PAOK",
+        "Sint-Truiden",
+        "Cerezo Osaka"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "tadanari-lee",
+      "answer": "Tadanari Lee",
+      "clubs": [
+        "FC Tokyo",
+        "Kashiwa Reysol",
+        "Sanfrecce Hiroshima",
+        "Southampton",
+        "FC Tokyo",
+        "Urawa Red Diamonds",
+        "Yokohama F. Marinos",
+        "Kyoto Sanga",
+        "Albirex Niigata (S)"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "jonathan-de-guzman",
+      "answer": "Jonathan de Guzmán",
+      "clubs": [
+        "Feyenoord",
+        "Mallorca",
+        "Villarreal",
+        "Swansea City",
+        "Napoli",
+        "Carpi",
+        "Chievo Verona",
+        "Eintracht Frankfurt",
+        "OFI Crete",
+        "Sparta Rotterdam"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "urby-emanuelson",
+      "answer": "Urby Emanuelson",
+      "clubs": [
+        "Ajax",
+        "AC Milan",
+        "Fulham",
+        "Roma",
+        "Atalanta",
+        "Hellas Verona",
+        "Sheffield Wednesday",
+        "FC Utrecht"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "ryan-babel",
+      "answer": "Ryan Babel",
+      "clubs": [
+        "Ajax",
+        "Liverpool",
+        "TSG Hoffenheim",
+        "Ajax",
+        "Kasımpaşa",
+        "Al Ain",
+        "Deportivo La Coruña",
+        "Beşiktaş",
+        "Fulham",
+        "Galatasaray",
+        "Ajax",
+        "Eyüpspor"
+      ],
+      "known": 50,
+      "loans": [
+        10
+      ]
+    },
+    {
+      "id": "royston-drenthe",
+      "answer": "Royston Drenthe",
+      "clubs": [
+        "Feyenoord",
+        "Real Madrid",
+        "Hércules",
+        "Everton",
+        "Alania Vladikavkaz",
+        "Reading",
+        "Sheffield Wednesday",
+        "Kayseri Erciyesspor",
+        "Baniyas",
+        "Sparta Rotterdam",
+        "Kozakken Boys",
+        "Racing Murcia",
+        "Real Murcia",
+        "Racing Mérida City",
+        "Kozakken Boys"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        6,
+        12
+      ]
+    },
+    {
+      "id": "victor-obinna",
+      "answer": "Victor Obinna",
+      "clubs": [
+        "Chievo Verona",
+        "Inter Milan",
+        "Málaga",
+        "West Ham United",
+        "Lokomotiv Moscow",
+        "Chievo Verona",
+        "MSV Duisburg",
+        "Darmstadt 98",
+        "Cape Town City"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "peter-odemwingie",
+      "answer": "Peter Odemwingie",
+      "clubs": [
+        "Bendel Insurance",
+        "La Louvière",
+        "Lille",
+        "Lokomotiv Moscow",
+        "West Bromwich Albion",
+        "Cardiff City",
+        "Stoke City",
+        "Bristol City",
+        "Rotherham United",
+        "Madura United"
+      ],
+      "known": 50,
+      "loans": [
+        7
+      ]
+    },
+    {
+      "id": "victor-anichebe",
+      "answer": "Victor Anichebe",
+      "clubs": [
+        "Everton",
+        "West Bromwich Albion",
+        "Sunderland",
+        "Beijing Enterprises Group"
+      ],
+      "known": 50
+    },
+    {
+      "id": "michael-bradley",
+      "answer": "Michael Bradley",
+      "clubs": [
+        "New York MetroStars",
+        "Heerenveen",
+        "Borussia Mönchengladbach",
+        "Aston Villa",
+        "Chievo Verona",
+        "Roma",
+        "Toronto FC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "brad-guzan",
+      "answer": "Brad Guzan",
+      "clubs": [
+        "Chivas USA",
+        "Aston Villa",
+        "Hull City",
+        "Middlesbrough",
+        "Atlanta United"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "brian-mcbride",
+      "answer": "Brian McBride",
+      "clubs": [
+        "VfL Wolfsburg",
+        "Columbus Crew",
+        "Preston North End",
+        "Columbus Crew",
+        "Everton",
+        "Fulham",
+        "Chicago Fire"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "vincent-kompany",
+      "answer": "Vincent Kompany",
+      "clubs": [
+        "Anderlecht",
+        "Hamburger SV",
+        "Manchester City",
+        "Anderlecht"
+      ],
+      "known": 50
+    },
+    {
+      "id": "thomas-vermaelen",
+      "answer": "Thomas Vermaelen",
+      "clubs": [
+        "Ajax",
+        "Arsenal",
+        "Barcelona",
+        "Roma",
+        "Vissel Kobe"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "sebastien-pocognoli",
+      "answer": "Sébastien Pocognoli",
+      "clubs": [
+        "Genk",
+        "AZ",
+        "Standard Liège",
+        "Hannover 96",
+        "West Bromwich Albion",
+        "Brighton",
+        "Standard Liège",
+        "Union SG"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "marouane-fellaini",
+      "answer": "Marouane Fellaini",
+      "clubs": [
+        "Standard Liège",
+        "Everton",
+        "Manchester United",
+        "Shandong Luneng"
+      ],
+      "known": 50
+    },
+    {
+      "id": "kevin-mirallas",
+      "answer": "Kevin Mirallas",
+      "clubs": [
+        "Lille",
+        "Saint-Étienne",
+        "Olympiacos",
+        "Everton",
+        "Olympiacos",
+        "Fiorentina",
+        "Royal Antwerp",
+        "Gaziantep",
+        "Moreirense",
+        "AEL Limassol"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "jan-vertonghen",
+      "answer": "Jan Vertonghen",
+      "clubs": [
+        "Ajax",
+        "Tottenham Hotspur",
+        "Benfica",
+        "Anderlecht"
+      ],
+      "known": 50
+    },
+    {
+      "id": "maarten-martens",
+      "answer": "Maarten Martens",
+      "clubs": [
+        "Anderlecht",
+        "RKC Waalwijk",
+        "AZ",
+        "PAOK",
+        "Cercle Brugge"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "mousa-dembele",
+      "answer": "Mousa Dembélé",
+      "clubs": [
+        "Germinal Beerschot",
+        "AZ",
+        "Fulham",
+        "Tottenham Hotspur",
+        "Guangzhou City"
+      ],
+      "known": 50
+    },
+    {
+      "id": "anthony-vanden-borre",
+      "answer": "Anthony Vanden Borre",
+      "clubs": [
+        "Anderlecht",
+        "Fiorentina",
+        "Genoa",
+        "Portsmouth",
+        "Genk",
+        "Anderlecht",
+        "Montpellier",
+        "TP Mazembe",
+        "Anderlecht"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "diego-alves",
+      "answer": "Diego Alves",
+      "clubs": [
+        "Atlético Mineiro",
+        "Almería",
+        "Valencia",
+        "Flamengo",
+        "Celta Vigo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "rafinha-de-souza",
+      "answer": "Rafinha de Souza",
+      "clubs": [
+        "Coritiba",
+        "Schalke 04",
+        "Genoa",
+        "Bayern Munich",
+        "Flamengo",
+        "Olympiacos",
+        "Grêmio",
+        "São Paulo",
+        "Coritiba"
+      ],
+      "known": 50
+    },
+    {
+      "id": "thiago-silva",
+      "answer": "Thiago Silva",
+      "clubs": [
+        "Juventude",
+        "Porto",
+        "Dynamo Moscow",
+        "Fluminense",
+        "AC Milan",
+        "Paris Saint-Germain",
+        "Chelsea",
+        "Fluminense",
+        "Porto",
+        "Fluminense"
+      ],
+      "known": 50
+    },
+    {
+      "id": "hernanes",
+      "answer": "Hernanes",
+      "clubs": [
+        "São Paulo",
+        "Santo André",
+        "Lazio",
+        "Inter Milan",
+        "Juventus",
+        "Hebei China Fortune",
+        "São Paulo",
+        "Sport Recife"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "lucas-leiva",
+      "answer": "Lucas Leiva",
+      "clubs": [
+        "Grêmio",
+        "Liverpool",
+        "Lazio",
+        "Grêmio"
+      ],
+      "known": 50
+    },
+    {
+      "id": "alexandre-pato",
+      "answer": "Alexandre Pato",
+      "clubs": [
+        "Internacional",
+        "AC Milan",
+        "Corinthians",
+        "São Paulo",
+        "Chelsea",
+        "Villarreal",
+        "Tianjin Quanjian",
+        "São Paulo",
+        "Orlando City",
+        "São Paulo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ramires",
+      "answer": "Ramires",
+      "clubs": [
+        "Joinville",
+        "Cruzeiro",
+        "Benfica",
+        "Chelsea",
+        "Jiangsu Suning",
+        "Palmeiras"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jo-alves",
+      "answer": "Jô Alves",
+      "clubs": [
+        "Corinthians",
+        "CSKA Moscow",
+        "Manchester City",
+        "Everton",
+        "Galatasaray",
+        "Internacional",
+        "Atlético Mineiro",
+        "Al Shabab",
+        "Jiangsu Suning",
+        "Corinthians",
+        "Nagoya Grampus",
+        "Corinthians",
+        "Ceará",
+        "Al-Jabalain",
+        "Amazonas",
+        "Itabirito"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "rafael-sobis",
+      "answer": "Rafael Sóbis",
+      "clubs": [
+        "Internacional",
+        "Real Betis",
+        "Al Jazira",
+        "Internacional",
+        "Fluminense",
+        "Tigres UANL",
+        "Cruzeiro",
+        "Internacional",
+        "Ceará",
+        "Cruzeiro"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "thiago-neves",
+      "answer": "Thiago Neves",
+      "clubs": [
+        "Paraná",
+        "Vegalta Sendai",
+        "Fluminense",
+        "Hamburger SV",
+        "Fluminense",
+        "Al Hilal",
+        "Flamengo",
+        "Fluminense",
+        "Al Hilal",
+        "Al Jazira",
+        "Cruzeiro",
+        "Grêmio",
+        "Sport Recife"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "dong-fangzhuo",
+      "answer": "Dong Fangzhuo",
+      "clubs": [
+        "Dalian Sidelong",
+        "Dalian Shide",
+        "Manchester United",
+        "Royal Antwerp",
+        "Dalian Shide",
+        "Legia Warsaw",
+        "Portimonense",
+        "Mika",
+        "Hunan Billows",
+        "Hebei Zhongji"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "andre-bikey",
+      "answer": "André Bikey",
+      "clubs": [
+        "Marco",
+        "Paços de Ferreira",
+        "AVS",
+        "União de Leiria",
+        "Shinnik Yaroslavl",
+        "Lokomotiv Moscow",
+        "Reading",
+        "Burnley",
+        "Bristol City",
+        "Middlesbrough",
+        "Panetolikos",
+        "Charlton Athletic",
+        "NorthEast United",
+        "Pune City",
+        "Port Vale",
+        "Jamshedpur",
+        "ATK",
+        "CF Igualada"
+      ],
+      "known": 50,
+      "loans": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "marc-mboua",
+      "answer": "Marc Mboua",
+      "clubs": [
+        "Real Bamako",
+        "Zamalek",
+        "Feignies",
+        "SC Cambuur",
+        "Fortuna Sittard",
+        "Al Ittihad",
+        "Smouha",
+        "Beni Sweif",
+        "Al-Hilal SC (Benghazi)",
+        "El Entag El Harby",
+        "Toulouse Rodéo FC",
+        "Aurillac",
+        "Muret"
+      ],
+      "known": 50
+    },
+    {
+      "id": "nicolas-n-koulou",
+      "answer": "Nicolas N'Koulou",
+      "clubs": [
+        "AS Monaco",
+        "Marseille",
+        "Lyon",
+        "Torino",
+        "Watford",
+        "Aris Thessaloniki",
+        "Gaziantep",
+        "Amedspor",
+        "Sakaryaspor"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "georges-mandjeck",
+      "answer": "Georges Mandjeck",
+      "clubs": [
+        "Kadji Sports Academy",
+        "VfB Stuttgart",
+        "1. FC Kaiserslautern",
+        "Stade Rennais",
+        "Auxerre",
+        "Kayseri Erciyesspor",
+        "FC Metz",
+        "Sparta Prague",
+        "FC Metz",
+        "Maccabi Haifa",
+        "Waasland-Beveren",
+        "Kocaelispor",
+        "Nea Salamis",
+        "Ironi Kiryat Shmona"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "alexis-enam-mendomo",
+      "answer": "Alexis Enam Mendomo",
+      "clubs": [
+        "Bamenda",
+        "Les Astres",
+        "Al Ittihad",
+        "Club Africain",
+        "Zamalek",
+        "Al-Raed",
+        "IR Tanger"
+      ],
+      "known": 50
+    },
+    {
+      "id": "aurelien-chedjou",
+      "answer": "Aurélien Chedjou",
+      "clubs": [
+        "Pau FC",
+        "Auxerre",
+        "Rouen",
+        "Lille",
+        "Galatasaray",
+        "Başakşehir",
+        "Bursaspor",
+        "Amiens",
+        "Adana Demirspor"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "emiliano-viviano",
+      "answer": "Emiliano Viviano",
+      "clubs": [
+        "Brescia",
+        "Cesena",
+        "Bologna",
+        "Inter Milan",
+        "Palermo",
+        "Fiorentina",
+        "Arsenal",
+        "Sampdoria",
+        "Sporting CP",
+        "SPAL",
+        "Fatih Karagümrük",
+        "Ascoli"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        5,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "paolo-de-ceglie",
+      "answer": "Paolo De Ceglie",
+      "clubs": [
+        "Juventus",
+        "Siena",
+        "Genoa",
+        "Parma",
+        "Marseille",
+        "Servette",
+        "Miami Beach"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "antonio-nocerino",
+      "answer": "Antonio Nocerino",
+      "clubs": [
+        "Juventus",
+        "Avellino",
+        "Genoa",
+        "Catanzaro",
+        "Crotone",
+        "ACR Messina",
+        "Piacenza",
+        "Juventus",
+        "Palermo",
+        "AC Milan",
+        "West Ham United",
+        "Torino",
+        "Parma",
+        "Orlando City",
+        "Benevento"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4,
+        5,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "domenico-criscito",
+      "answer": "Domenico Criscito",
+      "clubs": [
+        "Genoa",
+        "Juventus",
+        "Genoa",
+        "Zenit St. Petersburg",
+        "Genoa",
+        "Toronto FC",
+        "Genoa"
+      ],
+      "known": 50
+    },
+    {
+      "id": "riccardo-montolivo",
+      "answer": "Riccardo Montolivo",
+      "clubs": [
+        "Atalanta",
+        "Fiorentina",
+        "AC Milan"
+      ],
+      "known": 50
+    },
+    {
+      "id": "claudio-marchisio",
+      "answer": "Claudio Marchisio",
+      "clubs": [
+        "Juventus",
+        "Empoli",
+        "Zenit St. Petersburg"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "tommaso-rocchi",
+      "answer": "Tommaso Rocchi",
+      "clubs": [
+        "Juventus",
+        "Pro Patria",
+        "Fermana",
+        "Saronno",
+        "Como",
+        "Treviso",
+        "Empoli",
+        "Lazio",
+        "Inter Milan",
+        "Calcio Padova",
+        "Haladás",
+        "Tatabánya"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "sebastian-giovinco",
+      "answer": "Sebastian Giovinco",
+      "clubs": [
+        "Juventus",
+        "Empoli",
+        "Parma",
+        "Juventus",
+        "Toronto FC",
+        "Al Hilal",
+        "Sampdoria"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "park-chu-young",
+      "answer": "Park Chu-young",
+      "clubs": [
+        "FC Seoul",
+        "AS Monaco",
+        "Arsenal",
+        "Celta Vigo",
+        "Watford",
+        "Al Shabab",
+        "FC Seoul",
+        "Ulsan HD"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "lee-chung-yong",
+      "answer": "Lee Chung-yong",
+      "clubs": [
+        "FC Seoul",
+        "Bolton Wanderers",
+        "Crystal Palace",
+        "VfL Bochum",
+        "Ulsan Hyundai",
+        "Incheon United"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ki-sung-yueng",
+      "answer": "Ki Sung-yueng",
+      "clubs": [
+        "FC Seoul",
+        "Celtic",
+        "Swansea City",
+        "Sunderland",
+        "Newcastle United",
+        "Mallorca",
+        "FC Seoul",
+        "Pohang Steelers"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "lee-keun-ho",
+      "answer": "Lee Keun-ho",
+      "clubs": [
+        "Incheon United",
+        "Daegu FC",
+        "Júbilo Iwata",
+        "Gamba Osaka",
+        "Ulsan Hyundai",
+        "Sangju Sangmu",
+        "El Jaish",
+        "Jeonbuk Hyundai Motors",
+        "Jeju United",
+        "Gangwon FC",
+        "Ulsan Hyundai",
+        "Daegu FC"
+      ],
+      "known": 50,
+      "loans": [
+        5,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "jack-butland",
+      "answer": "Jack Butland",
+      "clubs": [
+        "Birmingham City",
+        "Cheltenham Town",
+        "Stoke City",
+        "Birmingham City",
+        "Barnsley",
+        "Leeds United",
+        "Derby County",
+        "Crystal Palace",
+        "Manchester United",
+        "Rangers",
+        "Hull City"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "neil-taylor",
+      "answer": "Neil Taylor",
+      "clubs": [
+        "Wrexham",
+        "Swansea City",
+        "Aston Villa",
+        "Middlesbrough"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ryan-bertrand",
+      "answer": "Ryan Bertrand",
+      "clubs": [
+        "Chelsea",
+        "Bournemouth",
+        "Oldham Athletic",
+        "Norwich City",
+        "Reading",
+        "Nottingham Forest",
+        "Aston Villa",
+        "Southampton",
+        "Leicester City"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "steven-caulker",
+      "answer": "Steven Caulker",
+      "clubs": [
+        "Tottenham Hotspur",
+        "Yeovil Town",
+        "Bristol City",
+        "Swansea City",
+        "Cardiff City",
+        "Queens Park Rangers",
+        "Southampton",
+        "Liverpool",
+        "Dundee",
+        "Alanyaspor",
+        "Fenerbahçe",
+        "Gaziantep",
+        "Fatih Karagümrük",
+        "Wigan Athletic",
+        "Málaga City",
+        "Ankara Keçiörengücü",
+        "Stjarnan"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "craig-dawson",
+      "answer": "Craig Dawson",
+      "clubs": [
+        "Rochdale",
+        "West Bromwich Albion",
+        "West Ham United",
+        "Watford",
+        "Wolverhampton Wanderers"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "joe-allen",
+      "answer": "Joe Allen",
+      "clubs": [
+        "Swansea City",
+        "Liverpool",
+        "Stoke City",
+        "Swansea City"
+      ],
+      "known": 50
+    },
+    {
+      "id": "daniel-sturridge",
+      "answer": "Daniel Sturridge",
+      "clubs": [
+        "Manchester City",
+        "Chelsea",
+        "Bolton Wanderers",
+        "Liverpool",
+        "West Bromwich Albion",
+        "Trabzonspor",
+        "Perth Glory"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "craig-bellamy",
+      "answer": "Craig Bellamy",
+      "clubs": [
+        "Norwich City",
+        "Coventry City",
+        "Newcastle United",
+        "Celtic",
+        "Blackburn Rovers",
+        "Liverpool",
+        "West Ham United",
+        "Manchester City",
+        "Liverpool",
+        "Cardiff City"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "ryan-giggs",
+      "answer": "Ryan Giggs",
+      "clubs": [
+        "Manchester United"
+      ],
+      "known": 50
+    },
+    {
+      "id": "james-tomkins",
+      "answer": "James Tomkins",
+      "clubs": [
+        "West Ham United",
+        "Derby County",
+        "Crystal Palace"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "jack-cork",
+      "answer": "Jack Cork",
+      "clubs": [
+        "Chelsea",
+        "Bournemouth",
+        "Scunthorpe United",
+        "Watford",
+        "Coventry City",
+        "Southampton",
+        "Swansea City",
+        "Burnley"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "micah-richards",
+      "answer": "Micah Richards",
+      "clubs": [
+        "Manchester City",
+        "Fiorentina",
+        "Aston Villa"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "aaron-ramsey",
+      "answer": "Aaron Ramsey",
+      "clubs": [
+        "Cardiff City",
+        "Arsenal",
+        "Juventus",
+        "Rangers",
+        "OGC Nice",
+        "Cardiff City"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "scott-sinclair",
+      "answer": "Scott Sinclair",
+      "clubs": [
+        "Bristol Rovers",
+        "Chelsea",
+        "Plymouth Argyle",
+        "Queens Park Rangers",
+        "Charlton Athletic",
+        "Crystal Palace",
+        "Birmingham City",
+        "Wigan Athletic",
+        "Swansea City",
+        "Manchester City",
+        "West Bromwich Albion",
+        "Aston Villa",
+        "Celtic",
+        "Preston North End",
+        "Bristol Rovers"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "marvin-sordell",
+      "answer": "Marvin Sordell",
+      "clubs": [
+        "Watford",
+        "Wealdstone",
+        "Tranmere Rovers",
+        "Bolton Wanderers",
+        "Charlton Athletic",
+        "Burnley",
+        "Colchester United",
+        "Coventry City",
+        "Burton Albion",
+        "Northampton Town",
+        "Kettering Town",
+        "Rayners Lane",
+        "AS London",
+        "Uxbridge"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        4,
+        9
+      ]
+    },
+    {
+      "id": "jason-steele",
+      "answer": "Jason Steele",
+      "clubs": [
+        "Middlesbrough",
+        "Northampton Town",
+        "Blackburn Rovers",
+        "Sunderland",
+        "Brighton"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "saliou-ciss",
+      "answer": "Saliou Ciss",
+      "clubs": [
+        "Tromsø",
+        "Valenciennes",
+        "Angers",
+        "Valenciennes",
+        "Nancy",
+        "Entente FC"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "pape-souare",
+      "answer": "Pape Souare",
+      "clubs": [
+        "Lille",
+        "Stade de Reims",
+        "Crystal Palace",
+        "Troyes",
+        "Charlton Athletic",
+        "Morecambe",
+        "Motherwell",
+        "AFC Croydon Athletic",
+        "Ebbsfleet United"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "moussa-konate",
+      "answer": "Moussa Konaté",
+      "clubs": [
+        "Toure Kunda de Mbour",
+        "Krasnodar",
+        "Genoa",
+        "Sion",
+        "Amiens",
+        "Dijon FCO",
+        "Espérance de Tunis",
+        "Sivasspor",
+        "Dinamo Batumi",
+        "Bourges"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "cheikhou-kouyate",
+      "answer": "Cheikhou Kouyaté",
+      "clubs": [
+        "Anderlecht",
+        "West Ham United",
+        "Crystal Palace",
+        "Nottingham Forest",
+        "Amedspor"
+      ],
+      "known": 50
+    },
+    {
+      "id": "kara-mbodj",
+      "answer": "Kara Mbodj",
+      "clubs": [
+        "Diambars FC",
+        "Tromsø",
+        "Genk",
+        "Anderlecht",
+        "FC Nantes",
+        "Al-Sailiya"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "sadio-mane",
+      "answer": "Sadio Mané",
+      "clubs": [
+        "FC Metz",
+        "Red Bull Salzburg",
+        "Southampton",
+        "Liverpool",
+        "Bayern Munich",
+        "Al Nassr"
+      ],
+      "known": 50
+    },
+    {
+      "id": "mohamed-diame",
+      "answer": "Mohamed Diamé",
+      "clubs": [
+        "Linares",
+        "Rayo Vallecano",
+        "Wigan Athletic",
+        "West Ham United",
+        "Hull City",
+        "Newcastle United",
+        "Al-Ahli",
+        "Fuenlabrada",
+        "Al-Sailiya"
+      ],
+      "known": 50
+    },
+    {
+      "id": "idrissa-gueye",
+      "answer": "Idrissa Gueye",
+      "clubs": [
+        "Diambars",
+        "Lille",
+        "Aston Villa",
+        "Everton",
+        "Paris Saint-Germain",
+        "Everton",
+        "Al-Diriyah"
+      ],
+      "known": 50
+    },
+    {
+      "id": "omar-abdulrahman-amouri",
+      "answer": "Omar Abdulrahman Amouri",
+      "clubs": [
+        "Al Ain",
+        "Al Hilal",
+        "Al Jazira",
+        "Shabab Al-Ahli",
+        "Al Wasl"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "sebastian-coates",
+      "answer": "Sebastián Coates",
+      "clubs": [
+        "Nacional",
+        "Liverpool",
+        "Sunderland",
+        "Sporting CP",
+        "Nacional"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "edinson-cavani",
+      "answer": "Edinson Cavani",
+      "clubs": [
+        "Danubio",
+        "Palermo",
+        "Napoli",
+        "Paris Saint-Germain",
+        "Manchester United",
+        "Valencia",
+        "Boca Juniors"
+      ],
+      "known": 50
+    },
+    {
+      "id": "abel-hernandez",
+      "answer": "Abel Hernández",
+      "clubs": [
+        "Central Español",
+        "Peñarol",
+        "Palermo",
+        "Hull City",
+        "CSKA Moscow",
+        "Al-Ahli",
+        "Internacional",
+        "Fluminense",
+        "Atlético San Luis",
+        "Peñarol",
+        "Rosario Central",
+        "Liverpool (Montevideo)",
+        "Peñarol"
+      ],
+      "known": 50
+    },
+    {
+      "id": "luis-suarez",
+      "answer": "Luis Suárez",
+      "clubs": [
+        "Nacional",
+        "FC Groningen",
+        "Ajax",
+        "Liverpool",
+        "Barcelona",
+        "Atlético Madrid",
+        "Nacional",
+        "Grêmio",
+        "Inter Miami"
+      ],
+      "known": 50
+    },
+    {
+      "id": "gaston-ramirez",
+      "answer": "Gastón Ramírez",
+      "clubs": [
+        "Peñarol",
+        "Bologna",
+        "Southampton",
+        "Hull City",
+        "Middlesbrough",
+        "Sampdoria",
+        "Monza",
+        "Virtus Entella",
+        "San Lorenzo",
+        "Peñarol",
+        "Miramar Misiones",
+        "Boston River"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "nicolas-lodeiro",
+      "answer": "Nicolás Lodeiro",
+      "clubs": [
+        "Nacional",
+        "Ajax",
+        "Botafogo",
+        "Corinthians",
+        "Boca Juniors",
+        "Seattle Sounders",
+        "Orlando City",
+        "Houston Dynamo",
+        "Nacional"
+      ],
+      "known": 50
+    },
+    {
+      "id": "bruno-ecuele-manga",
+      "answer": "Bruno Ecuele Manga",
+      "clubs": [
+        "Bordeaux",
+        "Rodez",
+        "Angers",
+        "FC Lorient",
+        "Cardiff City",
+        "Dijon FCO",
+        "Belfort",
+        "Chamois Niortais",
+        "Paris 13 Atletico"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "pierre-emerick-aubameyang",
+      "answer": "Pierre-Emerick Aubameyang",
+      "clubs": [
+        "AC Milan",
+        "Dijon FCO",
+        "Lille",
+        "AS Monaco",
+        "Saint-Étienne",
+        "Borussia Dortmund",
+        "Arsenal",
+        "Barcelona",
+        "Chelsea",
+        "Marseille",
+        "Al Qadsiah",
+        "Deportivo La Coruña"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "andre-biyogo-poko",
+      "answer": "André Biyogo Poko",
+      "clubs": [
+        "US Bitam",
+        "Bordeaux",
+        "Karabükspor",
+        "Göztepe",
+        "Altay",
+        "Al-Khaleej",
+        "Hapoel Be'er Sheva",
+        "Istra 1961",
+        "Amedspor",
+        "Sariyer"
+      ],
+      "known": 50,
+      "loans": [
+        9
+      ]
+    },
+    {
+      "id": "carlos-salcido",
+      "answer": "Carlos Salcido",
+      "clubs": [
+        "Guadalajara",
+        "PSV Eindhoven",
+        "Fulham",
+        "Tigres UANL",
+        "Guadalajara",
+        "Veracruz"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "hector-herrera",
+      "answer": "Héctor Herrera",
+      "clubs": [
+        "Pachuca",
+        "Porto",
+        "Atlético Madrid",
+        "Houston Dynamo",
+        "Toluca",
+        "Houston Dynamo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "marco-fabian",
+      "answer": "Marco Fabián",
+      "clubs": [
+        "Guadalajara",
+        "Cruz Azul",
+        "Eintracht Frankfurt",
+        "Philadelphia Union",
+        "Al Sadd",
+        "Juárez",
+        "Mazatlán",
+        "UE Santa Coloma",
+        "Empire Strykers (indoor)",
+        "Rànger's"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "oribe-peralta",
+      "answer": "Oribe Peralta",
+      "clubs": [
+        "Morelia",
+        "Club León",
+        "CF Monterrey",
+        "Guadalajara",
+        "Santos Laguna",
+        "Chiapas",
+        "Club América",
+        "Guadalajara"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "javier-aquino",
+      "answer": "Javier Aquino",
+      "clubs": [
+        "Cruz Azul",
+        "Villarreal",
+        "Rayo Vallecano",
+        "Tigres UANL",
+        "Juárez"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "raul-jimenez",
+      "answer": "Raúl Jiménez",
+      "clubs": [
+        "Club América",
+        "Atlético Madrid",
+        "Benfica",
+        "Wolverhampton Wanderers",
+        "Fulham",
+        "Wolverhampton Wanderers"
+      ],
+      "known": 50
+    },
+    {
+      "id": "diego-reyes",
+      "answer": "Diego Reyes",
+      "clubs": [
+        "Club América",
+        "Porto",
+        "Real Sociedad",
+        "Espanyol",
+        "Fenerbahçe",
+        "Leganés",
+        "Tigres UANL",
+        "Querétaro"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "kim-bo-kyung",
+      "answer": "Kim Bo-kyung",
+      "clubs": [
+        "Cerezo Osaka",
+        "Oita Trinita",
+        "Cardiff City",
+        "Wigan Athletic",
+        "Matsumoto Yamaga",
+        "Jeonbuk Hyundai Motors",
+        "Kashiwa Reysol",
+        "Ulsan Hyundai",
+        "Jeonbuk Hyundai Motors",
+        "Suwon Samsung Bluewings",
+        "FC Anyang"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "ji-dong-won",
+      "answer": "Ji Dong-won",
+      "clubs": [
+        "Jeonnam Dragons",
+        "Sunderland",
+        "FC Augsburg",
+        "Darmstadt 98",
+        "Mainz 05",
+        "Eintracht Braunschweig",
+        "FC Seoul",
+        "Suwon FC",
+        "Macarthur FC"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "koo-ja-cheol",
+      "answer": "Koo Ja-cheol",
+      "clubs": [
+        "Jeju United",
+        "VfL Wolfsburg",
+        "FC Augsburg",
+        "Mainz 05",
+        "FC Augsburg",
+        "Al Gharafa",
+        "Al Khor",
+        "Jeju United"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "diego-benaglio",
+      "answer": "Diego Benaglio",
+      "clubs": [
+        "VfB Stuttgart",
+        "Nacional",
+        "VfL Wolfsburg",
+        "AS Monaco"
+      ],
+      "known": 50
+    },
+    {
+      "id": "fabian-frei",
+      "answer": "Fabian Frei",
+      "clubs": [
+        "Basel",
+        "St. Gallen",
+        "Mainz 05",
+        "Basel",
+        "Winterthur"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "pajtim-kasami",
+      "answer": "Pajtim Kasami",
+      "clubs": [
+        "Bellinzona",
+        "Palermo",
+        "Fulham",
+        "Luzern",
+        "Olympiacos",
+        "Nottingham Forest",
+        "Sion",
+        "Basel",
+        "Olympiacos",
+        "Sampdoria",
+        "Sion",
+        "Winterthur"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "admir-mehmedi",
+      "answer": "Admir Mehmedi",
+      "clubs": [
+        "Zürich",
+        "Dynamo Kyiv",
+        "SC Freiburg",
+        "Bayer Leverkusen",
+        "VfL Wolfsburg",
+        "Antalyaspor"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "josip-drmic",
+      "answer": "Josip Drmić",
+      "clubs": [
+        "Zürich",
+        "1. FC Nürnberg",
+        "Bayer Leverkusen",
+        "Borussia Mönchengladbach",
+        "Hamburger SV",
+        "Norwich City",
+        "Rijeka",
+        "Dinamo Zagreb"
+      ],
+      "known": 50,
+      "loans": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "steven-zuber",
+      "answer": "Steven Zuber",
+      "clubs": [
+        "Grasshopper",
+        "CSKA Moscow",
+        "TSG Hoffenheim",
+        "VfB Stuttgart",
+        "Eintracht Frankfurt",
+        "AEK Athens",
+        "Zürich",
+        "Atromitos"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "timm-klose",
+      "answer": "Timm Klose",
+      "clubs": [
+        "FC Thun",
+        "1. FC Nürnberg",
+        "VfL Wolfsburg",
+        "Norwich City",
+        "Basel",
+        "Bristol City"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "fabian-schar",
+      "answer": "Fabian Schär",
+      "clubs": [
+        "Basel",
+        "TSG Hoffenheim",
+        "Deportivo La Coruña",
+        "Newcastle United"
+      ],
+      "known": 50
+    },
+    {
+      "id": "aleksander-hleb",
+      "answer": "Aleksander Hleb",
+      "clubs": [
+        "Dinamo-Juni Minsk",
+        "BATE Borisov",
+        "VfB Stuttgart",
+        "Arsenal",
+        "Barcelona",
+        "VfB Stuttgart",
+        "Birmingham City",
+        "VfL Wolfsburg",
+        "Krylia Sovetov Samara",
+        "BATE Borisov",
+        "Konyaspor",
+        "Gençlerbirliği",
+        "BATE Borisov",
+        "Gençlerbirliği",
+        "BATE Borisov",
+        "Krylia Sovetov Samara",
+        "BATE Borisov",
+        "Isloch Minsk Raion"
+      ],
+      "known": 50,
+      "loans": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "juan-jesus",
+      "answer": "Juan Jesus",
+      "clubs": [
+        "Internacional",
+        "Inter Milan",
+        "Roma",
+        "Napoli",
+        "Venezia"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lucas-moura",
+      "answer": "Lucas Moura",
+      "clubs": [
+        "São Paulo",
+        "Paris Saint-Germain",
+        "Tottenham Hotspur",
+        "São Paulo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "leandro-damiao",
+      "answer": "Leandro Damião",
+      "clubs": [
+        "Atlético Ibirama",
+        "XV de Indaial",
+        "Marcílio Dias",
+        "Cidade Azul",
+        "Internacional",
+        "Santos",
+        "Cruzeiro",
+        "Real Betis",
+        "Flamengo",
+        "Internacional",
+        "Kawasaki Frontale",
+        "Coritiba"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "oscar",
+      "answer": "Oscar",
+      "clubs": [
+        "São Paulo",
+        "Internacional",
+        "Chelsea",
+        "Shanghai SIPG",
+        "São Paulo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "hulk",
+      "answer": "Hulk",
+      "clubs": [
+        "Vitória",
+        "Kawasaki Frontale",
+        "Consadole Sapporo",
+        "Tokyo Verdy",
+        "Porto",
+        "Zenit St. Petersburg",
+        "Shanghai SIPG",
+        "Atlético Mineiro",
+        "Fluminense"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "danilo-luiz-da-silva",
+      "answer": "Danilo Luiz Da Silva",
+      "clubs": [
+        "Santos",
+        "Porto",
+        "Real Madrid",
+        "Manchester City",
+        "Juventus",
+        "Flamengo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "alex-sandro",
+      "answer": "Alex Sandro",
+      "clubs": [
+        "Athletico Paranaense",
+        "Santos",
+        "Porto",
+        "Juventus",
+        "Flamengo"
+      ],
+      "known": 50
+    },
+    {
+      "id": "neto-norberto",
+      "answer": "Neto Norberto",
+      "clubs": [
+        "Athletico Paranaense",
+        "Fiorentina",
+        "Juventus",
+        "Valencia",
+        "Barcelona",
+        "Bournemouth",
+        "Arsenal",
+        "Botafogo",
+        "Juventus"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "paulo-ganso",
+      "answer": "Paulo Ganso",
+      "clubs": [
+        "Santos",
+        "São Paulo",
+        "Sevilla",
+        "Fluminense",
+        "Grêmio",
+        "Fluminense"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ahmed-el-shenawy",
+      "answer": "Ahmed El Shenawy",
+      "clubs": [
+        "Al Masry",
+        "Zamalek",
+        "Pyramids"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "mahmoud-alaa-el-din",
+      "answer": "Mahmoud Alaa El-Din",
+      "clubs": [
+        "Haras El Hodoud",
+        "Wadi Degla",
+        "Zamalek",
+        "Al Ittihad",
+        "Asswehly",
+        "Al Ittihad"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "ali-fathy",
+      "answer": "Ali Fathy",
+      "clubs": [
+        "El Mokawloon",
+        "Nacional",
+        "Zamalek"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "omar-gaber",
+      "answer": "Omar Gaber",
+      "clubs": [
+        "Zamalek",
+        "Basel",
+        "Los Angeles",
+        "Pyramids",
+        "Tala'ea El Gaish",
+        "Zamalek"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "mohamed-aboutrika",
+      "answer": "Mohamed Aboutrika",
+      "clubs": [
+        "Tersana",
+        "Al Ahly",
+        "Baniyas"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "ahmed-fathy",
+      "answer": "Ahmed Fathy",
+      "clubs": [
+        "Ismaily",
+        "Sheffield United",
+        "Al Ahly",
+        "Kazma",
+        "Hull City",
+        "Umm Salal",
+        "Al Ahly",
+        "Pyramids"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "shehab-el-din-ahmed",
+      "answer": "Shehab El Din Ahmed",
+      "clubs": [
+        "Al Ahly",
+        "Tala'ea El Gaish",
+        "Petrojet",
+        "El Entag El Harby",
+        "Al Assiouty",
+        "Al-Bukayriyah",
+        "Al-Taqadom"
+      ],
+      "known": 50
+    },
+    {
+      "id": "marwan-mohsen",
+      "answer": "Marwan Mohsen",
+      "clubs": [
+        "Petrojet",
+        "Gil Vicente",
+        "Ismaily",
+        "Al Ahly",
+        "Future",
+        "El Gouna"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ahmed-hegazy",
+      "answer": "Ahmed Hegazy",
+      "clubs": [
+        "Ismaily",
+        "Fiorentina",
+        "Perugia",
+        "Al Ahly",
+        "West Bromwich Albion",
+        "Al Ittihad",
+        "Neom"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "emad-motaeb",
+      "answer": "Emad Motaeb",
+      "clubs": [
+        "Al Ahly",
+        "Al Masry",
+        "Ittihad Gada",
+        "El Taawon"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "mohamed-salah",
+      "answer": "Mohamed Salah",
+      "clubs": [
+        "Al-Mokawloon",
+        "Basel",
+        "Chelsea",
+        "Fiorentina",
+        "Roma",
+        "Liverpool",
+        "Trabzonspor"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "islam-ramadan",
+      "answer": "Islam Ramadan",
+      "clubs": [
+        "Haras El Hodoud",
+        "Al Ittihad Tripoli",
+        "El Entag El Harby",
+        "El Raja",
+        "Olympic",
+        "Ala'ab Damanhour"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "hossam-hassan-abdalla",
+      "answer": "Hossam Hassan Abdalla",
+      "clubs": [
+        "Al Masry",
+        "Çaykur Rizespor",
+        "Gil Vicente",
+        "Al Ittihad",
+        "Smouha",
+        "El Sharkia",
+        "Al-Mokawloon",
+        "Wej",
+        "Cerámica Cleopatra"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "saleh-gomaa",
+      "answer": "Saleh Gomaa",
+      "clubs": [
+        "ENPPI",
+        "Nacional",
+        "Al Ahly",
+        "Al Faisaly",
+        "Cerámica Cleopatra",
+        "Ismaily",
+        "Al-Karkh"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "saad-samir",
+      "answer": "Saad Samir",
+      "clubs": [
+        "Al Ahly",
+        "El Mokawloon",
+        "Al Masry",
+        "Modern Sport FC",
+        "Cerámica Cleopatra"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ahmed-magdi",
+      "answer": "Ahmed Magdi",
+      "clubs": [
+        "Ghazl El Mahalla",
+        "Smouha",
+        "Wadi Degla",
+        "El Gouna",
+        "El Entag El Harby",
+        "Al-Wehda",
+        "Zamalek",
+        "Misr Lel Makkasa",
+        "El Gouna",
+        "El Mokawloon",
+        "Pioneers FC",
+        "Petrojet FC",
+        "Ghazl El Mahalla"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "mohamed-elneny",
+      "answer": "Mohamed Elneny",
+      "clubs": [
+        "Al-Mokawloon",
+        "Basel",
+        "Arsenal",
+        "Beşiktaş",
+        "Al Jazira",
+        "Levadiakos"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "mohamed-bassam",
+      "answer": "Mohamed Bassam",
+      "clubs": [
+        "Tala'ea El Gaish",
+        "Cerámica Cleopatra"
+      ],
+      "known": 50
+    },
+    {
+      "id": "andy-najar",
+      "answer": "Andy Najar",
+      "clubs": [
+        "DC United",
+        "Anderlecht",
+        "Los Angeles FC",
+        "DC United",
+        "Olimpia",
+        "Nashville SC"
+      ],
+      "known": 50,
+      "loans": [
+        1
+      ]
+    },
+    {
+      "id": "roger-espinoza",
+      "answer": "Roger Espinoza",
+      "clubs": [
+        "Arizona Sahuaros",
+        "Sporting Kansas City",
+        "Wigan Athletic",
+        "Sporting Kansas City",
+        "Swope Park Rangers",
+        "Des Moines Menace"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "maynor-figueroa",
+      "answer": "Maynor Figueroa",
+      "clubs": [
+        "Victoria",
+        "Olimpia",
+        "Wigan Athletic",
+        "Hull City",
+        "Wigan Athletic",
+        "Colorado Rapids",
+        "FC Dallas",
+        "Houston Dynamo"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hiroki-sakai",
+      "answer": "Hiroki Sakai",
+      "clubs": [
+        "Kashiwa Reysol",
+        "Hannover 96",
+        "Marseille",
+        "Urawa Red Diamonds",
+        "Auckland FC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "gotoku-sakai",
+      "answer": "Gotoku Sakai",
+      "clubs": [
+        "Albirex Niigata",
+        "VfB Stuttgart",
+        "Hamburger SV",
+        "Vissel Kobe"
+      ],
+      "known": 50
+    },
+    {
+      "id": "takashi-usami",
+      "answer": "Takashi Usami",
+      "clubs": [
+        "Gamba Osaka",
+        "Bayern Munich",
+        "1899 Hoffenheim",
+        "FC Augsburg",
+        "Fortuna Düsseldorf",
+        "Gamba Osaka"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "hiroshi-kiyotake",
+      "answer": "Hiroshi Kiyotake",
+      "clubs": [
+        "Cerezo Osaka",
+        "1. FC Nürnberg",
+        "Hannover 96",
+        "Sevilla",
+        "Cerezo Osaka",
+        "Sagan Tosu",
+        "Oita Trinita"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "nordin-amrabat",
+      "answer": "Nordin Amrabat",
+      "clubs": [
+        "Omniworld",
+        "VVV-Venlo",
+        "PSV Eindhoven",
+        "Kayserispor",
+        "Galatasaray",
+        "Málaga",
+        "Watford",
+        "Leganés",
+        "Al Nassr",
+        "AEK Athens",
+        "Hull City",
+        "Wydad Casablanca",
+        "FC Utrecht"
+      ],
+      "known": 50,
+      "loans": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "abdelaziz-barrada",
+      "answer": "Abdelaziz Barrada",
+      "clubs": [
+        "Sénart-Moissy",
+        "Getafe",
+        "Al Jazira",
+        "Marseille",
+        "Al Nasr (Dubai)",
+        "Antalyaspor",
+        "Gimnàstic",
+        "Al Shahania",
+        "Lusitanos Saint-Maur"
+      ],
+      "known": 50,
+      "loans": [
+        6
+      ]
+    },
+    {
+      "id": "houssine-kharja",
+      "answer": "Houssine Kharja",
+      "clubs": [
+        "Ternana",
+        "Roma",
+        "Piacenza",
+        "Siena",
+        "Genoa",
+        "Inter Milan",
+        "Fiorentina",
+        "Al Arabi",
+        "FC Sochaux",
+        "FCSB"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "yassine-bounou",
+      "answer": "Yassine Bounou",
+      "clubs": [
+        "Wydad Casablanca",
+        "Atlético Madrid",
+        "Real Zaragoza",
+        "Girona",
+        "Sevilla",
+        "Al Hilal"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "cesar-azpilicueta",
+      "answer": "César Azpilicueta",
+      "clubs": [
+        "CA Osasuna",
+        "Marseille",
+        "Chelsea",
+        "Atlético Madrid",
+        "Sevilla"
+      ],
+      "known": 50
+    },
+    {
+      "id": "alvaro-dominguez",
+      "answer": "Álvaro Domínguez",
+      "clubs": [
+        "Atlético Madrid",
+        "Borussia Mönchengladbach"
+      ],
+      "known": 50
+    },
+    {
+      "id": "javi-martinez",
+      "answer": "Javi Martínez",
+      "clubs": [
+        "CA Osasuna",
+        "Athletic Bilbao",
+        "Bayern Munich",
+        "Qatar SC",
+        "Al Bidda"
+      ],
+      "known": 50
+    },
+    {
+      "id": "inigo-martinez",
+      "answer": "Iñigo Martínez",
+      "clubs": [
+        "Real Sociedad",
+        "Athletic Bilbao",
+        "Barcelona",
+        "Al Nassr"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jordi-alba",
+      "answer": "Jordi Alba",
+      "clubs": [
+        "Valencia",
+        "Barcelona",
+        "Inter Miami"
+      ],
+      "known": 50
+    },
+    {
+      "id": "adrian-lopez",
+      "answer": "Adrián López",
+      "clubs": [
+        "Real Oviedo",
+        "Deportivo La Coruña",
+        "Alavés",
+        "Málaga",
+        "Atlético Madrid",
+        "Porto",
+        "Villarreal",
+        "Deportivo La Coruña",
+        "CA Osasuna",
+        "Málaga"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "juan-mata",
+      "answer": "Juan Mata",
+      "clubs": [
+        "Valencia",
+        "Chelsea",
+        "Manchester United",
+        "Galatasaray",
+        "Vissel Kobe",
+        "Western Sydney Wanderers",
+        "Melbourne Victory"
+      ],
+      "known": 50
+    },
+    {
+      "id": "rodrigo-moreno",
+      "answer": "Rodrigo Moreno",
+      "clubs": [
+        "Benfica",
+        "Bolton Wanderers",
+        "Valencia",
+        "Leeds United",
+        "Al Rayyan",
+        "Al Gharafa",
+        "Lusail"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "martin-montoya",
+      "answer": "Martín Montoya",
+      "clubs": [
+        "Barcelona",
+        "Inter Milan",
+        "Real Betis",
+        "Valencia",
+        "Brighton",
+        "Real Betis",
+        "Aris Thessaloniki"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "cristian-tello",
+      "answer": "Cristian Tello",
+      "clubs": [
+        "Barcelona",
+        "Porto",
+        "Fiorentina",
+        "Real Betis",
+        "Los Angeles FC",
+        "Al-Fateh",
+        "Al Orobah",
+        "Palm City"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ander-herrera",
+      "answer": "Ander Herrera",
+      "clubs": [
+        "Real Zaragoza",
+        "Athletic Bilbao",
+        "Manchester United",
+        "Paris Saint-Germain",
+        "Athletic Bilbao",
+        "Boca Juniors",
+        "Real Zaragoza"
+      ],
+      "known": 50
+    },
+    {
+      "id": "oriol-romeu",
+      "answer": "Oriol Romeu",
+      "clubs": [
+        "Barcelona",
+        "Chelsea",
+        "Valencia",
+        "VfB Stuttgart",
+        "Southampton",
+        "Girona",
+        "Barcelona",
+        "Girona",
+        "Southampton",
+        "Avispa Fukuoka"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "douglas-santos",
+      "answer": "Douglas Santos",
+      "clubs": [
+        "Náutico",
+        "Granada",
+        "Udinese",
+        "Atlético Mineiro",
+        "Hamburger SV",
+        "Zenit Saint Petersburg"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "rafinha-alcantara",
+      "answer": "Rafinha Alcantara",
+      "clubs": [
+        "Barcelona",
+        "Celta Vigo",
+        "Inter Milan",
+        "Celta Vigo",
+        "Paris Saint-Germain",
+        "Real Sociedad",
+        "Al Arabi"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "luan-vieira",
+      "answer": "Luan Vieira",
+      "clubs": [
+        "Tanabi",
+        "Catanduvense",
+        "Grêmio",
+        "Corinthians",
+        "Santos",
+        "Grêmio",
+        "Vitória"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "gabriel-jesus",
+      "answer": "Gabriel Jesus",
+      "clubs": [
+        "Palmeiras",
+        "Manchester City",
+        "Arsenal",
+        "Barcelona"
+      ],
+      "known": 50
+    },
+    {
+      "id": "felipe-anderson",
+      "answer": "Felipe Anderson",
+      "clubs": [
+        "Santos",
+        "Lazio",
+        "West Ham United",
+        "Porto",
+        "Lazio",
+        "Palmeiras"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "lasse-vibe",
+      "answer": "Lasse Vibe",
+      "clubs": [
+        "AGF",
+        "FC Fyn",
+        "FC Vestsjælland",
+        "SønderjyskE",
+        "IFK Göteborg",
+        "Brentford",
+        "Changchun Yatai",
+        "IFK Göteborg",
+        "FC Midtjylland"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jacob-bruun-larsen",
+      "answer": "Jacob Bruun Larsen",
+      "clubs": [
+        "Borussia Dortmund",
+        "VfB Stuttgart",
+        "TSG Hoffenheim",
+        "Anderlecht",
+        "Burnley",
+        "VfB Stuttgart",
+        "Burnley"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "robert-skov",
+      "answer": "Robert Skov",
+      "clubs": [
+        "Silkeborg IF",
+        "Copenhagen",
+        "TSG Hoffenheim",
+        "Union Berlin"
+      ],
+      "known": 50
+    },
+    {
+      "id": "ali-adnan",
+      "answer": "Ali Adnan",
+      "clubs": [
+        "Baghdad",
+        "Çaykur Rizespor",
+        "Udinese",
+        "Atalanta",
+        "Vancouver Whitecaps",
+        "Vejle",
+        "Rubin Kazan",
+        "Mes Rafsanjan",
+        "Al-Najma",
+        "Al-Wehda",
+        "Al-Zawraa"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "humam-tariq",
+      "answer": "Humam Tariq",
+      "clubs": [
+        "Al-Quwa Al-Jawiya",
+        "Al-Ahli",
+        "Al Dhafra",
+        "Al-Quwa Al-Jawiya",
+        "Esteghlal",
+        "Ismaily",
+        "Al-Quwa Al-Jawiya",
+        "Al-Ahly Benghazi",
+        "Muaither",
+        "Al-Quwa Al-Jawiya",
+        "Al-Talaba",
+        "Erbil"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "dhurgham-ismail",
+      "answer": "Dhurgham Ismail",
+      "clubs": [
+        "Al-Shorta",
+        "Çaykur Rizespor",
+        "Al-Shorta",
+        "Al-Zawraa",
+        "Al-Quwa Al-Jawiya",
+        "Al-Talaba",
+        "Al-Khaldiya",
+        "Al-Zawraa",
+        "Newroz"
+      ],
+      "known": 50
+    },
+    {
+      "id": "amjad-attwan",
+      "answer": "Amjad Attwan",
+      "clubs": [
+        "Al-Kut",
+        "Karbalaa",
+        "Naft Al-Wasat",
+        "Al-Shorta",
+        "Naft Al-Wasat",
+        "Al-Najaf",
+        "Al-Shorta",
+        "Kuwait SC",
+        "Al-Shorta",
+        "Al-Shamal",
+        "Zakho SC"
+      ],
+      "known": 50
+    },
+    {
+      "id": "mothobi-mvala",
+      "answer": "Mothobi Mvala",
+      "clubs": [
+        "Highlands Park",
+        "Mamelodi Sundowns"
+      ],
+      "known": 50
+    },
+    {
+      "id": "keagan-dolly",
+      "answer": "Keagan Dolly",
+      "clubs": [
+        "Ajax Cape Town",
+        "Mamelodi Sundowns",
+        "Ajax Cape Town",
+        "Montpellier",
+        "Kaizer Chiefs",
+        "TS Galaxy",
+        "Cape Town City",
+        "Hope"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "aubrey-modiba",
+      "answer": "Aubrey Modiba",
+      "clubs": [
+        "Mpumalanga Black Aces",
+        "Cape Town City",
+        "SuperSport United",
+        "Mamelodi Sundowns"
+      ],
+      "known": 50
+    },
+    {
+      "id": "lebo-mothiba",
+      "answer": "Lebo Mothiba",
+      "clubs": [
+        "Lille",
+        "Valenciennes",
+        "RC Strasbourg",
+        "Troyes",
+        "Mamelodi Sundowns"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "itumeleng-khune",
+      "answer": "Itumeleng Khune",
+      "clubs": [
+        "Kaizer Chiefs"
+      ],
+      "known": 50
+    },
+    {
+      "id": "dorlan-pabon",
+      "answer": "Dorlan Pabón",
+      "clubs": [
+        "Envigado",
+        "Atlético Nacional",
+        "Parma",
+        "Real Betis",
+        "CF Monterrey",
+        "Valencia",
+        "São Paulo",
+        "CF Monterrey",
+        "Atlético Nacional",
+        "Envigado"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "jefferson-lerma",
+      "answer": "Jefferson Lerma",
+      "clubs": [
+        "Atlético Huila",
+        "Levante",
+        "Bournemouth",
+        "Crystal Palace"
+      ],
+      "known": 50
+    },
+    {
+      "id": "miguel-borja",
+      "answer": "Miguel Borja",
+      "clubs": [
+        "Deportivo Cali",
+        "Cúcuta Deportivo",
+        "Cortuluá",
+        "La Equidad",
+        "Livorno",
+        "Olimpo",
+        "Santa Fe",
+        "Cortuluá",
+        "Atlético Nacional",
+        "Palmeiras",
+        "Atlético Junior",
+        "Grêmio",
+        "Atlético Junior",
+        "River Plate",
+        "Al Wasl",
+        "Club América"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "teofilo-gutierrez",
+      "answer": "Teófilo Gutiérrez",
+      "clubs": [
+        "Barranquilla",
+        "Atlético Junior",
+        "Trabzonspor",
+        "Racing Club",
+        "Lanús",
+        "Atlético Junior",
+        "Cruz Azul",
+        "River Plate",
+        "Sporting CP",
+        "Rosario Central",
+        "Atlético Junior",
+        "Deportivo Cali",
+        "Atlético Bucaramanga",
+        "Deportivo Cali",
+        "Real Cartagena",
+        "Atlético Junior"
+      ],
+      "known": 50,
+      "loans": [
+        4,
+        5,
+        9
+      ]
+    },
+    {
+      "id": "sebastian-perez",
+      "answer": "Sebastián Pérez",
+      "clubs": [
+        "Atlético Nacional",
+        "Boca Juniors",
+        "Pachuca",
+        "Barcelona SC",
+        "Boavista",
+        "Casa Pia"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "wilmar-barrios",
+      "answer": "Wilmar Barrios",
+      "clubs": [
+        "Deportes Tolima",
+        "Boca Juniors",
+        "Zenit St. Petersburg"
+      ],
+      "known": 50
+    },
+    {
+      "id": "wataru-endo",
+      "answer": "Wataru Endo",
+      "clubs": [
+        "Shonan Bellmare",
+        "Urawa Red Diamonds",
+        "Sint-Truiden",
+        "VfB Stuttgart",
+        "Liverpool"
+      ],
+      "known": 50
+    },
+    {
+      "id": "takuma-asano",
+      "answer": "Takuma Asano",
+      "clubs": [
+        "Sanfrecce Hiroshima",
+        "Arsenal",
+        "VfB Stuttgart",
+        "Hannover 96",
+        "Partizan",
+        "VfL Bochum",
+        "Mallorca",
+        "Sanfrecce Hiroshima"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "william-troost-ekong",
+      "answer": "William Troost-Ekong",
+      "clubs": [
+        "FC Groningen",
+        "Dordrecht",
+        "Gent",
+        "Haugesund",
+        "Bursaspor",
+        "Udinese",
+        "Watford",
+        "Salernitana",
+        "PAOK",
+        "Al-Kholood",
+        "Al-Ahli"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "aminu-umar",
+      "answer": "Aminu Umar",
+      "clubs": [
+        "Wikki Tourists",
+        "Samsunspor",
+        "Osmanlıspor",
+        "Çaykur Rizespor",
+        "Bodrumspor",
+        "Tuzlaspor",
+        "Mash'al"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "junior-ajayi",
+      "answer": "Junior Ajayi",
+      "clubs": [
+        "CS Sfaxien",
+        "Al Ahly",
+        "Al Nasr (Dubai)",
+        "Smouha",
+        "Al Hilal",
+        "Al Wehdat"
+      ],
+      "known": 50
+    },
+    {
+      "id": "umar-sadiq",
+      "answer": "Umar Sadiq",
+      "clubs": [
+        "Spezia",
+        "Lavagnese",
+        "Roma",
+        "Bologna",
+        "Torino",
+        "NAC Breda",
+        "Rangers",
+        "Perugia",
+        "Partizan",
+        "Almería",
+        "Real Sociedad",
+        "Valencia"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "id": "mikael-ishak",
+      "answer": "Mikael Ishak",
+      "clubs": [
+        "Assyriska FF",
+        "1. FC Köln",
+        "St. Gallen",
+        "Parma",
+        "Crotone",
+        "Randers",
+        "1. FC Nürnberg",
+        "Lech Poznań"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "ken-sema",
+      "answer": "Ken Sema",
+      "clubs": [
+        "IFK Norrköping",
+        "IF Sylvia",
+        "Ljungskile SK",
+        "Östersunds FK",
+        "Watford",
+        "Udinese",
+        "Pafos"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "lukas-klostermann",
+      "answer": "Lukas Klostermann",
+      "clubs": [
+        "VfL Bochum",
+        "RB Leipzig"
+      ],
+      "known": 50
+    },
+    {
+      "id": "jeremy-toljan",
+      "answer": "Jeremy Toljan",
+      "clubs": [
+        "1899 Hoffenheim",
+        "Borussia Dortmund",
+        "Celtic",
+        "Sassuolo",
+        "Levante"
+      ],
+      "known": 50,
+      "loans": [
+        2
+      ]
+    },
+    {
+      "id": "matthias-ginter",
+      "answer": "Matthias Ginter",
+      "clubs": [
+        "SC Freiburg",
+        "Borussia Dortmund",
+        "Borussia Mönchengladbach",
+        "SC Freiburg"
+      ],
+      "known": 50
+    },
+    {
+      "id": "niklas-sule",
+      "answer": "Niklas Süle",
+      "clubs": [
+        "TSG Hoffenheim",
+        "Bayern Munich",
+        "Borussia Dortmund"
+      ],
+      "known": 50
+    },
+    {
+      "id": "sven-bender",
+      "answer": "Sven Bender",
+      "clubs": [
+        "1860 Munich",
+        "Borussia Dortmund",
+        "Bayer Leverkusen"
+      ],
+      "known": 50
+    },
+    {
+      "id": "max-meyer",
+      "answer": "Max Meyer",
+      "clubs": [
+        "Schalke 04",
+        "Crystal Palace",
+        "1. FC Köln",
+        "Fenerbahçe",
+        "Midtjylland",
+        "Luzern",
+        "APOEL",
+        "Rot-Weiß Oberhausen"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "lars-bender",
+      "answer": "Lars Bender",
+      "clubs": [
+        "1860 Munich",
+        "Bayer Leverkusen"
+      ],
+      "known": 50
+    },
+    {
+      "id": "davie-selke",
+      "answer": "Davie Selke",
+      "clubs": [
+        "Werder Bremen",
+        "RB Leipzig",
+        "Hertha BSC",
+        "Werder Bremen",
+        "1. FC Köln",
+        "Hamburger SV",
+        "Başakşehir"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "leon-goretzka",
+      "answer": "Leon Goretzka",
+      "clubs": [
+        "VfL Bochum",
+        "Schalke 04",
+        "Bayern Munich",
+        "Aston Villa"
+      ],
+      "known": 50
+    },
+    {
+      "id": "julian-brandt",
+      "answer": "Julian Brandt",
+      "clubs": [
+        "Bayer Leverkusen",
+        "Borussia Dortmund",
+        "Ajax"
+      ],
+      "known": 50
+    },
+    {
+      "id": "philipp-max",
+      "answer": "Philipp Max",
+      "clubs": [
+        "Schalke 04",
+        "Karlsruher SC",
+        "FC Augsburg",
+        "PSV Eindhoven",
+        "Eintracht Frankfurt",
+        "Panathinaikos",
+        "Gamba Osaka"
+      ],
+      "known": 50,
+      "loans": [
+        4
+      ]
+    },
+    {
+      "id": "serge-gnabry",
+      "answer": "Serge Gnabry",
+      "clubs": [
+        "Arsenal",
+        "West Bromwich Albion",
+        "Werder Bremen",
+        "TSG Hoffenheim",
+        "Bayern Munich"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "rodolfo-pizarro",
+      "answer": "Rodolfo Pizarro",
+      "clubs": [
+        "Pachuca",
+        "Guadalajara",
+        "CF Monterrey",
+        "Inter Miami",
+        "CF Monterrey",
+        "AEK Athens",
+        "Mazatlán",
+        "Juárez",
+        "Pachuca"
+      ],
+      "known": 50,
+      "loans": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "hirving-lozano",
+      "answer": "Hirving Lozano",
+      "clubs": [
+        "Pachuca",
+        "PSV Eindhoven",
+        "Napoli",
+        "PSV Eindhoven",
+        "San Diego FC",
+        "LA Galaxy"
+      ],
+      "known": 50,
+      "loans": [
+        5
+      ]
+    },
+    {
+      "id": "carlos-joel-salcedo",
+      "answer": "Carlos Joel Salcedo",
+      "clubs": [
+        "Real Salt Lake",
+        "Guadalajara",
+        "Fiorentina",
+        "Eintracht Frankfurt",
+        "Tigres UANL",
+        "Toronto FC",
+        "Juárez",
+        "Cruz Azul",
+        "Juárez",
+        "CF Monterrey"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "erick-aguirre",
+      "answer": "Érick Aguirre",
+      "clubs": [
+        "Morelia",
+        "Pachuca",
+        "CF Monterrey"
+      ],
+      "known": 50
+    },
+    {
+      "id": "carlos-fierro",
+      "answer": "Carlos Fierro",
+      "clubs": [
+        "Guadalajara",
+        "Querétaro",
+        "Cruz Azul",
+        "Morelia",
+        "San Jose Earthquakes",
+        "Juárez",
+        "UdeG"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "erick-gutierrez",
+      "answer": "Érick Gutiérrez",
+      "clubs": [
+        "Pachuca",
+        "PSV Eindhoven",
+        "Guadalajara",
+        "Toluca"
+      ],
+      "known": 50,
+      "loans": [
+        3
+      ]
+    },
+    {
+      "id": "baghdad-bounedjah",
+      "answer": "Baghdad Bounedjah",
+      "clubs": [
+        "RCG Oran",
+        "USM El Harrach",
+        "Étoile du Sahel",
+        "Al Sadd",
+        "Al-Shamal"
+      ],
+      "known": 50
+    },
+    {
+      "id": "geronimo-rulli",
+      "answer": "Gerónimo Rulli",
+      "clubs": [
+        "Estudiantes",
+        "Deportivo Maldonado",
+        "Real Sociedad",
+        "Manchester City",
+        "Real Sociedad",
+        "Montpellier",
+        "Villarreal",
+        "Ajax",
+        "Marseille",
+        "Manchester City"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "angel-correa",
+      "answer": "Ángel Correa",
+      "clubs": [
+        "San Lorenzo",
+        "Atlético Madrid",
+        "Tigres UANL",
+        "River Plate"
+      ],
+      "known": 50
+    },
+    {
+      "id": "giovanni-simeone",
+      "answer": "Giovanni Simeone",
+      "clubs": [
+        "River Plate",
+        "Banfield",
+        "Genoa",
+        "Fiorentina",
+        "Cagliari",
+        "Hellas Verona",
+        "Napoli",
+        "Torino"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "giovani-lo-celso",
+      "answer": "Giovani Lo Celso",
+      "clubs": [
+        "Rosario Central",
+        "Paris Saint-Germain",
+        "Rosario Central",
+        "Real Betis",
+        "Tottenham Hotspur",
+        "Villarreal",
+        "Real Betis"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "jonathan-calleri",
+      "answer": "Jonathan Calleri",
+      "clubs": [
+        "All Boys",
+        "Boca Juniors",
+        "Deportivo Maldonado",
+        "São Paulo",
+        "West Ham United",
+        "Las Palmas",
+        "Alavés",
+        "Espanyol",
+        "CA Osasuna",
+        "São Paulo"
+      ],
+      "known": 50,
+      "loans": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "alberth-elis",
+      "answer": "Alberth Elis",
+      "clubs": [
+        "Olimpia",
+        "CF Monterrey",
+        "Houston Dynamo",
+        "Boavista",
+        "Bordeaux",
+        "Brest",
+        "Olimpia",
+        "Marítimo",
+        "Marathón"
+      ],
+      "known": 50,
+      "loans": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "sergio-oliveira",
+      "answer": "Sérgio Oliveira",
+      "clubs": [
+        "Porto",
+        "Beira-Mar",
+        "KV Mechelen",
+        "Penafiel",
+        "Paços de Ferreira",
+        "Porto",
+        "FC Nantes",
+        "PAOK",
+        "Roma",
+        "Galatasaray",
+        "Olympiacos",
+        "Sport Recife"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "bruno-fernandes",
+      "answer": "Bruno Fernandes",
+      "clubs": [
+        "Novara",
+        "Udinese",
+        "Sampdoria",
+        "Sporting CP",
+        "Manchester United"
+      ],
+      "known": 50
+    },
+    {
+      "id": "carlos-mane",
+      "answer": "Carlos Mané",
+      "clubs": [
+        "Sporting CP",
+        "VfB Stuttgart",
+        "Union Berlin",
+        "Rio Ave",
+        "Kayserispor"
+      ],
+      "known": 50,
+      "loans": [
+        1,
+        2
+      ]
     }
   ]
 }

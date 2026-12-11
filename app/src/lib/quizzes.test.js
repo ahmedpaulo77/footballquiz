@@ -130,7 +130,7 @@ describe('لعبة «المسار»', () => {
 
   it('فيها كل اللاعبين اللي في الملف', () => {
     expect(quiz.kind).toBe('path');
-    expect(quiz.questions.length).toBeGreaterThanOrEqual(300);
+    expect(quiz.questions.length).toBeGreaterThanOrEqual(750);
   });
 
   it('كل مسار فيه أندية حقيقية ومفيش فراغات', () => {
