@@ -314,14 +314,14 @@ export default function App({ initialQuizId = 'who-am-i' }) {
               <GulfToggle ui={ui} active={gulfMode} onToggle={toggleGulf} />
             ) : null}
 
-            {quiz.kind === 'clues' ? (
+            {quiz.kind === 'clues' || quiz.kind === 'path' ? (
               <button
                 type="button"
                 className="hint-info-btn"
-                onClick={() => setModal('hint')}
+                onClick={() => setModal(quiz.kind === 'path' ? 'pathHint' : 'hint')}
               >
                 <span aria-hidden="true">💡</span>
-                {ui.hintInfo.button}
+                {quiz.kind === 'path' ? ui.pathInfo.button : ui.hintInfo.button}
               </button>
             ) : null}
 
@@ -439,6 +439,12 @@ export default function App({ initialQuizId = 'who-am-i' }) {
       <HintInfo
         open={modal === 'hint'}
         info={ui.hintInfo}
+        onClose={() => setModal(null)}
+      />
+
+      <HintInfo
+        open={modal === 'pathHint'}
+        info={ui.pathInfo}
         onClose={() => setModal(null)}
       />
 

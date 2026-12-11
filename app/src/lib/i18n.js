@@ -78,6 +78,17 @@ export const UI = {
       dismiss: 'تمام',
       close: 'إغلاق',
     },
+    pathInfo: {
+      button: 'معلومة',
+      title: 'معلومة عن المسار',
+      lead: 'بعض المسارات مش بتوصل لآخر نادي أو اتنين بشكل مقصود — عشان تصعّب التخمين شوية، مش لأن البيانات ناقصة.',
+      points: [
+        'لو المسار وقف عند نادي قبل الآخر، كمّل تخمينك — اللاعب هو هو.',
+        'النجمة اللي جنب النادي معناها إن اللاعب كان معارًا فيه.',
+      ],
+      dismiss: 'تمام',
+      close: 'إغلاق',
+    },
     teams: {
       title: 'الفريقين',
       lead: 'اكتب اسم الفريقين مرة واحدة. الأسماء والنقط هيفضلوا معاهم في كل الألعاب.',
@@ -417,6 +428,17 @@ export const UI = {
       points: [
         'Read all the hints, pick some of them, or say none at all — it is your call.',
         'Five hints are the norm; extra ones are there in case nobody has guessed after the fifth.',
+      ],
+      dismiss: 'Got it',
+      close: 'Close',
+    },
+    pathInfo: {
+      button: 'Hint',
+      title: 'A note about the path',
+      lead: 'Some paths deliberately stop one or two clubs short — that is there to make the guess harder, not because the data is missing.',
+      points: [
+        'If a path ends before the last club, keep guessing — it is still the same player.',
+        'The star next to a club means the player was there on loan.',
       ],
       dismiss: 'Got it',
       close: 'Close',
