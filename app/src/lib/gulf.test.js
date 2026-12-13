@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getQuiz, getQuizzes } from './quizzes.js';
+import { getQuiz, getQuizzes } from './quizzes.all.js';
 import { selectGulfPool } from './gulf.js';
 
 const GULF_GAME_IDS = ['paths', 'one-question', 'top-three', 'lineups'];

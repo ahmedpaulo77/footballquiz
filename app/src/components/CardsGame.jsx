@@ -10,6 +10,7 @@ import {
   statValue,
   failConfrontation,
 } from '../lib/cards.js';
+import { fill } from '../lib/i18n.js';
 
 /** السمات كما تظهر في اللعبة (ترتيب العرض). */
 const STAT_META = [
@@ -28,7 +29,17 @@ function statMeta(stat) {
 }
 
 /** لعبة «الكروت / Cards» — الإيد على الأجهزة (hot-seat). */
-export default function CardsGame({ quiz, ui, lang, teamNames, scores, onAddPoints, onEditTeams, onResetScores }) {
+export default function CardsGame({
+  quiz,
+  ui,
+  lang,
+  teamNames,
+  scores,
+  onAddPoints,
+  onEditTeams,
+  onResetScores,
+  onInProgressChange,
+}) {
   const [match, setMatch] = useState(null);
   const [screen, setScreen] = useState('setup'); // setup | interstitial | turn | defense | reveal | done
   const [selectedCardId, setSelectedCardId] = useState(null);
@@ -37,6 +48,14 @@ export default function CardsGame({ quiz, ui, lang, teamNames, scores, onAddPoin
   const [mustDraw, setMustDraw] = useState(false);
   const [awarded, setAwarded] = useState(false);
   const lastStatsRef = useRef(null);
+
+  const inProgress = screen !== 'setup' && screen !== 'done';
+
+  useEffect(() => {
+    onInProgressChange?.(inProgress);
+    return () => onInProgressChange?.(false);
+  }, [inProgress, onInProgressChange]);
+
 
   const t = ui.cards;
   const statsKey = (index) => (index === 0 ? 'teamOne' : 'teamTwo');
@@ -238,10 +257,10 @@ export default function CardsGame({ quiz, ui, lang, teamNames, scores, onAddPoin
                 </linearGradient>
               </defs>
               <rect x="4" y="4" width="112" height="160" rx="16" fill="url(#cardFront)" stroke="url(#cardGlow)" strokeWidth="4" />
-              <text x="18" y="46" fontFamily="Cairo, sans-serif" fontSize="26" fontWeight="900" fill="#67e8f9">J</text>
-              <text x="18" y="46" fontFamily="Cairo, sans-serif" fontSize="26" fontWeight="900" fill="#67e8f9" transform="rotate(180 60 84)">J</text>
+              <text x="18" y="46" fontFamily="Cairo Variable, Cairo, sans-serif" fontSize="26" fontWeight="900" fill="#67e8f9">J</text>
+              <text x="18" y="46" fontFamily="Cairo Variable, Cairo, sans-serif" fontSize="26" fontWeight="900" fill="#67e8f9" transform="rotate(180 60 84)">J</text>
               <circle cx="60" cy="88" r="30" fill="#0d0718" stroke="#67e8f9" strokeWidth="2.5" />
-              <text x="60" y="99" fontFamily="Cairo, sans-serif" fontSize="30" fontWeight="900" fill="#ffffff" textAnchor="middle">⚽</text>
+              <text x="60" y="99" fontFamily="Cairo Variable, Cairo, sans-serif" fontSize="30" fontWeight="900" fill="#ffffff" textAnchor="middle">⚽</text>
             </svg>
           </p>
           <h3>{t.setupTitle}</h3>
@@ -476,11 +495,5 @@ export default function CardsGame({ quiz, ui, lang, teamNames, scores, onAddPoin
         {deckEmpty ? t.noMoreCards : fill(t.draw, { count: match.outside.length })}
       </button>
     </section>
-  );
-}
-
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
   );
 }

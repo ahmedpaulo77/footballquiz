@@ -10,24 +10,14 @@
  *   5. top3   → ٩ أسماء واللعيبة تختار التلاتة اللي على القمة (زي لعبة «توب 3»)
  *   6. lineups → كروت مباريات بتفتح التشكيل الأساسي (زي لعبة «تشكيلات المباريات»)
  *
- * كل البيانات في ملفات JSON جوه app/src/data/quizzes/:
- *   - who-am-i.json     → لعبة «من أنا؟»
- *   - paths.json        → لعبة «المسار»
- *   - risk.json         → لعبة «ريسك»
- *   - one-question.json → لعبة «100 نقطة»
- *   - top-three.json    → لعبة «توب 3»
- *   - lineups.json      → لعبة «تشكيلات المباريات»
- * وأي ملف JSON جديد هناك بيتحوّل للعبة تلقائيًا.
+ * بيانات كل لعبة في app/src/data/quizzes/<id>.json — كل صفحة لعب بتستورد ملفها بس.
+ * كتالوج الهوم/التبويبات في app/src/data/quiz-manifest.json (من غير أسئلة).
  *
  * كل النصوص ممكن تكون:
  *   - نص عادي: "المسار"  → نفس النص في اللغتين
  *   - أو ثنائي اللغة: { "ar": "المسار", "en": "The Path" }
  * `order` بيحدد ترتيب اللعبة في الأزرار (الأصغر الأول).
  */
-const quizModules = import.meta.glob('../data/quizzes/*.json', {
-  eager: true,
-  import: 'default',
-});
 
 export const LANGUAGES = ['ar', 'en'];
 
@@ -174,7 +164,8 @@ function normalizeMatch(raw, index, quizId) {
   };
 }
 
-function normalizeQuiz(raw, fallbackId) {
+/** بيحوّل JSON الخام لشكل موحّد ثنائي اللغة. */
+export function normalizeQuiz(raw, fallbackId) {
   const id = raw.id ?? fallbackId;
   const questions = (raw.questions ?? []).map((question, index) =>
     normalizeQuestion(question, index, id),
@@ -240,19 +231,8 @@ function normalizeQuiz(raw, fallbackId) {
   };
 }
 
-const bilingualQuizzes = Object.entries(quizModules)
-  .map(([path, raw]) => normalizeQuiz(raw, path.split('/').pop().replace('.json', '')))
-  .filter(
-    (quiz) =>
-      quiz.questions.length > 0 || quiz.matches.length > 0 || quiz.cards.length > 0,
-  )
-  .sort(
-    (a, b) =>
-      a.order - b.order || pickText(a.title, 'ar').localeCompare(pickText(b.title, 'ar'), 'ar'),
-  );
-
 /** بيحوّل لعبة كاملة للغة واحدة (نصوص مسطّحة جاهزة للعرض). */
-function localizeQuiz(quiz, lang) {
+export function localizeQuiz(quiz, lang) {
   const competitionTitles = new Map(
     quiz.competitions.map((competition) => [
       competition.id,
@@ -343,21 +323,12 @@ function localizeQuiz(quiz, lang) {
   };
 }
 
-const localizedCache = new Map();
-
-/** كل الألعاب مترجمة للغة المطلوبة. */
-export function getQuizzes(lang = 'ar') {
+/** تطبيع + ترجمة لكويز خام من ملف JSON واحد. */
+export function prepareQuiz(raw, lang = 'ar', fallbackId) {
   const code = isLang(lang) ? lang : 'ar';
-  if (!localizedCache.has(code)) {
-    localizedCache.set(
-      code,
-      bilingualQuizzes.map((quiz) => localizeQuiz(quiz, code)),
-    );
-  }
-  return localizedCache.get(code);
+  const normalized = normalizeQuiz(raw, fallbackId ?? raw?.id);
+  return localizeQuiz(normalized, code);
 }
-
-export const QUIZZES = getQuizzes('ar');
 
 /** بترجع سؤال عشوائي من الكويز، مع استبعاد آخر الأسئلة اللي ظهرت. */
 export function pickQuestion(quiz, { excludeIds = [] } = {}) {
@@ -369,9 +340,4 @@ export function pickQuestion(quiz, { excludeIds = [] } = {}) {
   const source = available.length > 0 ? available : pool;
 
   return source[Math.floor(Math.random() * source.length)];
-}
-
-export function getQuiz(id, lang = 'ar') {
-  const quizzes = getQuizzes(lang);
-  return quizzes.find((quiz) => quiz.id === id) ?? quizzes[0];
 }

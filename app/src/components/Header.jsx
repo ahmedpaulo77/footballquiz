@@ -13,11 +13,7 @@ export default function Header({
       window.location.href = './';
       return;
     }
-    const confirmMsg =
-      ui.dir === 'rtl'
-        ? 'هتخرج من اللعبة وترجع للصفحة الرئيسية — متأكد؟'
-        : 'You will leave the game and go to the home page — are you sure?';
-    if (window.confirm(confirmMsg)) {
+    if (window.confirm(ui.leaveConfirm)) {
       window.location.href = './';
     }
   }
@@ -30,7 +26,7 @@ export default function Header({
             href="./"
             className="brand-link"
             onClick={handleHomeClick}
-            aria-label={ui.dir === 'rtl' ? 'الصفحة الرئيسية' : 'Home'}
+            aria-label={ui.homeAria}
           >
             <h1>{title}</h1>
           </a>
@@ -81,7 +77,10 @@ export default function Header({
             </svg>
           ) : (
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-              <path d="M21 13.2A9 9 0 1110.8 3a7 7 0 1010.2 10.2z" fill="currentColor" />
+              <path
+                d="M21 13.2A9 9 0 1110.8 3a7 7 0 1010.2 10.2z"
+                fill="currentColor"
+              />
             </svg>
           )}
         </button>

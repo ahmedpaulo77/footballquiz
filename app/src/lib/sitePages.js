@@ -28,3 +28,18 @@ export const DEVELOPER_PORTFOLIO = {
 export function guideHref(quizId) {
   return `./guide-${quizId}`;
 }
+
+/** روابط صفحات الألعاب — مشتركة بين الهوم ومبدّل الألعاب. */
+export const QUIZ_HREFS = {
+  'who-am-i': './who-am-i',
+  paths: './paths',
+  risk: './risk',
+  'one-question': './one-question',
+  'top-three': './top-three',
+  lineups: './lineups',
+  cards: './cards',
+};
+
+export function quizHref(quizId) {
+  return QUIZ_HREFS[quizId] ?? './';
+}

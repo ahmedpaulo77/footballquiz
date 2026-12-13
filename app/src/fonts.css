@@ -1,0 +1,6 @@
+/**
+ * Cairo variable (self-hosted via Fontsource).
+ * One wght axis covers 200–1000 — restores 600/800/900 without six static files
+ * or a render-blocking Google Fonts request. unicode-range splits Arabic/Latin.
+ */
+@import '@fontsource-variable/cairo/wght.css';

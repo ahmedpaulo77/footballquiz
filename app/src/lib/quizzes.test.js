@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { QUIZZES, getQuiz, getQuizzes, pickQuestion } from './quizzes.js';
+import { QUIZZES, getQuiz, getQuizzes, pickQuestion } from './quizzes.all.js';
 import { findCell, isBoardComplete, pickCategories, scoreDelta, scoreLabel, swapCategory } from './risk.js';
 
 const ARABIC_LETTERS = /[\u0600-\u06FF]/;

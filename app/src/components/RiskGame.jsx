@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Modal from './Modal.jsx';
 import TeamScoreboard from './TeamScoreboard.jsx';
 import {
@@ -9,16 +9,10 @@ import {
   scoreLabel,
   swapCategory,
 } from '../lib/risk.js';
+import { fill } from '../lib/i18n.js';
 
 /** عدد الفئات اللي بتظهر على اللوحة في اللعبة الواحدة. */
 const BOARD_CATEGORIES = 4;
-
-/** بيعوّض {placeholders} في نصوص الواجهة. */
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
-  );
-}
 
 export default function RiskGame({
   quiz,
@@ -28,6 +22,7 @@ export default function RiskGame({
   onAddPoints,
   onEditTeams,
   onResetScores,
+  onInProgressChange,
 }) {
   const labels = ui.risk;
 
@@ -62,6 +57,13 @@ export default function RiskGame({
   const remaining = boardQuestions.filter((question) => !used.has(question.id)).length;
 
   const picking = doubleId === null;
+  const inProgress = doubleId !== null && !allDone;
+
+  useEffect(() => {
+    onInProgressChange?.(inProgress);
+    return () => onInProgressChange?.(false);
+  }, [inProgress, onInProgressChange]);
+
   const pickedCell = pickedId
     ? quiz.questions.find((question) => question.id === pickedId) ?? null
     : null;
