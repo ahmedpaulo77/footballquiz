@@ -361,6 +361,62 @@
         "en": "Zidane"
       },
       "emoji": "🇫🇷"
+    },
+    {
+      "id": "afcon-2021-1",
+      "title": {
+        "ar": "أمم أفريقيا 2021 (2022) – (1)",
+        "en": "Africa Cup of Nations 2021 (2022) – (1)"
+      },
+      "emoji": "🦁"
+    },
+    {
+      "id": "afcon-2021-2",
+      "title": {
+        "ar": "أمم أفريقيا 2021 (2022) – (2)",
+        "en": "Africa Cup of Nations 2021 (2022) – (2)"
+      },
+      "emoji": "🦁"
+    },
+    {
+      "id": "afcon-2021-3",
+      "title": {
+        "ar": "أمم أفريقيا 2021 (2022) – (3)",
+        "en": "Africa Cup of Nations 2021 (2022) – (3)"
+      },
+      "emoji": "🦁"
+    },
+    {
+      "id": "afcon-2023-1",
+      "title": {
+        "ar": "أمم أفريقيا 2023 (2024) – (1)",
+        "en": "Africa Cup of Nations 2023 (2024) – (1)"
+      },
+      "emoji": "🐘"
+    },
+    {
+      "id": "afcon-2023-2",
+      "title": {
+        "ar": "أمم أفريقيا 2023 (2024) – (2)",
+        "en": "Africa Cup of Nations 2023 (2024) – (2)"
+      },
+      "emoji": "🐘"
+    },
+    {
+      "id": "afcon-2023-3",
+      "title": {
+        "ar": "أمم أفريقيا 2023 (2024) – (3)",
+        "en": "Africa Cup of Nations 2023 (2024) – (3)"
+      },
+      "emoji": "🐘"
+    },
+    {
+      "id": "afcon-2025-1",
+      "title": {
+        "ar": "أمم أفريقيا 2025 – (1)",
+        "en": "Africa Cup of Nations 2025 – (1)"
+      },
+      "emoji": "🇲🇦"
     }
   ],
   "questions": [
@@ -1266,7 +1322,7 @@
       "category": "ancelotti",
       "value": 10,
       "question": {
-        "ar": "مين أكتر لاعب عمل أسيستات تحت قيادة أنشيلوتي؟",
+        "ar": "مين أكتر لاعب عمل أسيست تحت قيادة أنشيلوتي؟",
         "en": "Which player provided the most assists under Ancelotti?"
       },
       "answer": {
@@ -2546,6 +2602,370 @@
       "answer": {
         "ar": "ريال بيتيس وفالنسيا (٣ مرات)",
         "en": "Real Betis and Valencia (3 times)"
+      }
+    },
+    {
+      "id": "afcon-2021-1-10",
+      "category": "afcon-2021-1",
+      "value": 10,
+      "question": {
+        "ar": "مين هداف البطولة؟",
+        "en": "Who was the top scorer of the tournament?"
+      },
+      "answer": {
+        "ar": "فينسنت أبو بكر (الكاميرون)",
+        "en": "Vincent Aboubakar (Cameroon)"
+      }
+    },
+    {
+      "id": "afcon-2021-1-20",
+      "category": "afcon-2021-1",
+      "value": 20,
+      "question": {
+        "ar": "مين سجل هدف نيجيريا الوحيد أمام مصر؟",
+        "en": "Who scored Nigeria's only goal against Egypt?"
+      },
+      "answer": {
+        "ar": "كيليتشي إيهيناتشو",
+        "en": "Kelechi Iheanacho"
+      }
+    },
+    {
+      "id": "afcon-2021-1-40",
+      "category": "afcon-2021-1",
+      "value": 40,
+      "question": {
+        "ar": "مين سجل هدف تونس الوحيد اللي أخرج نيجيريا؟",
+        "en": "Who scored Tunisia's only goal in the match that knocked Nigeria out?"
+      },
+      "answer": {
+        "ar": "يوسف المساكني",
+        "en": "Youssef Msakni"
+      }
+    },
+    {
+      "id": "afcon-2021-1-50",
+      "category": "afcon-2021-1",
+      "value": 50,
+      "question": {
+        "ar": "مين أحسن لاعب شاب في البطولة، ومن أي منتخب؟",
+        "en": "Who was the best young player of the tournament, and for which team?"
+      },
+      "answer": {
+        "ar": "عيسى كابوري (بوركينا فاسو)",
+        "en": "Issa Kaboré (Burkina Faso)"
+      }
+    },
+    {
+      "id": "afcon-2021-2-10",
+      "category": "afcon-2021-2",
+      "value": 10,
+      "question": {
+        "ar": "حامل لقب النسخة اللي فاتت جاب المركز كام في مجموعته في النسخة دي؟",
+        "en": "Where did the previous edition's champions finish in their group at this tournament?"
+      },
+      "answer": {
+        "ar": "الأخير",
+        "en": "Last"
+      }
+    },
+    {
+      "id": "afcon-2021-2-20",
+      "category": "afcon-2021-2",
+      "value": 20,
+      "question": {
+        "ar": "كام كانت نتيجة ماتش غانا وجزر القمر في دور المجموعات؟",
+        "en": "What was the score of Ghana vs Comoros in the group stage?"
+      },
+      "answer": {
+        "ar": "3–2 لجزر القمر",
+        "en": "3-2 to Comoros"
+      }
+    },
+    {
+      "id": "afcon-2021-2-40",
+      "category": "afcon-2021-2",
+      "value": 40,
+      "question": {
+        "ar": "مين حكم ماتش مالي وتونس اللي صفّر النهاية قبل ما الماتش يخلص؟",
+        "en": "Who refereed the Mali vs Tunisia match that was ended before full time?"
+      },
+      "answer": {
+        "ar": "جاني سيكازوي",
+        "en": "Janny Sikazwe"
+      }
+    },
+    {
+      "id": "afcon-2021-2-50",
+      "category": "afcon-2021-2",
+      "value": 50,
+      "question": {
+        "ar": "مين صاحب أول هدف في البطولة؟",
+        "en": "Who scored the first goal of the tournament?"
+      },
+      "answer": {
+        "ar": "جوستافو سانجاري",
+        "en": "Gustavo Sangaré"
+      }
+    },
+    {
+      "id": "afcon-2021-3-10",
+      "category": "afcon-2021-3",
+      "value": 10,
+      "question": {
+        "ar": "كام كانت نتيجة ماتش المركز التالت والرابع بين الكاميرون وبوركينا فاسو؟",
+        "en": "What was the score of the third-place match between Cameroon and Burkina Faso?"
+      },
+      "answer": {
+        "ar": "3–3 وفازت الكاميرون بركلات الترجيح",
+        "en": "3-3, with Cameroon winning on penalties"
+      }
+    },
+    {
+      "id": "afcon-2021-3-20",
+      "category": "afcon-2021-3",
+      "value": 20,
+      "question": {
+        "ar": "مين سجل هدف المغرب الوحيد في الخسارة من مصر؟",
+        "en": "Who scored Morocco's only goal in their defeat to Egypt?"
+      },
+      "answer": {
+        "ar": "سفيان بوفال",
+        "en": "Sofiane Boufal"
+      }
+    },
+    {
+      "id": "afcon-2021-3-40",
+      "category": "afcon-2021-3",
+      "value": 40,
+      "question": {
+        "ar": "مين اللاعب الوحيد اللي ضيّع ركلة جزاء للسنغال في النهائي؟",
+        "en": "Who was the only Senegal player to miss a penalty in the final shootout?"
+      },
+      "answer": {
+        "ar": "بونا سار",
+        "en": "Bouna Sarr"
+      }
+    },
+    {
+      "id": "afcon-2021-3-50",
+      "category": "afcon-2021-3",
+      "value": 50,
+      "question": {
+        "ar": "مين سجل هدف جزر القمر في الكاميرون من ضربة حرة؟",
+        "en": "Who scored Comoros' free-kick goal against Cameroon?"
+      },
+      "answer": {
+        "ar": "يوسف مشانجاما",
+        "en": "Youssouf M'Changama"
+      }
+    },
+    {
+      "id": "afcon-2023-1-10",
+      "category": "afcon-2023-1",
+      "value": 10,
+      "question": {
+        "ar": "كام هدف سجل منتخب مصر في البطولة؟",
+        "en": "How many goals did Egypt score at the tournament?"
+      },
+      "answer": {
+        "ar": "7 أهداف",
+        "en": "7 goals"
+      }
+    },
+    {
+      "id": "afcon-2023-1-20",
+      "category": "afcon-2023-1",
+      "value": 20,
+      "question": {
+        "ar": "كام كانت نتيجة غينيا الاستوائية وكوت ديفوار في دور المجموعات؟",
+        "en": "What was the score of Equatorial Guinea vs Côte d'Ivoire in the group stage?"
+      },
+      "answer": {
+        "ar": "4–0 لغينيا الاستوائية",
+        "en": "4-0 to Equatorial Guinea"
+      }
+    },
+    {
+      "id": "afcon-2023-1-40",
+      "category": "afcon-2023-1",
+      "value": 40,
+      "question": {
+        "ar": "مين هداف البطولة؟",
+        "en": "Who was the top scorer of the tournament?"
+      },
+      "answer": {
+        "ar": "إميليو نسو",
+        "en": "Emilio Nsue"
+      }
+    },
+    {
+      "id": "afcon-2023-1-50",
+      "category": "afcon-2023-1",
+      "value": 50,
+      "question": {
+        "ar": "في ماتش غانا وموزمبيق جه هدف في الآخر، وده كان سبب في صعود كوت ديفوار من أحسن تالتة — مين سجل الهدف؟",
+        "en": "In Ghana vs Mozambique a late goal helped Côte d'Ivoire go through as one of the best third-placed teams — who scored it?"
+      },
+      "answer": {
+        "ar": "رينيلدو ماندافا",
+        "en": "Reinildo Mandava"
+      }
+    },
+    {
+      "id": "afcon-2023-2-10",
+      "category": "afcon-2023-2",
+      "value": 10,
+      "question": {
+        "ar": "الجزائر وتونس خلصوا مجموعتهم في نفس المركز — إيه هو؟",
+        "en": "Algeria and Tunisia finished in the same position in their groups — what was it?"
+      },
+      "answer": {
+        "ar": "الرابع",
+        "en": "Fourth"
+      }
+    },
+    {
+      "id": "afcon-2023-2-20",
+      "category": "afcon-2023-2",
+      "value": 20,
+      "question": {
+        "ar": "مين سجل هدفي نيجيريا في الكاميرون؟",
+        "en": "Who scored both of Nigeria's goals against Cameroon?"
+      },
+      "answer": {
+        "ar": "لوكمان",
+        "en": "Lookman"
+      }
+    },
+    {
+      "id": "afcon-2023-2-40",
+      "category": "afcon-2023-2",
+      "value": 40,
+      "question": {
+        "ar": "ماتش جنوب أفريقيا والرأس الأخضر انتهى 0–0 — كام كانت نتيجة ركلات الترجيح؟",
+        "en": "South Africa vs Cape Verde ended 0-0 — what was the penalty shootout score?"
+      },
+      "answer": {
+        "ar": "2–1 لجنوب أفريقيا",
+        "en": "2-1 to South Africa"
+      }
+    },
+    {
+      "id": "afcon-2023-2-50",
+      "category": "afcon-2023-2",
+      "value": 50,
+      "question": {
+        "ar": "مين اللي ضيّع ركلة جزاء للكونغو الديمقراطية قدام مصر؟",
+        "en": "Who missed a penalty for DR Congo against Egypt?"
+      },
+      "answer": {
+        "ar": "آرثر ماسواكو",
+        "en": "Arthur Masuaku"
+      }
+    },
+    {
+      "id": "afcon-2023-3-10",
+      "category": "afcon-2023-3",
+      "value": 10,
+      "question": {
+        "ar": "كام كانت نتيجة ماتش جنوب أفريقيا والمغرب؟",
+        "en": "What was the score of South Africa vs Morocco?"
+      },
+      "answer": {
+        "ar": "2–0 لجنوب أفريقيا",
+        "en": "2-0 to South Africa"
+      }
+    },
+    {
+      "id": "afcon-2023-3-20",
+      "category": "afcon-2023-3",
+      "value": 20,
+      "question": {
+        "ar": "مين سجل هدف الفوز بالبطولة؟",
+        "en": "Who scored the winning goal in the final?"
+      },
+      "answer": {
+        "ar": "سيباستيان هالر",
+        "en": "Sébastien Haller"
+      }
+    },
+    {
+      "id": "afcon-2023-3-40",
+      "category": "afcon-2023-3",
+      "value": 40,
+      "question": {
+        "ar": "مين اللاعب الوحيد في منتخب مصر اللي كان بيلعب للمصري البورسعيدي؟",
+        "en": "Who was the only player in Egypt's squad who played for Al Masry of Port Said?"
+      },
+      "answer": {
+        "ar": "محمود حمادة",
+        "en": "Mahmoud Hamada"
+      }
+    },
+    {
+      "id": "afcon-2023-3-50",
+      "category": "afcon-2023-3",
+      "value": 50,
+      "question": {
+        "ar": "مين المدرب اللي اتقالت إقالته بعد دور المجموعات وجه مكانه إيمرس فاييه؟",
+        "en": "Which manager was sacked after the group stage and replaced by Emerse Faé?"
+      },
+      "answer": {
+        "ar": "جان لوي جاسيه",
+        "en": "Jean-Louis Gasset"
+      }
+    },
+    {
+      "id": "afcon-2025-1-10",
+      "category": "afcon-2025-1",
+      "value": 10,
+      "question": {
+        "ar": "مين هداف البطولة؟",
+        "en": "Who was the top scorer of the tournament?"
+      },
+      "answer": {
+        "ar": "إبراهيم دياز",
+        "en": "Brahim Díaz"
+      }
+    },
+    {
+      "id": "afcon-2025-1-20",
+      "category": "afcon-2025-1",
+      "value": 20,
+      "question": {
+        "ar": "مين منافس المغرب في ماتش الافتتاح؟",
+        "en": "Who did Morocco face in the opening match?"
+      },
+      "answer": {
+        "ar": "جزر القمر",
+        "en": "Comoros"
+      }
+    },
+    {
+      "id": "afcon-2025-1-40",
+      "category": "afcon-2025-1",
+      "value": 40,
+      "question": {
+        "ar": "مين سجل هدف الجزائر الوحيد أمام الكونغو الديمقراطية؟",
+        "en": "Who scored Algeria's only goal against DR Congo?"
+      },
+      "answer": {
+        "ar": "عادل بولبينة",
+        "en": "Adil Boulbina"
+      }
+    },
+    {
+      "id": "afcon-2025-1-50",
+      "category": "afcon-2025-1",
+      "value": 50,
+      "question": {
+        "ar": "مين سجل هدف السنغال الوحيد في النهائي؟",
+        "en": "Who scored Senegal's only goal in the final?"
+      },
+      "answer": {
+        "ar": "إدريسا جانا غاي",
+        "en": "Idrissa Gana Gueye"
       }
     }
   ]
