@@ -4,15 +4,10 @@ import TeamScoreboard from './TeamScoreboard.jsx';
 import GulfToggle from './GulfToggle.jsx';
 import { selectGulfPool } from '../lib/gulf.js';
 import { pointsForMatch } from '../lib/lineups.js';
+import { fill } from '../lib/i18n.js';
 
 const DIFFICULTIES = ['easy', 'medium', 'hard'];
 const GROUPS = ['GK', 'DF', 'MF', 'FW'];
-
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
-  );
-}
 
 function decidedText(match, labels) {
   if (!match) return '';

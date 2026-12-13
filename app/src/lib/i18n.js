@@ -1,3 +1,10 @@
+/** بيعوّض {placeholders} في نصوص الواجهة. */
+export function fill(template, values) {
+  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
+    values[key] == null ? match : String(values[key]),
+  );
+}
+
 /** نصوص الواجهة بالعربي والإنجليزي. */
 export const UI = {
   ar: {
@@ -9,6 +16,49 @@ export const UI = {
     langButton: 'EN',
     langAria: 'تحويل الموقع للإنجليزية',
     quizNav: 'اختيار اللعبة',
+    homeAria: 'الصفحة الرئيسية',
+    leaveConfirm: 'هتخرج من اللعبة وترجع للصفحة الرئيسية — متأكد؟',
+    siteLinksAria: 'روابط الموقع',
+    home: {
+      heroTitle: 'ألعاب كورة للجميع',
+      heroSub: 'واحد حكم، فريقين يتنافسوا — اختار لعبتك وابدأ',
+      gamesTitle: 'الألعاب',
+      descriptions: {
+        'who-am-i': 'تلميحات عن لاعب — اعرفه قبل ما التلميحات تخلص',
+        paths: 'مسار أندية لاعب بالترتيب — مين صاحب المسار ده؟',
+        risk: 'لوحة فئات ونقاط لفريقين — مع خلية دبل ×2',
+        'one-question': 'وزّع الـ١٠ نقط على الإجابات — اللي تاجر يكسب',
+        'top-three': 'اختار ٣ لاعبين صح من ٩ — واكسب البونص',
+        lineups: 'خمّن لاعبي المباريات المشهورة — نهائيات وكلاسيكيات',
+        cards: 'خلص كروتك الأول — لعبة الكروت لفريقين',
+      },
+      updatesAria: 'تحديثات المحتوى',
+      updatesTitle: 'تحديثات مستمرة',
+      updatesBody:
+        'بنضيف أسئلة ولاعبين وماتشات جديدة كل فترة — ارجع تاني هتلاقي حاجات جديدة.',
+      guidesTitle: 'محتاج تعرف القواعد الأول؟',
+      guidesLead:
+        'كل لعبة ليها صفحة شرح مستقلة: الفكرة، طريقة اللعب، حساب النقاط، ومثال عملي.',
+      guidesAll: 'افتح دليل الألعاب كامل ←',
+      howtoTitle: 'إزاي تلعب؟',
+      steps: [
+        {
+          num: '١',
+          title: 'اختار لعبة',
+          body: 'في كل لعبة أسلوب مختلف — جرب كلهم.',
+        },
+        {
+          num: '٢',
+          title: 'واحد يبقى حكم',
+          body: 'الحكم ماسك الموبايل بيقرأ السؤال بصوت عالي.',
+        },
+        {
+          num: '٣',
+          title: 'الفريقين يتنافسوا',
+          body: 'كل فريق يخمّن والحكم بيدي النقطة للصح.',
+        },
+      ],
+    },
     gulfToggle: {
       label: 'الكرة الخليجية',
       aria: 'بدّل من الأسئلة العامة لأسئلة الكرة الخليجية وبالعكس',
@@ -363,6 +413,49 @@ export const UI = {
     langButton: 'ع',
     langAria: 'Switch the site to Arabic',
     quizNav: 'Choose a game',
+    homeAria: 'Home',
+    leaveConfirm: 'You will leave the game and go to the home page — are you sure?',
+    siteLinksAria: 'Site links',
+    home: {
+      heroTitle: 'Football Games for Everyone',
+      heroSub: 'One host, two competing teams — pick your game and start',
+      gamesTitle: 'Games',
+      descriptions: {
+        'who-am-i': 'Clues about a player — guess before they run out',
+        paths: "A player's club path in order — whose is it?",
+        risk: 'A category board for two teams — with a Double ×2 cell',
+        'one-question': 'Spread your 10 points on the right answer — winner takes all',
+        'top-three': 'Pick 3 correct names out of 9 — and earn the bonus',
+        lineups: 'Guess the starters of famous matches — finals and classics',
+        cards: 'Empty your hand first — the cards game',
+      },
+      updatesAria: 'Content updates',
+      updatesTitle: 'Always updating',
+      updatesBody:
+        'New questions, players and matches are added regularly — come back for more.',
+      guidesTitle: 'Need the rules first?',
+      guidesLead:
+        'Every game has its own guide: the idea, how to play, how points are scored, and a worked example.',
+      guidesAll: 'Open the full game guide →',
+      howtoTitle: 'How to play?',
+      steps: [
+        {
+          num: '1',
+          title: 'Pick a game',
+          body: 'Each game plays differently — try them all.',
+        },
+        {
+          num: '2',
+          title: 'One person hosts',
+          body: 'The host holds the phone and reads the question out loud.',
+        },
+        {
+          num: '3',
+          title: 'Teams compete',
+          body: 'Each team guesses and the host awards points.',
+        },
+      ],
+    },
     gulfToggle: {
       label: 'Arabian Football',
       aria: 'Switch between general questions and Arabian football questions',

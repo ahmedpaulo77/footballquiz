@@ -17,17 +17,12 @@ import {
   splitTotal,
   winnerIndex,
 } from '../lib/points.js';
+import { fill } from '../lib/i18n.js';
 
 const OPTION_LETTERS = {
   ar: ['أ', 'ب', 'ج', 'د'],
   en: ['A', 'B', 'C', 'D'],
 };
-
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
-  );
-}
 
 export default function PointsGame({
   quiz,

@@ -11,12 +11,7 @@ import {
   isPicksComplete,
   togglePick,
 } from '../lib/top3.js';
-
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
-  );
-}
+import { fill } from '../lib/i18n.js';
 
 export default function Top3Game({
   quiz,

@@ -1,25 +1,15 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import Header from './components/Header.jsx';
 import QuizSwitcher from './components/QuizSwitcher.jsx';
-import ClueList from './components/ClueList.jsx';
-import PathList from './components/PathList.jsx';
-import AnswerReveal from './components/AnswerReveal.jsx';
 import HowToPlay from './components/HowToPlay.jsx';
 import HintInfo from './components/HintInfo.jsx';
-import RiskGame from './components/RiskGame.jsx';
-import PointsGame from './components/PointsGame.jsx';
-import Top3Game from './components/Top3Game.jsx';
-import LineupGame from './components/LineupGame.jsx';
-import CardsGame from './components/CardsGame.jsx';
 import TeamSetup from './components/TeamSetup.jsx';
-import GulfToggle from './components/GulfToggle.jsx';
-import TeamScoreboard from './components/TeamScoreboard.jsx';
 import { DEVELOPER_PORTFOLIO, SITE_PAGES } from './lib/sitePages.js';
-import { getQuiz, getQuizzes, pickQuestion } from './lib/quizzes.js';
+import { prepareQuiz } from './lib/quizzes.js';
+import { getQuizIndex } from './lib/quizIndex.js';
 import { getUi } from './lib/i18n.js';
 import { addTeamPoints, resolveTeamNames } from './lib/teams.js';
 import { pointsForMatch } from './lib/lineups.js';
-import { selectGulfPool } from './lib/gulf.js';
 import {
   cleanupLegacyStorage,
   hasSeenHelp,
@@ -36,35 +26,17 @@ import {
   saveTheme,
 } from './lib/storage.js';
 
-/** آخر كام سؤال نستبعدهم عشان ميتكررش نفس السؤال قريب. */
-const RECENT_LIMIT = 10;
-
-/** بيعوّض {placeholders} في نصوص الواجهة. */
-function fill(template, values) {
-  return String(template ?? '').replace(/\{(\w+)\}/g, (match, key) =>
-    values[key] == null ? match : String(values[key]),
-  );
-}
-
-/** الألعاب اللي بتدير أسئلتها بنفسها من غير اختيار سؤال واحد. */
-const SELF_PACED_KINDS = new Set(['risk', 'points', 'top3', 'lineups', 'cards']);
-
-export default function App({ initialQuizId = 'who-am-i' }) {
+/**
+ * غلاف مشترك لكل صفحات الألعاب.
+ * كل entry بيمرّر Game + rawQuiz بتاع لعبته بس — من غير ما كل الألعاب تتجمّع مع بعض.
+ */
+export default function App({ Game, rawQuiz }) {
   const [lang, setLang] = useState(() => loadLang());
   const [theme, setTheme] = useState(() => loadTheme());
-  const [questionId, setQuestionId] = useState(() => {
-    const initialQuiz = getQuiz(initialQuizId);
-    if (SELF_PACED_KINDS.has(initialQuiz.kind)) return null;
-    const pool = selectGulfPool(initialQuiz.questions, false);
-    return pickQuestion({ ...initialQuiz, questions: pool })?.id ?? null;
-  });
-  const [gulfMode, setGulfMode] = useState(false);
-  const [recent, setRecent] = useState({});
-  const [revealed, setRevealed] = useState(false);
   const [teams, setTeams] = useState(() => loadTeamNames());
   const [scores, setScores] = useState(() => loadScores());
-  const [questionAward, setQuestionAward] = useState(null);
   const [lineupAwards, setLineupAwards] = useState({});
+  const [matchDirty, setMatchDirty] = useState(false);
   const [modal, setModal] = useState(() => {
     if (!hasSeenHelp()) return 'help';
     if (!hasTeamSetup()) return 'teams';
@@ -73,24 +45,13 @@ export default function App({ initialQuizId = 'who-am-i' }) {
 
   const ui = getUi(lang);
   const teamNames = resolveTeamNames(teams, lang);
-  const quizzes = getQuizzes(lang);
-  const quiz = getQuiz(initialQuizId, lang);
-  const isRisk = quiz.kind === 'risk';
-  const isPoints = quiz.kind === 'points';
-  const isTop3 = quiz.kind === 'top3';
-  const isLineups = quiz.kind === 'lineups';
-  const isCards = quiz.kind === 'cards';
-  const isSelfPaced = SELF_PACED_KINDS.has(quiz.kind);
-  const playableQuestions = isSelfPaced ? [] : selectGulfPool(quiz.questions, gulfMode);
-  const question = isSelfPaced
-    ? null
-    : playableQuestions.find((item) => item.id === questionId) ?? playableQuestions[0] ?? null;
+  const quizzes = getQuizIndex(lang);
+  const quiz = useMemo(() => prepareQuiz(rawQuiz, lang), [rawQuiz, lang]);
   const tip = ui.tips[quiz.kind] ?? ui.tips.clues;
 
-  /** اللعبة "بدأت" لو فيه نقاط أو سؤال اتكشف — يعني يستاهل confirm */
   const gameInProgress =
+    matchDirty ||
     scores.some((s) => s > 0) ||
-    revealed ||
     Object.keys(lineupAwards).length > 0;
 
   useEffect(() => {
@@ -114,41 +75,6 @@ export default function App({ initialQuizId = 'who-am-i' }) {
     saveLang(lang);
   }, [lang, ui.brand, ui.dir, quiz.title]);
 
-  const nextQuestion = useCallback(() => {
-    const pool = selectGulfPool(quiz.questions, gulfMode);
-    const used = recent[quiz.id] ?? [];
-    const excludeIds = [...used, question?.id].filter(Boolean);
-    const next = pickQuestion({ ...quiz, questions: pool }, { excludeIds });
-
-    setQuestionId(next?.id ?? null);
-    setRecent((current) => ({
-      ...current,
-      [quiz.id]: excludeIds.slice(-RECENT_LIMIT),
-    }));
-    setRevealed(false);
-    setQuestionAward(null);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [quiz, question?.id, recent, gulfMode]);
-
-  const toggleAnswer = useCallback(() => {
-    setRevealed((current) => !current);
-  }, []);
-
-  /** بيبدّل المسار بين الأسئلة العامة وأسئلة «الكرة الخليجية» وبيجيب سؤال جديد فورًا. */
-  const toggleGulf = useCallback(() => {
-    setGulfMode((current) => {
-      const next = !current;
-      const pool = selectGulfPool(quiz.questions, next);
-      const nextPick = pickQuestion({ ...quiz, questions: pool });
-
-      setQuestionId(nextPick?.id ?? null);
-      setRevealed(false);
-      setQuestionAward(null);
-      return next;
-    });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [quiz]);
-
   const toggleLang = useCallback(() => {
     setLang((current) => (current === 'ar' ? 'en' : 'ar'));
   }, []);
@@ -156,18 +82,6 @@ export default function App({ initialQuizId = 'who-am-i' }) {
   const addPoints = useCallback((teamIndex, delta) => {
     setScores((current) => addTeamPoints(current, teamIndex, delta));
   }, []);
-
-  function awardQuestion(teamIndex) {
-    if (!question || questionAward?.questionId === question.id) return;
-    addPoints(teamIndex, 1);
-    setQuestionAward({ questionId: question.id, team: teamIndex });
-  }
-
-  function undoQuestionAward() {
-    if (!questionAward) return;
-    addPoints(questionAward.team, -1);
-    setQuestionAward(null);
-  }
 
   function awardLineup(match, teamIndex) {
     if (!match || lineupAwards[match.id]) return;
@@ -200,7 +114,6 @@ export default function App({ initialQuizId = 'who-am-i' }) {
 
   function resetScores() {
     setScores([0, 0]);
-    setQuestionAward(null);
     setLineupAwards({});
   }
 
@@ -220,13 +133,16 @@ export default function App({ initialQuizId = 'who-am-i' }) {
     setModal(null);
   }
 
+  function openHint(kind) {
+    setModal(kind === 'path' ? 'pathHint' : 'hint');
+  }
+
   return (
     <div className="app">
       <div className="field-decor" aria-hidden="true" />
 
       <Header
         theme={theme}
-        lang={lang}
         title={ui.brand}
         ui={ui}
         onToggleTheme={() => setTheme((current) => (current === 'dark' ? 'light' : 'dark'))}
@@ -252,161 +168,26 @@ export default function App({ initialQuizId = 'who-am-i' }) {
           </div>
         </div>
 
-        {isRisk ? (
-          <RiskGame
-            quiz={quiz}
-            ui={ui}
-            teamNames={teamNames}
-            scores={scores}
-            onAddPoints={addPoints}
-            onEditTeams={() => setModal('teams')}
-            onResetScores={requestResetScores}
-          />
-        ) : isPoints ? (
-          <PointsGame
-            quiz={quiz}
-            ui={ui}
-            lang={lang}
-            teamNames={teamNames}
-            scores={scores}
-            onAddPoints={addPoints}
-            onEditTeams={() => setModal('teams')}
-            onResetScores={requestResetScores}
-          />
-        ) : isTop3 ? (
-          <Top3Game
-            quiz={quiz}
-            ui={ui}
-            teamNames={teamNames}
-            scores={scores}
-            onAddPoints={addPoints}
-            onEditTeams={() => setModal('teams')}
-            onResetScores={requestResetScores}
-          />
-        ) : isLineups ? (
-          <LineupGame
-            quiz={quiz}
-            ui={ui}
-            teamNames={teamNames}
-            scores={scores}
-            awards={lineupAwards}
-            onAward={awardLineup}
-            onUndoAward={undoLineupAward}
-            onEditTeams={() => setModal('teams')}
-            onResetScores={requestResetScores}
-          />
-        ) : isCards ? (
-          <CardsGame
-            quiz={quiz}
-            ui={ui}
-            lang={lang}
-            teamNames={teamNames}
-            scores={scores}
-            onAddPoints={addPoints}
-            onEditTeams={() => setModal('teams')}
-            onResetScores={requestResetScores}
-          />
-        ) : !question ? (
-          <p className="controls-hint">{ui.gulfToggle.empty}</p>
-        ) : (
-          <>
-            {quiz.kind === 'path' ? (
-              <GulfToggle ui={ui} active={gulfMode} onToggle={toggleGulf} />
-            ) : null}
-
-            {quiz.kind === 'clues' || quiz.kind === 'path' ? (
-              <button
-                type="button"
-                className="hint-info-btn"
-                onClick={() => setModal(quiz.kind === 'path' ? 'pathHint' : 'hint')}
-              >
-                <span aria-hidden="true">💡</span>
-                {quiz.kind === 'path' ? ui.pathInfo.button : ui.hintInfo.button}
-              </button>
-            ) : null}
-
-            <TeamScoreboard
-              names={teamNames}
-              scores={scores}
-              roles={[ui.teams.teamOne, ui.teams.teamTwo]}
-              pointsLabel={ui.teams.points}
-              editLabel={ui.teams.edit}
-              onEdit={() => setModal('teams')}
-              resetLabel={ui.teams.resetScores}
-              onReset={requestResetScores}
-            />
-
-            {quiz.kind === 'path' ? (
-              <PathList clubs={question.clubs} loans={question.loans} ui={ui} />
-            ) : (
-              <ClueList clues={question.clues} ariaLabel={ui.cluesAria} />
-            )}
-
-            <AnswerReveal
-              answer={question.answer}
-              meta={question.meta}
-              answerLabel={quiz.answerLabel}
-              ui={ui}
-              revealed={revealed}
-              onToggle={toggleAnswer}
-            />
-
-            <div className="teams-award">
-              <div className="teams-award-head">
-                <b>{ui.teams.awardTitle}</b>
-                <span>{ui.teams.awardHint}</span>
-              </div>
-
-              {questionAward?.questionId === question.id ? (
-                <div className="teams-award-done">
-                  <span>
-                    {fill(ui.teams.awarded, {
-                      team: teamNames[questionAward.team],
-                    })}
-                  </span>
-                  <button
-                    type="button"
-                    className="points-edit"
-                    onClick={undoQuestionAward}
-                  >
-                    {ui.teams.undo}
-                  </button>
-                </div>
-              ) : (
-                <div className="teams-award-actions">
-                  {[0, 1].map((index) => (
-                    <button
-                      key={index}
-                      type="button"
-                      className={`teams-award-btn is-team-${index + 1}`}
-                      onClick={() => awardQuestion(index)}
-                    >
-                      <span>{teamNames[index]}</span>
-                      <b>+1</b>
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-
-            <div className="controls">
-              <button type="button" className="primary-btn next-btn" onClick={nextQuestion}>
-                <span aria-hidden="true">🎲</span>
-                {quiz.nextLabel}
-              </button>
-            </div>
-
-            <p className="controls-hint">{tip.hint}</p>
-          </>
-        )}
+        <Game
+          quiz={quiz}
+          ui={ui}
+          lang={lang}
+          teamNames={teamNames}
+          scores={scores}
+          onAddPoints={addPoints}
+          onEditTeams={() => setModal('teams')}
+          onResetScores={requestResetScores}
+          awards={lineupAwards}
+          onAward={awardLineup}
+          onUndoAward={undoLineupAward}
+          onOpenHint={openHint}
+          onInProgressChange={setMatchDirty}
+        />
       </main>
 
       <footer className="site-footer">
         <p>{ui.footerTitle}</p>
-        <nav
-          className="site-footer-links"
-          aria-label={lang === 'ar' ? 'روابط الموقع' : 'Site links'}
-        >
+        <nav className="site-footer-links" aria-label={ui.siteLinksAria}>
           {SITE_PAGES.map((page) => (
             <a key={page.href} href={page.href} className="site-footer-link">
               {page[lang]}

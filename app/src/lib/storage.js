@@ -1,6 +1,5 @@
 const KEY_THEME = 'wlp:theme';
 const KEY_HELP = 'wlp:help:seen';
-const KEY_QUIZ = 'wlp:quiz';
 const KEY_LANG = 'wlp:lang';
 const KEY_TEAMS = 'wlp:teams';
 const KEY_TEAMS_SEEN = 'wlp:teams:seen';
@@ -57,15 +56,6 @@ export function hasSeenHelp() {
 
 export function markHelpSeen() {
   set(KEY_HELP, '1');
-}
-
-/** آخر لعبة اختارها المقدّم. */
-export function loadQuizId() {
-  return get(KEY_QUIZ);
-}
-
-export function saveQuizId(id) {
-  set(KEY_QUIZ, id);
 }
 
 /** لغة الموقع: عربي (الافتراضي) أو إنجليزي. */

@@ -1,19 +1,8 @@
 import { useState } from 'react';
 import { getUi } from '../lib/i18n.js';
-import { getQuizzes } from '../lib/quizzes.js';
-import { SITE_PAGES, DEVELOPER_PORTFOLIO } from '../lib/sitePages.js';
+import { getQuizIndex } from '../lib/quizIndex.js';
+import { SITE_PAGES, DEVELOPER_PORTFOLIO, quizHref } from '../lib/sitePages.js';
 import { loadLang, loadTheme, saveLang, saveTheme } from '../lib/storage.js';
-
-/** روابط كل لعبة */
-const QUIZ_URLS = {
-  'who-am-i': './who-am-i',
-  paths: './paths',
-  risk: './risk',
-  'one-question': './one-question',
-  'top-three': './top-three',
-  lineups: './lineups',
-  cards: './cards',
-};
 
 /** لون كل لعبة */
 const QUIZ_COLORS = {
@@ -26,34 +15,13 @@ const QUIZ_COLORS = {
   cards: { from: 'rgba(251,146,60,0.22)', to: 'rgba(234,88,12,0.08)' },
 };
 
-/** وصف مختصر لكل لعبة */
-const QUIZ_DESC = {
-  ar: {
-    'who-am-i': 'تلميحات عن لاعب — اعرفه قبل ما التلميحات تخلص',
-    paths: 'مسار أندية لاعب بالترتيب — مين صاحب المسار ده؟',
-    risk: 'لوحة فئات ونقاط لفريقين — مع خلية دبل ×2',
-    'one-question': 'وزّع الـ١٠ نقط على الإجابات — اللي تاجر يكسب',
-    'top-three': 'اختار ٣ لاعبين صح من ٩ — واكسب البونص',
-    lineups: 'خمّن لاعبي المباريات المشهورة — نهائيات وكلاسيكيات',
-    cards: 'خلص كروتك الأول — لعبة الكروت لفريقين',
-  },
-  en: {
-    'who-am-i': 'Clues about a player — guess before they run out',
-    paths: "A player's club path in order — whose is it?",
-    risk: 'A category board for two teams — with a Double ×2 cell',
-    'one-question': 'Spread your 10 points on the right answer — winner takes all',
-    'top-three': 'Pick 3 correct names out of 9 — and earn the bonus',
-    lineups: 'Guess the starters of famous matches — finals and classics',
-    cards: 'Empty your hand first — the cards game',
-  },
-};
-
 export default function HomePage() {
   const [lang, setLang] = useState(() => loadLang());
   const [theme, setTheme] = useState(() => loadTheme());
 
   const ui = getUi(lang);
-  const quizzes = getQuizzes(lang);
+  const home = ui.home;
+  const quizzes = getQuizIndex(lang);
   const isAr = lang === 'ar';
 
   function toggleTheme() {
@@ -75,7 +43,6 @@ export default function HomePage() {
     <div className="app home-page" dir={isAr ? 'rtl' : 'ltr'}>
       <div className="field-decor" aria-hidden="true" />
 
-      {/* هيدر */}
       <header className="topbar">
         <div className="brand">
           <div className="brand-text">
@@ -113,34 +80,24 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Hero */}
       <section className="home-hero">
         <div className="home-hero-ball" aria-hidden="true">⚽</div>
-        <h2 className="home-hero-title">
-          {isAr ? 'ألعاب كورة للجميع' : 'Football Games for Everyone'}
-        </h2>
-        <p className="home-hero-sub">
-          {isAr
-            ? 'واحد حكم، فريقين يتنافسوا — اختار لعبتك وابدأ'
-            : 'One host, two competing teams — pick your game and start'}
-        </p>
+        <h2 className="home-hero-title">{home.heroTitle}</h2>
+        <p className="home-hero-sub">{home.heroSub}</p>
       </section>
 
-      {/* كروت الألعاب */}
       <main>
-        <h2 className="home-section-title">
-          {isAr ? 'الألعاب' : 'Games'}
-        </h2>
+        <h2 className="home-section-title">{home.gamesTitle}</h2>
         <div className="home-grid">
           {quizzes.map((quiz) => {
             const color = QUIZ_COLORS[quiz.id] ?? QUIZ_COLORS['who-am-i'];
-            const desc = QUIZ_DESC[lang]?.[quiz.id] ?? '';
-            const url = QUIZ_URLS[quiz.id] ?? './who-am-i';
+            const desc = home.descriptions[quiz.id] ?? '';
+            const url = quizHref(quiz.id);
 
             return (
               <a
                 key={quiz.id}
-                href={url}
+                href={url === './' ? './who-am-i' : url}
                 className="home-card"
                 style={{
                   '--card-from': color.from,
@@ -162,32 +119,17 @@ export default function HomePage() {
           })}
         </div>
 
-        {/* تحديثات مستمرة */}
-        <section
-          className="home-updates"
-          aria-label={isAr ? 'تحديثات المحتوى' : 'Content updates'}
-        >
+        <section className="home-updates" aria-label={home.updatesAria}>
           <span className="home-updates-icon" aria-hidden="true">✨</span>
           <div>
-            <strong>{isAr ? 'تحديثات مستمرة' : 'Always updating'}</strong>
-            <p>
-              {isAr
-                ? 'بنضيف أسئلة ولاعبين وماتشات جديدة كل فترة — ارجع تاني هتلاقي حاجات جديدة.'
-                : 'New questions, players and matches are added regularly — come back for more.'}
-            </p>
+            <strong>{home.updatesTitle}</strong>
+            <p>{home.updatesBody}</p>
           </div>
         </section>
 
-        {/* روابط أدلة الألعاب — محتوى نصي وروابط داخلية */}
         <section className="home-guides">
-          <h2 className="home-section-title">
-            {isAr ? 'محتاج تعرف القواعد الأول؟' : 'Need the rules first?'}
-          </h2>
-          <p className="home-guides-lead">
-            {isAr
-              ? 'كل لعبة ليها صفحة شرح مستقلة: الفكرة، طريقة اللعب، حساب النقاط، ومثال عملي.'
-              : 'Every game has its own guide: the idea, how to play, how points are scored, and a worked example.'}
-          </p>
+          <h2 className="home-section-title">{home.guidesTitle}</h2>
+          <p className="home-guides-lead">{home.guidesLead}</p>
           <div className="home-guide-links">
             {quizzes.map((quiz) => (
               <a
@@ -201,48 +143,29 @@ export default function HomePage() {
             ))}
           </div>
           <a className="home-guide-all" href="./guides">
-            {isAr ? 'افتح دليل الألعاب كامل ←' : 'Open the full game guide →'}
+            {home.guidesAll}
           </a>
         </section>
 
-        {/* قسم إزاي تلعب — مهم لـ AdSense */}
         <section className="home-howto">
-          <h2 className="home-section-title">
-            {isAr ? 'إزاي تلعب؟' : 'How to play?'}
-          </h2>
+          <h2 className="home-section-title">{home.howtoTitle}</h2>
           <div className="home-howto-steps">
-            <div className="home-step">
-              <span className="home-step-num">١</span>
-              <div>
-                <b>{isAr ? 'اختار لعبة' : 'Pick a game'}</b>
-                <p>{isAr ? 'في كل لعبة أسلوب مختلف — جرب كلهم.' : 'Each game plays differently — try them all.'}</p>
+            {home.steps.map((step) => (
+              <div key={step.num} className="home-step">
+                <span className="home-step-num">{step.num}</span>
+                <div>
+                  <b>{step.title}</b>
+                  <p>{step.body}</p>
+                </div>
               </div>
-            </div>
-            <div className="home-step">
-              <span className="home-step-num">٢</span>
-              <div>
-                <b>{isAr ? 'واحد يبقى حكم' : 'One person hosts'}</b>
-                <p>{isAr ? 'الحكم ماسك الموبايل بيقرأ السؤال بصوت عالي.' : 'The host holds the phone and reads the question out loud.'}</p>
-              </div>
-            </div>
-            <div className="home-step">
-              <span className="home-step-num">٣</span>
-              <div>
-                <b>{isAr ? 'الفريقين يتنافسوا' : 'Teams compete'}</b>
-                <p>{isAr ? 'كل فريق يخمّن والحكم بيدي النقطة للصح.' : 'Each team guesses and the host awards points.'}</p>
-              </div>
-            </div>
+            ))}
           </div>
         </section>
       </main>
 
-      {/* فوتر */}
       <footer className="site-footer">
         <p>{ui.footerTitle}</p>
-        <nav
-          className="site-footer-links"
-          aria-label={isAr ? 'روابط الموقع' : 'Site links'}
-        >
+        <nav className="site-footer-links" aria-label={ui.siteLinksAria}>
           {SITE_PAGES.map((page) => (
             <a key={page.href} href={page.href} className="site-footer-link">
               {page[lang]}
