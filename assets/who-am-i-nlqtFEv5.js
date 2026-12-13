@@ -1,1 +1,0 @@
-import{c as r,j as t,r as o}from"./styles-C0X_b8zP.js";import{A as e}from"./App-CWkyfgbk.js";r.createRoot(document.getElementById("root")).render(t.jsx(o.StrictMode,{children:t.jsx(e,{initialQuizId:"who-am-i"})}));
