@@ -2609,8 +2609,8 @@
       "category": "afcon-2021-1",
       "value": 10,
       "question": {
-        "ar": "مين هداف البطولة؟",
-        "en": "Who was the top scorer of the tournament?"
+        "ar": "مين هداف أمم أفريقيا 2021؟",
+        "en": "Who was the top scorer of AFCON 2021?"
       },
       "answer": {
         "ar": "فينسنت أبو بكر (الكاميرون)",
@@ -2791,8 +2791,8 @@
       "category": "afcon-2023-1",
       "value": 40,
       "question": {
-        "ar": "مين هداف البطولة؟",
-        "en": "Who was the top scorer of the tournament?"
+        "ar": "مين هداف أمم أفريقيا 2023؟",
+        "en": "Who was the top scorer of AFCON 2023?"
       },
       "answer": {
         "ar": "إميليو نسو",
@@ -2921,8 +2921,8 @@
       "category": "afcon-2025-1",
       "value": 10,
       "question": {
-        "ar": "مين هداف البطولة؟",
-        "en": "Who was the top scorer of the tournament?"
+        "ar": "مين هداف أمم أفريقيا 2025؟",
+        "en": "Who was the top scorer of AFCON 2025?"
       },
       "answer": {
         "ar": "إبراهيم دياز",
@@ -2960,12 +2960,12 @@
       "category": "afcon-2025-1",
       "value": 50,
       "question": {
-        "ar": "مين سجل هدف السنغال الوحيد في النهائي؟",
-        "en": "Who scored Senegal's only goal in the final?"
+        "ar": "مين صنع هدف السنغال الوحيد في النهائي؟",
+        "en": "Who assisted Senegal's only goal in the final?"
       },
       "answer": {
-        "ar": "إدريسا جانا غاي",
-        "en": "Idrissa Gana Gueye"
+        "ar": "إدريسا جانا غاي (باس لباب غاي)",
+        "en": "Idrissa Gana Gueye (assist for Pape Gueye)"
       }
     }
   ]

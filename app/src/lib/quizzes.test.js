@@ -182,11 +182,11 @@ describe('لعبة «ريسك»', () => {
     ]);
   });
 
-  it('فيها ٤٢ فئة و١٦٨ خلية على ٤ قيم', () => {
-    expect(arQuiz.categories).toHaveLength(42);
+  it('فيها ٤٩ فئة و١٩٦ خلية على ٤ قيم', () => {
+    expect(arQuiz.categories).toHaveLength(49);
     expect(arQuiz.values).toEqual([10, 20, 40, 50]);
-    expect(arQuiz.questions).toHaveLength(168);
-    expect(enQuiz.questions).toHaveLength(168);
+    expect(arQuiz.questions).toHaveLength(196);
+    expect(enQuiz.questions).toHaveLength(196);
   });
 
   it('كل فئة عندها خلية واحدة لكل قيمة', () => {
