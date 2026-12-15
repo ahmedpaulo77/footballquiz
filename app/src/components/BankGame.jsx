@@ -25,24 +25,33 @@ export default function BankGame({
   onEditTeams,
   onResetScores,
   onInProgressChange,
+  onSaveTeams,
 }) {
   const labels = ui.bank;
   const roleNames = [ui.teams.teamOne, ui.teams.teamTwo];
 
   const [stage, setStage] = useState('setup'); // setup | playing | roundEnd | done
   const [starter, setStarter] = useState(0);
+  const [setupNames, setSetupNames] = useState(() => [
+    teamNames?.[0] ?? '',
+    teamNames?.[1] ?? '',
+  ]);
   const [rounds, setRounds] = useState([]);
   const [roundIndex, setRoundIndex] = useState(0);
   const [answered, setAnswered] = useState(0);
   const [secondsLeft, setSecondsLeft] = useState(ROUND_SECONDS);
   const [streaks, setStreaks] = useState([0, 0]);
-  const [revealed, setRevealed] = useState(false);
+  const [answerVisible, setAnswerVisible] = useState(true);
   const [judged, setJudged] = useState(null);
   const [bankNotice, setBankNotice] = useState(null);
   const [summary, setSummary] = useState(null);
   const roundClosedRef = useRef(false);
 
   const inProgress = stage === 'playing' || stage === 'roundEnd';
+
+  useEffect(() => {
+    setSetupNames([teamNames?.[0] ?? '', teamNames?.[1] ?? '']);
+  }, [teamNames?.[0], teamNames?.[1]]);
 
   useEffect(() => {
     onInProgressChange?.(inProgress);
@@ -78,6 +87,9 @@ export default function BankGame({
 
   function startMatch() {
     if (!quiz.questions.length) return;
+
+    onSaveTeams?.(setupNames);
+
     const dealt = dealRounds(quiz.questions, {
       rounds: ROUND_COUNT,
       perRound: QUESTIONS_PER_ROUND,
@@ -88,7 +100,7 @@ export default function BankGame({
     setAnswered(0);
     setSecondsLeft(ROUND_SECONDS);
     setStreaks([0, 0]);
-    setRevealed(false);
+    setAnswerVisible(true);
     setJudged(null);
     setBankNotice(null);
     setSummary(null);
@@ -106,7 +118,7 @@ export default function BankGame({
     if (autoBanked > 0) onAddPoints(team, autoBanked);
 
     setStreaks([0, 0]);
-    setRevealed(false);
+    setAnswerVisible(true);
     setJudged(null);
     setBankNotice(null);
     setSummary({ reason, team, autoBanked });
@@ -118,7 +130,7 @@ export default function BankGame({
     setAnswered(0);
     setSecondsLeft(ROUND_SECONDS);
     setStreaks([0, 0]);
-    setRevealed(false);
+    setAnswerVisible(true);
     setJudged(null);
     setBankNotice(null);
     setSummary(null);
@@ -132,7 +144,7 @@ export default function BankGame({
     setAnswered(0);
     setSecondsLeft(ROUND_SECONDS);
     setStreaks([0, 0]);
-    setRevealed(false);
+    setAnswerVisible(true);
     setJudged(null);
     setBankNotice(null);
     setSummary(null);
@@ -141,7 +153,7 @@ export default function BankGame({
   }
 
   function judge(correct) {
-    if (stage !== 'playing' || !currentQuestion || judged || !revealed) return;
+    if (stage !== 'playing' || !currentQuestion || judged) return;
 
     const team = currentTeam;
     const before = pending;
@@ -185,7 +197,7 @@ export default function BankGame({
     }
 
     setAnswered((current) => current + 1);
-    setRevealed(false);
+    setAnswerVisible(true);
     setJudged(null);
     setBankNotice(null);
   }
@@ -216,6 +228,30 @@ export default function BankGame({
           <h3 className="bank-start-title">{labels.setupTitle}</h3>
           <p className="bank-start-goal">{labels.setupGoal}</p>
 
+          <h4 className="bank-starter-title">{labels.teamNamesTitle}</h4>
+          <div className="bank-name-grid">
+            {[0, 1].map((index) => (
+              <label key={index} className="bank-name-field">
+                <span className="bank-starter-role">{roleNames[index]}</span>
+                <input
+                  type="text"
+                  className="bank-name-input"
+                  value={setupNames[index] ?? ''}
+                  maxLength={28}
+                  placeholder={roleNames[index]}
+                  onChange={(event) => {
+                    const value = event.target.value;
+                    setSetupNames((current) =>
+                      current.map((name, nameIndex) =>
+                        nameIndex === index ? value : name,
+                      ),
+                    );
+                  }}
+                />
+              </label>
+            ))}
+          </div>
+
           <h4 className="bank-starter-title">{labels.starterTitle}</h4>
           <div
             className="bank-starter-grid"
@@ -232,7 +268,9 @@ export default function BankGame({
                 onClick={() => setStarter(index)}
               >
                 <span className="bank-starter-role">{roleNames[index]}</span>
-                <span className="bank-starter-name">{teamNames[index]}</span>
+                <span className="bank-starter-name">
+                  {setupNames[index]?.trim() || teamNames[index]}
+                </span>
               </button>
             ))}
           </div>
@@ -302,25 +340,23 @@ export default function BankGame({
           <div className="bank-card">
             <p className="bank-question">{currentQuestion.question}</p>
 
-            {revealed ? (
+            {answerVisible ? (
               <div className="risk-answer bank-answer">
                 <span className="risk-answer-label">{labels.answerLabel}</span>
                 <p className="risk-answer-text">{currentQuestion.answer}</p>
-                {judged ? null : (
-                  <button
-                    type="button"
-                    className="risk-hide-btn"
-                    onClick={() => setRevealed(false)}
-                  >
-                    {labels.hide}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  className="risk-hide-btn"
+                  onClick={() => setAnswerVisible(false)}
+                >
+                  {labels.hide}
+                </button>
               </div>
             ) : (
               <button
                 type="button"
                 className="primary-btn full risk-reveal-btn"
-                onClick={() => setRevealed(true)}
+                onClick={() => setAnswerVisible(true)}
               >
                 {labels.reveal}
               </button>
@@ -376,7 +412,6 @@ export default function BankGame({
                   type="button"
                   className="risk-judge-btn is-correct"
                   onClick={() => judge(true)}
-                  disabled={!revealed}
                 >
                   {labels.correct}
                 </button>
@@ -384,7 +419,6 @@ export default function BankGame({
                   type="button"
                   className="risk-judge-btn is-wrong"
                   onClick={() => judge(false)}
-                  disabled={!revealed}
                 >
                   {labels.wrong}
                 </button>

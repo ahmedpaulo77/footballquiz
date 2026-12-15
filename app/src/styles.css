@@ -3875,6 +3875,50 @@ button:focus-visible {
   color: var(--muted);
 }
 
+.bank-name-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.bank-name-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  text-align: start;
+}
+
+.bank-name-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 11px;
+  border-radius: 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.bank-name-input::placeholder {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.bank-name-input:focus {
+  border-color: rgba(251, 191, 36, 0.7);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.16);
+}
+
 .bank-start .primary-btn {
   margin-top: 6px;
   max-width: 420px;

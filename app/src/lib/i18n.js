@@ -288,6 +288,7 @@ export const UI = {
       setupTitle: 'بنك',
       setupGoal:
         '٦ جولات — كل جولة ١٢ سؤال أو دقيقتين. كل إجابة صح بتضاعف الرصيد المؤقت، و«بنك» بتثبّته في السكور. الإجابة الغلط بتضيّع الرصيد المؤقت.',
+      teamNamesTitle: 'أسماء الفريقين',
       starterTitle: 'مين يبدأ؟',
       starterHint:
         'الجولات بتتبادل: الفريق اللي يبدأ يلعب ١ و٣ و٥، والتاني يلعب ٢ و٤ و٦.',
@@ -744,6 +745,7 @@ export const UI = {
       setupTitle: 'Bank',
       setupGoal:
         'Six rounds — each round is 12 questions or two minutes. Every correct answer doubles the pending balance, and “Bank” locks it into your score. A wrong answer loses the pending balance.',
+      teamNamesTitle: 'Team names',
       starterTitle: 'Who starts?',
       starterHint:
         'Rounds alternate: the starting team plays rounds 1, 3 and 5; the other plays 2, 4 and 6.',

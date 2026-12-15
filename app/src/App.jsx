@@ -182,6 +182,7 @@ export default function App({ Game, rawQuiz }) {
           onUndoAward={undoLineupAward}
           onOpenHint={openHint}
           onInProgressChange={setMatchDirty}
+          onSaveTeams={saveTeams}
         />
       </main>
 
