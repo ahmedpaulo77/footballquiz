@@ -13,6 +13,7 @@ const QUIZ_COLORS = {
   'top-three': { from: 'rgba(251,113,133,0.22)', to: 'rgba(190,18,60,0.08)' },
   lineups: { from: 'rgba(139,92,246,0.22)', to: 'rgba(34,211,238,0.08)' },
   cards: { from: 'rgba(251,146,60,0.22)', to: 'rgba(234,88,12,0.08)' },
+  bank: { from: 'rgba(56,189,248,0.22)', to: 'rgba(2,132,199,0.08)' },
 };
 
 export default function HomePage() {

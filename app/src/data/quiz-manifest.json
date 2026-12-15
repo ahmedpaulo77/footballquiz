@@ -47,5 +47,12 @@
     "title": { "ar": "الكروت", "en": "Cards" },
     "order": 7,
     "kind": "cards"
+  },
+  {
+    "id": "bank",
+    "emoji": "🏦",
+    "title": { "ar": "بنك", "en": "Bank" },
+    "order": 8,
+    "kind": "bank"
   }
 ]

@@ -62,8 +62,12 @@ describe('الألعاب (Quizzes)', () => {
           question.options.length === 4 &&
           Boolean(question.question);
         const hasPlayers = quiz.kind === 'top3' && question.players.length === 9;
+        const hasBank =
+          quiz.kind === 'bank' &&
+          Boolean(question.question) &&
+          Boolean(question.answer);
         expect(
-          hasClues || hasPath || hasRisk || hasOptions || hasPlayers,
+          hasClues || hasPath || hasRisk || hasOptions || hasPlayers || hasBank,
           `${quiz.id}/${question.id}`,
         ).toBe(true);
       }
@@ -179,6 +183,7 @@ describe('لعبة «ريسك»', () => {
       'top-three',
       'lineups',
       'cards',
+      'bank',
     ]);
   });
 
@@ -709,5 +714,52 @@ describe("لعبة «الكروت»", () => {
 
   it("مفيش كروت خليجي متعلمة في اللعبة", () => {
     for (const card of arQuiz.cards) expect(card.gulf).toBeUndefined();
+  });
+});
+
+describe("لعبة «بنك»", () => {
+  const arQuiz = getQuiz("bank", "ar");
+  const enQuiz = getQuiz("bank", "en");
+
+  it("kind=bank وترتيبها ٨", () => {
+    expect(arQuiz.kind).toBe("bank");
+    expect(arQuiz.order).toBe(8);
+    expect(QUIZZES[7].id).toBe("bank");
+  });
+
+  it("فيها ٩٨٨ سؤال بإجاباتهم", () => {
+    expect(arQuiz.questions).toHaveLength(988);
+    expect(enQuiz.questions).toHaveLength(988);
+
+    const ids = arQuiz.questions.map((question) => question.id);
+    expect(new Set(ids).size).toBe(988);
+  });
+
+  it("كل سؤال وإجابة موجودين بالعربي والإنجليزي", () => {
+    arQuiz.questions.forEach((question, index) => {
+      const english = enQuiz.questions[index];
+
+      expect(english.id, question.id).toBe(question.id);
+      expect(question.question, question.id).toMatch(ARABIC_LETTERS);
+      expect(question.answer, question.id).toMatch(ARABIC_LETTERS);
+      expect(english.question, question.id).toMatch(LATIN_LETTERS);
+      expect(english.answer, question.id).toMatch(LATIN_LETTERS);
+      expect(question.question.trim(), question.id).not.toBe("");
+      expect(question.answer.trim(), question.id).not.toBe("");
+      expect(english.question.trim(), question.id).not.toBe("");
+      expect(english.answer.trim(), question.id).not.toBe("");
+    });
+  });
+
+  it("مفيش سؤال متكرر نصًا في البنك", () => {
+    const arQuestions = new Set(
+      arQuiz.questions.map((question) => question.question.trim()),
+    );
+    const enQuestions = new Set(
+      enQuiz.questions.map((question) => question.question.trim()),
+    );
+
+    expect(arQuestions.size).toBe(988);
+    expect(enQuestions.size).toBe(988);
   });
 });

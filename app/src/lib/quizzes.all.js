@@ -9,9 +9,10 @@ import oneQuestion from '../data/quizzes/one-question.json';
 import topThree from '../data/quizzes/top-three.json';
 import lineups from '../data/quizzes/lineups.json';
 import cards from '../data/quizzes/cards.json';
+import bank from '../data/quizzes/bank.json';
 import { isLang, pickText, prepareQuiz } from './quizzes.js';
 
-const RAW_QUIZZES = [whoAmI, paths, risk, oneQuestion, topThree, lineups, cards];
+const RAW_QUIZZES = [whoAmI, paths, risk, oneQuestion, topThree, lineups, cards, bank];
 
 const localizedCache = new Map();
 

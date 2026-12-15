@@ -13,6 +13,7 @@ export const SITE_PAGES = [
   { href: './guide-top-three', ar: 'دليل توب 3', en: 'Top 3 guide' },
   { href: './guide-lineups', ar: 'دليل التشكيلات', en: 'Lineups guide' },
   { href: './guide-cards', ar: 'دليل الكروت', en: 'Cards guide' },
+  { href: './guide-bank', ar: 'دليل بنك', en: 'Bank guide' },
   { href: './about', ar: 'عن الموقع', en: 'About' },
   { href: './privacy', ar: 'سياسة الخصوصية', en: 'Privacy Policy' },
 ];
@@ -38,6 +39,7 @@ export const QUIZ_HREFS = {
   'top-three': './top-three',
   lineups: './lineups',
   cards: './cards',
+  bank: './bank',
 };
 
 export function quizHref(quizId) {

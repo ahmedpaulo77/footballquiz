@@ -28,7 +28,7 @@ describe('i18n', () => {
   });
 
   it('كل kind في tips موجود في النسختين', () => {
-    const kinds = ['clues', 'path', 'risk', 'points', 'top3', 'lineups', 'cards'];
+    const kinds = ['clues', 'path', 'risk', 'points', 'top3', 'lineups', 'cards', 'bank'];
     for (const kind of kinds) {
       expect(UI.ar.tips[kind], `ar.${kind}`).toBeTruthy();
       expect(UI.en.tips[kind], `en.${kind}`).toBeTruthy();

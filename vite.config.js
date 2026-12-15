@@ -32,6 +32,7 @@ export default defineConfig({
         'top-three': 'app/top-three.html',
         lineups: 'app/lineups.html',
         cards: 'app/cards.html',
+        bank: 'app/bank.html',
         // صفحات المحتوى النصي — مطلوبة لمراجعة AdSense والسيو
         guides: 'app/guides.html',
         'guide-who-am-i': 'app/guide-who-am-i.html',
@@ -41,6 +42,7 @@ export default defineConfig({
         'guide-top-three': 'app/guide-top-three.html',
         'guide-lineups': 'app/guide-lineups.html',
         'guide-cards': 'app/guide-cards.html',
+        'guide-bank': 'app/guide-bank.html',
         about: 'app/about.html',
         privacy: 'app/privacy.html',
       },

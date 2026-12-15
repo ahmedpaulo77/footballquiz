@@ -26,6 +26,7 @@ const QUIZ_PAGES = [
   'top-three',
   'lineups',
   'cards',
+  'bank',
 ];
 
 /**
