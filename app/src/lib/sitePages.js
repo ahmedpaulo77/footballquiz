@@ -22,7 +22,7 @@ export const SITE_PAGES = [
 
 /** رابط بورتفليو المطوّر — بيظهر في فوتر كل الصفحات. */
 export const DEVELOPER_PORTFOLIO = {
-  href: 'https://ahmedpaulo77.github.io/me/',
+  href: 'https://ahmedpaulo77.github.io/my-portfolio/#/',
   ar: 'بورتفليو المطوّر',
   en: 'Developer portfolio',
 };
