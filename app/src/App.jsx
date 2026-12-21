@@ -71,7 +71,7 @@ export default function App({ Game, rawQuiz }) {
     const root = document.documentElement;
     root.lang = lang;
     root.dir = ui.dir;
-    document.title = ui.brand;
+    document.title = `${quiz.title} — ${ui.brand}`;
     saveLang(lang);
   }, [lang, ui.brand, ui.dir, quiz.title]);
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#06050f" />
 
-    <title>الكويرة</title>
+    <title>من أنا؟ — لعبة تلميحات لاعب كورة | الكويرة</title>
     <meta name="description" content="لعبة من أنا؟ — تلميحات عن لاعب كورة، اعرفه قبل ما التلميحات تخلص. لعبة للحكم مع فريقين." />
     <meta name="keywords" content="من أنا, لعبة كورة, تخمين لاعب, تلميحات, الكويرة" />
     <meta name="robots" content="index, follow" />
@@ -29,9 +29,73 @@
     <meta name="twitter:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./content.css" />
   </head>
   <body>
     <div id="root"></div>
+    <section class="page-content" aria-labelledby="pc-title">
+      <h2 id="pc-title">من أنا؟ — لعبة تلميحات لاعب كورة</h2>
+      <p>
+        «من أنا؟» أسرع لعبة في الكويرة في التجهيز: الشاشة بتعرض مجموعة تلميحات مرتبة
+        عن لاعب كورة من غير ما تذكر اسمه، والفريقين بيدوّروا على الاسم من التلميحات.
+        لعبة استنتاج مش حفظ، ومناسبة لأي قعدة سواء اللي متابع الكورة كويس أو اللي
+        بيعرف الأسماء الكبيرة بس.
+      </p>
+
+      <h3>إزاي تلعب؟</h3>
+      <ol>
+        <li>افتح الصفحة واكتب اسمي الفريقين — هيفضلوا محفوظين لكل الألعاب.</li>
+        <li>اقرأ التلميحات بصوت عالي وواحد ورا التاني، من غير ما تستعجل.</li>
+        <li>سيب الفريقين يتناقشوا ويخمّنوا الاسم قبل ما تفتح بوكس الإجابة.</li>
+        <li>افتح الإجابة عشان تتأكد، وادّي النقطة للفريق اللي جاوب صح، وبعدها سؤال جديد.</li>
+      </ol>
+
+      <h3>نصايح للمقدّم</h3>
+      <ul>
+        <li>ابدأ بأول تلميحين بس، وسيب الباقي احتياطي لو محدش عرف.</li>
+        <li>متحرقش الإجابة — التلميحات مترتبة من الأصعب للأسهل عادةً.</li>
+        <li>لو السؤال مش مناسب للمجموعة، دوس «لاعب تاني» فورًا من غير ما تفتح الإجابة.</li>
+      </ul>
+
+      <h3>أسئلة شائعة</h3>
+      <div class="pc-faq">
+        <details>
+          <summary>كل التلميحات ظاهرة من الأول؟</summary>
+          <p>أيوه، اللعبة بتعرض كل التلميحات مرة واحدة، والمقدّم هو اللي يقرر يقرأها كلها أو يبدأ بأول كام تلميح.</p>
+        </details>
+        <details>
+          <summary>الإجابة ممكن تبان بالغلط؟</summary>
+          <p>لا، بوكس الإجابة مقفول افتراضيًا، وكل سؤال جديد بيبدأ مقفول من جديد لحد ما المقدّم يفتحه.</p>
+        </details>
+        <details>
+          <summary>ينفع ألعب لوحدي من غير فريقين؟</summary>
+          <p>ينفع، تقرأ التلميحات وتحاول تخمّن الاسم قبل ما تفتح الإجابة، لكن اللعبة معمولة أساسًا لمقدّم مع فريقين.</p>
+        </details>
+      </div>
+
+      <div class="pc-links">
+        <a href="./guide-who-am-i">دليل اللعبة الكامل</a>
+        <a href="./">كل الألعاب</a>
+        <a href="./articles">مقالات الكويرة</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل معنا</a>
+        <a href="./privacy">سياسة الخصوصية</a>
+      </div>
+
+      <section class="pc-en" lang="en" dir="ltr">
+        <h2>Who Am I? — football clue game</h2>
+        <p>
+          Who Am I? shows a set of numbered clues about a football player without
+          naming them, and two teams race to work out who it is. All clues are visible
+          from the start and the answer stays hidden in a box below the question, so
+          the host stays in control of pacing. It is quick to set up and works for
+          casual groups as well as football fans.
+        </p>
+        <p>
+          Read the full <a href="./guide-who-am-i">game guide</a>.
+        </p>
+      </section>
+    </section>
     <script type="module" src="./src/entries/main-who-am-i.jsx"></script>
   </body>
 </html>

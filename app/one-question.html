@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#06050f" />
 
-    <title>الكويرة</title>
+    <title>100 نقطة — لعبة توزيع النقاط على الإجابات | الكويرة</title>
     <meta name="description" content="لعبة 100 نقطة — وزّع الـ١٠ نقط على الإجابات الصح. لعبة كورة لفريقين." />
     <meta name="keywords" content="100 نقطة, لعبة كورة, توزيع نقاط, الكويرة" />
     <meta name="robots" content="index, follow" />
@@ -29,9 +29,73 @@
     <meta name="twitter:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./content.css" />
   </head>
   <body>
     <div id="root"></div>
+    <section class="page-content" aria-labelledby="pc-title">
+      <h2 id="pc-title">100 نقطة — لعبة توزيع النقاط على الإجابات</h2>
+      <p>
+        «100 نقطة» لعبة قرار مش لعبة سرعة. كل سؤال فيه ٤ اختيارات و١٠ نقط، وكل فريق
+        بيوزّع الـ١٠ نقط على الاختيارات اللي يشوفها صح. اللي يحط نقط على الإجابة الصح
+        بس هو اللي بياخدها، والباقي بيضيع. لعبة مناسبة للمجموعة اللي عايزة تختبر ثقتها
+        في إجابتها، مش مجرد مين يعرف أسرع.
+      </p>
+
+      <h3>إزاي تلعب؟</h3>
+      <ol>
+        <li>افتح الصفحة واكتب اسمي الفريقين.</li>
+        <li>الفريق الأول يوزّع الـ١٠ نقط على الاختيارات الأربعة، والتوزيع بيتخفي بعد ما يأكد.</li>
+        <li>الفريق التاني يوزّع برضه من غير ما يشوف توزيع الأول.</li>
+        <li>بعد التوزيعين، دوس «اكشف الإجابة»، وكل فريق ياخد النقط اللي حطها على الاختيار الصح بس.</li>
+      </ol>
+
+      <h3>نصايح للمقدّم</h3>
+      <ul>
+        <li>شجّع الفريقين يوزّعوا الـ١٠ نقط كلها — النقط المتبقية مش بتترحّل للسؤال اللي بعده.</li>
+        <li>متبيّنش توزيع الفريق الأول للتاني، عشان المنافسة تفضل عادلة.</li>
+        <li>اقرأ الاختيارات كلها بصوت عالي قبل ما تسيبهم يوزّعوا نقطهم.</li>
+      </ul>
+
+      <h3>أسئلة شائعة</h3>
+      <div class="pc-faq">
+        <details>
+          <summary>لازم أوزّع الـ١٠ نقط كلها؟</summary>
+          <p>الأفضل كده. كل فريق عنده ١٠ نقط في السؤال، والنقط اللي مش موزّعة بتضيع ومش بتترحّل لسؤال تاني.</p>
+        </details>
+        <details>
+          <summary>الفريق التاني بيشوف توزيع الأول؟</summary>
+          <p>لا، توزيع الفريق الأول بيتخفي لحد ما الفريق التاني يأكد توزيعه، وبعدين الاتنين بيتكشفوا مع الإجابة.</p>
+        </details>
+        <details>
+          <summary>لو تعادلوا بعد الأسئلة؟</summary>
+          <p>اللعبة بتفتح سؤال فاصل بنفس نظام التوزيع، ولو التعادل استمر بيتكرر سؤال فاصل تاني لحد ما النتيجة تتحسم.</p>
+        </details>
+      </div>
+
+      <div class="pc-links">
+        <a href="./guide-one-question">دليل اللعبة الكامل</a>
+        <a href="./">كل الألعاب</a>
+        <a href="./articles">مقالات الكويرة</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل معنا</a>
+        <a href="./privacy">سياسة الخصوصية</a>
+      </div>
+
+      <section class="pc-en" lang="en" dir="ltr">
+        <h2>100 Points — splitting points across answers</h2>
+        <p>
+          100 Points is a game of judgement rather than speed. Each question has four
+          options and 10 points, and every team spreads its 10 points across the
+          options it believes in. Only the points placed on the correct answer are
+          scored, so the risk profile of each split matters. A tie after 10 questions
+          opens a tie-breaker using the same system.
+        </p>
+        <p>
+          Read the full <a href="./guide-one-question">game guide</a>.
+        </p>
+      </section>
+    </section>
     <script type="module" src="./src/entries/main-one-question.jsx"></script>
   </body>
 </html>

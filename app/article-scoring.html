@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06050f" />
+
+    <title>نظام حساب النقاط وحل التعادل في الكويز</title>
+    <meta
+      name="description"
+      content="إزاي تحسب النقاط في كويز الكورة: نقاط الجولات، مكافآت السرعة، الأسئلة الفاصلة، وجدول بسيط تقدر تستخدمه على طول."
+    />
+    <meta
+      name="keywords"
+      content="حساب النقاط, حل التعادل, كويز كورة, سؤال فاصل, جدول النقاط"
+    />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="نظام حساب النقاط وحل التعادل في الكويز" />
+    <meta
+      property="og:description"
+      content="إزاي تحسب النقاط في كويز الكورة: نقاط الجولات، مكافآت السرعة، الأسئلة الفاصلة، وجدول بسيط تقدر تستخدمه على طول."
+    />
+    <meta property="og:locale" content="ar_EG" />
+    <meta property="og:site_name" content="الكويرة" />
+    <link rel="canonical" href="https://elkwayra.com/article-scoring" />
+    <meta property="og:url" content="https://elkwayra.com/article-scoring" />
+    <meta property="og:image" content="https://elkwayra.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="نظام حساب النقاط وحل التعادل في الكويز" />
+    <meta
+      name="twitter:description"
+      content="إزاي تحسب النقاط في كويز الكورة: نقاط الجولات، مكافآت السرعة، الأسئلة الفاصلة، وجدول بسيط تقدر تستخدمه على طول."
+    />
+    <meta name="twitter:image" content="https://elkwayra.com/og-image.jpg" />
+    <meta name="twitter:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./guides.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "نظام حساب النقاط وحل التعادل في الكويز",
+        "description": "شرح نظام حساب النقاط في ألعاب الكويرة وإزاي تضيف مكافآت السرعة وتحل التعادل.",
+        "inLanguage": "ar",
+        "author": { "@type": "Organization", "name": "الكويرة" },
+        "publisher": { "@type": "Organization", "name": "الكويرة" },
+        "dateModified": "2026-12-21"
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./"><span aria-hidden="true">⚽</span> الكويرة</a>
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="./">الرئيسية</a>
+        <a href="./guides">دليل الألعاب</a>
+        <a href="./articles" aria-current="page">المقالات</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل</a>
+        <a href="./privacy">الخصوصية</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <nav class="breadcrumb" aria-label="مسار التصفح">
+        <a href="./">الرئيسية</a>
+        <span aria-hidden="true">›</span>
+        <a href="./articles">المقالات</a>
+        <span aria-hidden="true">›</span>
+        <span>النقاط</span>
+      </nav>
+
+      <p class="kicker">🧮 النقاط</p>
+      <h1>نظام حساب النقاط وحل التعادل في الكويز</h1>
+      <p class="lead">
+        نظام النقاط هو خط الحكم بين لعب منظّم ولعب فوضوي. لو الحساب غامض، الجدل بيدخل في
+        كل جولة، والحماس بيتحوّل لخلاف على الأرقام. الخبر الحلو إن كل لعبة في الكويرة ليها
+        نظام نقاط واضح جاهز، وأنت كمان تقدر تضيف عليه قواعدك البسيطة — خصوصًا لما توصل
+        لتعادل. في المقال ده بنشرح نظام كل لعبة، وإزاي تبني جدول نقاط وتخلّص التعادل
+        بسرعة.
+      </p>
+
+      <article class="article-body">
+        <h2>ليه نظام النقاط لازم يبقى واضح من الأول؟</h2>
+        <p>
+          القاعدة الذهبية: اتفق على طريقة الحساب قبل ما الجولة الأولى تبدأ، مش في وسطها.
+          لما الفريقين يعرفوا بالظبط كام نقطة بيكسبوا من كل إجابة، بيقلّ التركيز على
+          الجدل ويزيد على اللعب. والنقطة بتتسجّل في وقتها قدام الكل، مش بعد نهاية الليلة
+          لما الذاكرة تبقى ضباب.
+        </p>
+        <p>
+          ميزة إضافية إن كل الألعاب في الكويرة بتشارك نفس السكور على نفس الجهاز. يعني لو
+          بدأتوا بـ<a href="./guide-who-am-i">من أنا؟</a> وبعدين انتقلتوا لـ
+          <a href="./guide-risk">ريسك</a>، النقط بتكمّل معاكم من غير ما تبدأوا من الصفر.
+          ده بيخليك تبني منافسة طويلة على الليلة كلها، مش مجرد جولة منفصلة.
+        </p>
+
+        <h2>نقاط كل لعبة في الكويرة</h2>
+        <p>
+          كل لعبة في <a href="./guides">دليل الألعاب</a> ليها منطق نقاط مختلف، لأن كل
+          واحدة بتمتحن مهارة مختلفة:
+        </p>
+        <ul>
+          <li><strong>من أنا؟ و<a href="./guide-paths">المسار</a>:</strong> نقطة واحدة لكل سؤال صح. بسيطة وسريعة، وبتنفع كإحماء بيحرّك النقط بسرعة.</li>
+          <li><strong><a href="./guide-one-question">100 نقطة</a>:</strong> كل فريق بيوزّع ١٠ نقط على الاختيارات الأربعة، وبياخد النقط اللي حطها على الإجابة الصح بس. مكسب أعلى بيقابل مخاطرة أعلى.</li>
+          <li><strong><a href="./guide-top-three">توب 3</a>:</strong> نقطة لكل اسم صح، ولو الفريق جاب التلاتة كاملين بياخد ٣ نقط بونص — يعني ٦ نقط في السؤال.</li>
+          <li><strong><a href="./guide-risk">ريسك</a>:</strong> نقطة الخلية حسب قيمتها (١٠ أو ٢٠ أو ٤٠ أو ٥٠)، وخلية «دبل ×2» بتضاعف القيمة. الإجابة الغلط نتيجتها صفر.</li>
+          <li><strong><a href="./guide-lineups">تشكيلات المباريات</a>:</strong> المقدّم يدّي النقط للفريق اللي عرف أسماء أكتر: ١٠ نقطة للماتش السهل، ٢٠ للمتوسط، ٣٠ للصعب.</li>
+          <li><strong><a href="./guide-bank">بنك</a>:</strong> الرصيد بيتضاعف مع كل إجابة صح متتالية (١ ← ٢ ← ٤ ← ٨…)، وقول «بنك» بيثبّت الرصيد قبل ما الفريق يخسره.</li>
+          <li><strong><a href="./guide-cards">الكروت</a>:</strong> مفيش نقط сбор — الفايز هو أول فريق يفضّي إيده من الكروت.</li>
+        </ul>
+
+        <h2>جدول نقاط بسيط تقدر تستخدمه على طول</h2>
+        <p>
+          لو حابب تسجّل النقط بخط يدك جنب شاشة اللعبة، الجدول ده كفاية. اطبعه أو ارسمه
+          على ورقة، وسجّل صف لكل جولة:
+        </p>
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>اللعبة</th>
+              <th>الوحدة</th>
+              <th>النقطة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>من أنا؟ / المسار</td>
+              <td>سؤال</td>
+              <td>١</td>
+            </tr>
+            <tr>
+              <td>100 نقطة</td>
+              <td>سؤال</td>
+              <td>من ٠ لـ١٠ (حسب التوزيع)</td>
+            </tr>
+            <tr>
+              <td>توب 3</td>
+              <td>سؤال</td>
+              <td>من ٠ لـ٦</td>
+            </tr>
+            <tr>
+              <td>ريسك</td>
+              <td>خلية</td>
+              <td>١٠ / ٢٠ / ٤٠ / ٥٠ (×2 للدبل)</td>
+            </tr>
+            <tr>
+              <td>تشكيلات المباريات</td>
+              <td>ماتش</td>
+              <td>١٠ / ٢٠ / ٣٠</td>
+            </tr>
+            <tr>
+              <td>بنك</td>
+              <td>جولة</td>
+              <td>رصيد متضاعف (حسب الإجابات الصح)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          الألعاب بتدير نقاطها بنفسها لما الفريق يختار إجابة صح، فمش لازم تحسب يدوي إلا
+          لو حابب تسجّل على ورقة كمرجع. المهم إن السكور يفضل ظاهر للاتنين.
+        </p>
+
+        <h2>مكافآت السرعة</h2>
+        <p>
+          بعض المجموعات بتحب تضيف مكافأة على السرعة عشان تزوّد الإثارة. الفكرة إن الفريق
+          اللي جاوب قبل الوقت بياخد نقطة إضافية، وده بيدّي إيقاع أسرع للجلسة. بس خد بالك:
+          مكافأة السرعة تنفع مع الألعاب السريعة، وممكن تضرّ في الألعاب اللي معمولة
+          للتفكير.
+        </p>
+        <ul>
+          <li><strong>نقطة إضافية للإجابة السريعة:</strong> مناسب في من أنا؟ والمسار.</li>
+          <li><strong>مكافأة الجولة النظيفة:</strong> فريق جاوب كل أسئلة الجولة صح ياخد نقطة إضافية.</li>
+          <li><strong>تجنّبها في ألعاب القرار:</strong> في <a href="./guide-one-question">100 نقطة</a> و<a href="./guide-top-three">توب 3</a> السرعة مش هي المهارة، فمكافآتها بتقلّل قيمة اللعبة.</li>
+          <li><strong>وحّد التطبيق:</strong> لو هتدّي مكافأة سرعة، طبّقها على الفريقين بنفس الشروط بالظبط.</li>
+        </ul>
+
+        <h2>الأسئلة الفاصلة</h2>
+        <p>
+          لما النتيجة تتعادل، محتاج طريقة سريعة ومحدّدة لحسم الفايز. ألعاب كاملة زي
+          <a href="./guide-one-question">100 نقطة</a> و<a href="./guide-top-three">توب 3</a>
+          فيها سؤال فاصل مدمج بيشتغل بنفس نظام اللعبة، فبتقدر تعتمد عليه مباشرة. أما لو
+          التعادل حصل في نهاية الليلة بين لعبتين مختلفين، فمحتاج سؤال فاصل من عندك:
+        </p>
+        <ol class="steps">
+          <li>اعلن إن فيه سؤال فاصل لحسم النتيجة، عشان الكل يعرف إنه مش سؤال عادي.</li>
+          <li>اختار سؤال واضح له إجابة واحدة مؤكدة — من غير غموض.</li>
+          <li>دوس السؤال على الفريقين بنفس الطريقة، من غير أفضلية لحد.</li>
+          <li>الفريق اللي جاوب صح الأول يكسب؛ ولو الاتنين غلط، كرّر بسؤال تاني.</li>
+        </ol>
+        <p>
+          في <a href="./guide-top-three">توب 3</a> تحديدًا، لو التعادل استمر، بيتكرر سؤال
+          فاصل لحد ما يتحدد الفايز. القاعدة العامة واحدة: خلّي الحسم مبني على معرفة حقيقية
+          مش على حظ.
+        </p>
+
+        <h2>حل التعادل بين الألعاب</h2>
+        <p>
+          لو ماشي على جلسة متعددة الألعاب والنقط تراكمية، التعادل في الآخر وارد. فيه
+          أكتر من طريقة عادلة للحسم، اختار واحدة بس من الأول:
+        </p>
+        <ul>
+          <li><strong>السؤال الفاصل المباشر:</strong> سؤال واحد محسوم ياخده الفريق اللي جاوب صح.</li>
+          <li><strong>سؤالان خاطفان:</strong> سؤالين سريعين من لعبة خفيفة، الأعلى فيهما يكسب.</li>
+          <li><strong>تعدّد الطرق:</strong> الفريق اللي جمع نقط في ألعاب أكتر يكسب عند التساوي — كسر للتعادل بالتنوع.</li>
+          <li><strong>إعادة الجولة:</strong> جولة مصغّرة من ٣ أسئلة بحسم التعادل، وده آخر حل لو فيه وقت.</li>
+        </ul>
+
+        <div class="note">
+          <span class="note-title">نصيحة للمقدّم</span>
+          <p>
+            اكتب طريقة كسر التعادل قبل الجلسة وقولها للفريقين، حتى لو معدّل حصول التعادل
+            قليل. لما القاعدة تكون معلنة من الأول، الفريق اللي بيخسر بالسؤال الفاصل
+            بيقتنع، ومحدش يحس إن النتيجة اتقررت بعد اللعب.
+          </p>
+        </div>
+
+        <h2>تسجيل النقاط من غير أخطاء</h2>
+        <p>
+          الخطأ في التسجيل بيسبب ظلم حقيقي، والظلم بيقتل المنافسة. خد بالك من النقاط دي:
+        </p>
+        <ul>
+          <li><strong>السكور قدام الكل:</strong> كل نقطة تتسجّل في وقتها والاتنين شايفين.</li>
+          <li><strong>زرار التراجع:</strong> استخدمه لو النقطة اتسجلت لفريق غلط، ورجّعها فورًا.</li>
+          <li><strong>ممنوع إعادة السؤال:</strong> لو سؤال استُهلك، خد قرار سريع وكمّل — إعادته تفتح باب الفوضى.</li>
+          <li><strong>نقطة واحدة لكل سؤال:</strong> في الألعاب اللي فيها إجابة واحدة صح (زي من أنا؟)، النقطة تتسجّل مرة واحدة بس.</li>
+        </ul>
+
+        <h2>أسئلة شائعة</h2>
+        <div class="faq">
+          <details>
+            <summary>هل النقط بتتراكم بين الألعاب؟</summary>
+            <p>
+              أيوه، النقط مشتركة بين كل ألعاب الكويرة وبتتحفظ على نفس الجهاز، فتقدر تبني
+              منافسة على الليلة كلها.
+            </p>
+          </details>
+          <details>
+            <summary>ينفع أضيف مكافأة سرعة؟</summary>
+            <p>
+              ينفع، بس الأنسب تكون في الألعاب السريعة زي من أنا؟ والمسار، وتتجنبها في
+              ألعاب القرار زي 100 نقطة وتوب 3. وطبّقها على الفريقين بنفس الشرط.
+            </p>
+          </details>
+          <details>
+            <summary>إزاي أحسم التعادل لو اللعبة مفيهاش سؤال فاصل؟</summary>
+            <p>
+              حدّد من الأول طريقة واحدة: سؤال فاصل مباشر، سؤالان خاطفان، أو كسر التعادل
+              بالتنوع. الأهم إن القاعدة تكون واضحة للفريقين قبل ما يحصل التعادل.
+            </p>
+          </details>
+          <details>
+            <summary>لو اتسجّلت نقطة لفريق غلط أعمل إيه؟</summary>
+            <p>
+              فيه زرار تراجع في الألعاب، استخدمه فورًا وارجّع النقطة للفريق الصح. وأعلن
+              التصحيح قدام الاتنين عشان محدش يشك في الحساب.
+            </p>
+          </details>
+        </div>
+
+        <div class="cta">
+          <p>القواعد واضحة؟ يلا نحسب ونلعب.</p>
+          <a class="cta-btn" href="./">ابدأ من الرئيسية</a>
+        </div>
+
+        <nav class="more-guides" aria-label="مقالات ودلائل">
+          <h2>اقرأ كمان</h2>
+          <div class="more-guides-links">
+            <a href="./article-quiz-night">🎙️ إزاي تعمل ليلة كويز ناجحة</a>
+            <a href="./article-timing">⏱️ إدارة وقت الجلسة</a>
+            <a href="./article-team-balance">⚖️ تقسيم فريقين متوازنين</a>
+            <a href="./guides">📚 دليل الألعاب</a>
+          </div>
+        </nav>
+
+        <section class="en" lang="en" dir="ltr">
+          <h2>Scoring and breaking ties</h2>
+          <p>
+            A clear scoring system keeps a session organised. Agree on how points are
+            counted before the first round, keep the score visible, and log each point as
+            it happens. In EL kwayra the score is shared across all games on the same
+            device, so you can build a competition across the whole night.
+          </p>
+          <h3>Points per game</h3>
+          <ul>
+            <li>Who Am I? / The Path — one point per correct question.</li>
+            <li>100 Points — split 10 points; only points on the correct option count.</li>
+            <li>Top 3 — one point per correct name, plus a three-point bonus for all three.</li>
+            <li>Risk — the cell value (10 / 20 / 40 / 50), doubled on the Double cell.</li>
+            <li>Match Lineups — 10 / 20 / 30 to the team that named more players.</li>
+            <li>Bank — a doubling pending balance that “Bank” locks in.</li>
+            <li>Cards — no points; first team to empty its hand wins.</li>
+          </ul>
+          <h3>Tie-breakers</h3>
+          <p>
+            Some games include a built-in tie-breaker, such as 100 Points and Top 3.
+            Across games, pick one rule in advance: a single sudden-death question, two
+            quick questions, most games won, or a short three-question replay. Add speed
+            bonuses only in quick games, and always apply them equally to both teams.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>الكويرة</strong> — ألعاب كورة عربية وإنجليزية للمقدّم مع فريقين.</p>
+      <nav class="footer-links" aria-label="روابط الموقع">
+        <a href="./">الرئيسية</a>
+        <a href="./guides">دليل الألعاب</a>
+        <a href="./articles">المقالات</a>
+        <a href="./guide-who-am-i">من أنا؟</a>
+        <a href="./guide-paths">المسار</a>
+        <a href="./guide-risk">ريسك</a>
+        <a href="./guide-one-question">100 نقطة</a>
+        <a href="./guide-top-three">توب 3</a>
+        <a href="./guide-lineups">تشكيلات المباريات</a>
+        <a href="./guide-cards">الكروت</a>
+        <a href="./guide-bank">بنك</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل</a>
+        <a href="./privacy">سياسة الخصوصية</a>
+      </nav>
+      <p class="footer-portfolio">
+        <a href="https://ahmedpaulo77.github.io/me/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true">
+            <path
+              d="M14 4h6v6M20 4l-8 8M18 14v4a2 2 0 01-2 2H6a2 2 0 01-2-2V8a2 2 0 012-2h4"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          بورتفليو المطوّر
+        </a>
+      </p>
+      <p class="footer-note">
+        بيانات نصية فقط — بدون صور لاعبين أو شعارات أندية. © ٢٠٢٦ الكويرة
+      </p>
+    </footer>
+  </body>
+</html>

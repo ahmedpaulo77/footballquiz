@@ -1,0 +1,182 @@
+/* ==========================================================================
+   محتوى نصي ثابت أسفل الصفحة الرئيسية وصفحات الألعاب.
+   الهدف: يكون فيه نص HTML حقيقي جوه الصفحة نفسها (مش معتمد على جافاسكريبت)،
+   عشان محركات البحث وزوار المراجعة يشوفوا محتوى مفيد دايمًا.
+   كل الأنماط محصورة تحت .page-content عشان متتعارضش مع ستايلات اللعبة.
+   ========================================================================== */
+
+.page-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 4px clamp(12px, 3vw, 28px) 58px;
+  font-size: 15.5px;
+  line-height: 1.95;
+  color: var(--text, #f4f1ff);
+  text-align: start;
+}
+
+.page-content *,
+.page-content *::before,
+.page-content *::after {
+  box-sizing: border-box;
+}
+
+.page-content h2 {
+  margin: 42px 0 14px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  font-size: clamp(19px, 3.2vw, 24px);
+  font-weight: 900;
+  line-height: 1.5;
+  color: var(--text, #f4f1ff);
+}
+
+.page-content h2:first-child {
+  margin-top: 16px;
+}
+
+.page-content h3 {
+  margin: 26px 0 10px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text, #f4f1ff);
+}
+
+.page-content p {
+  margin: 0 0 14px;
+}
+
+.page-content ul,
+.page-content ol {
+  margin: 0 0 18px;
+  padding-inline-start: 1.35em;
+}
+
+.page-content li {
+  margin-bottom: 8px;
+}
+
+.page-content li::marker {
+  color: var(--brand, #b9a2ff);
+  font-weight: 800;
+}
+
+.page-content strong {
+  font-weight: 800;
+}
+
+.page-content a {
+  color: var(--accent, #67e8f9);
+  text-underline-offset: 4px;
+}
+
+.page-content a:hover {
+  color: var(--brand, #b9a2ff);
+}
+
+/* الأسئلة الشائعة */
+.page-content .pc-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 6px 0 22px;
+}
+
+.page-content .pc-faq details {
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  border-radius: 14px;
+  background: var(--surface, rgba(255, 255, 255, 0.045));
+  overflow: hidden;
+}
+
+.page-content .pc-faq summary {
+  position: relative;
+  padding: 13px 16px;
+  padding-inline-end: 40px;
+  font-size: 14.5px;
+  font-weight: 800;
+  cursor: pointer;
+  list-style: none;
+}
+
+.page-content .pc-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.page-content .pc-faq summary::after {
+  content: '+';
+  position: absolute;
+  inset-inline-end: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 19px;
+  color: var(--brand, #b9a2ff);
+}
+
+.page-content .pc-faq details[open] summary::after {
+  content: '−';
+}
+
+.page-content .pc-faq details p {
+  margin: 0;
+  padding: 0 16px 15px;
+  font-size: 14.5px;
+  color: var(--muted, #a9a3c9);
+}
+
+/* روابط سريعة */
+.page-content .pc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 8px;
+}
+
+.page-content .pc-links a {
+  padding: 6px 12px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  border-radius: 999px;
+  background: var(--surface, rgba(255, 255, 255, 0.045));
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted, #a9a3c9);
+  text-decoration: none;
+}
+
+.page-content .pc-links a:hover {
+  color: var(--text, #f4f1ff);
+  border-color: var(--border-strong, rgba(255, 255, 255, 0.2));
+}
+
+/* النسخة الإنجليزية */
+.page-content .pc-en {
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px dashed var(--border-strong, rgba(255, 255, 255, 0.2));
+  text-align: left;
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--muted, #a9a3c9);
+}
+
+.page-content .pc-en h2 {
+  margin-top: 0;
+}
+
+.page-content .pc-en h2,
+.page-content .pc-en h3 {
+  color: var(--text, #f4f1ff);
+}
+
+.page-content .pc-en ul,
+.page-content .pc-en ol {
+  padding-inline-start: 1.3em;
+}
+
+@media (max-width: 560px) {
+  .page-content {
+    font-size: 15px;
+  }
+}

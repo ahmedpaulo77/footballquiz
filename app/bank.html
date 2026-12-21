@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#06050f" />
 
-    <title>الكويرة</title>
+    <title>بنك — لعبة مخاطرة ومضاعفة الرصيد | الكويرة</title>
     <meta name="description" content="لعبة بنك — ٦ جولات لفريقين، كل إجابة صح بتضاعف رصيدك المؤقت، و«بنك» بتثبّته في النتيجة. أسئلة كرة قدم عشوائية ومترجمة." />
     <meta name="keywords" content="بنك, لعبة بنك, لعبة كورة, الكويرة, bank, quiz" />
     <meta name="robots" content="index, follow" />
@@ -29,9 +29,73 @@
     <meta name="twitter:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./content.css" />
   </head>
   <body>
     <div id="root"></div>
+    <section class="page-content" aria-labelledby="pc-title">
+      <h2 id="pc-title">بنك — لعبة مخاطرة ومضاعفة الرصيد</h2>
+      <p>
+        «بنك» لعبة كورة لفريقين على نفس الجهاز، مبنية على مخاطرة محسوبة. المباراة ٦
+        جولات بالتبادل، وكل جولة ١٢ سؤال أو دقيقتين — أيهم يخلص الأول. كل إجابة صح
+        بتضاعف الرصيد المؤقت، والفريق لازم يقرر إمتى يقول «بنك» ويثبّت اللي جمعه قبل
+        ما يخسره.
+      </p>
+
+      <h3>إزاي تلعب؟</h3>
+      <ol>
+        <li>اختار الفريق اللي هيبدأ من شاشة البداية، وبعدها دوس «ابدأ الجولة».</li>
+        <li>المقدّم يقرأ السؤال والمؤقت شغّال، والفريق يقول إجابته.</li>
+        <li>سجّل «إجابة صحيحة» أو «إجابة غلط»، وبعد كل سؤال دوس «السؤال التالي» — المؤقت مش بيقف.</li>
+        <li>في أي لحظة قبل تسجيل الإجابة، لو الفريق قال «بنك» دوس الزر عشان تثبّت الرصيد، والجولة تكمّل.</li>
+      </ol>
+
+      <h3>نصايح للمقدّم</h3>
+      <ul>
+        <li>اقرأ القواعد على الفريقين قبل أول جولة، خصوصًا إن الغلط بيضيّع الرصيد المؤقت كله.</li>
+        <li>خلّي الفريقين يعلنوا «بنك» بصوت واضح قبل ما تسجّل الإجابة، مش بعدها.</li>
+        <li>راقب المؤقت: لو الوقت قرّب يخلص، نبه الفريق إن الرصيد المتبقي هيتحفظ تلقائي.</li>
+      </ul>
+
+      <h3>أسئلة شائعة</h3>
+      <div class="pc-faq">
+        <details>
+          <summary>كام جولة وكام سؤال؟</summary>
+          <p>٦ جولات بالتبادل بين الفريقين، وكل جولة ١٢ سؤال أو دقيقتين — يعني أقصى مدة لعب فعلية ١٢ دقيقة تقريبًا.</p>
+        </details>
+        <details>
+          <summary>الغلط بيخسّرّني اللي ثبّته؟</summary>
+          <p>لا، اللي اتثبّت بـ«بنك» محفوظ ومش بيتأثر. اللي بيضيع هو الرصيد المؤقت بس، والسلسلة بتبدأ من جديد.</p>
+        </details>
+        <details>
+          <summary>الأسئلة بتتكرر في نفس المباراة؟</summary>
+          <p>لا، اللعبة بتخلط الأسئلة كلها وتوزّع ٧٢ سؤال على الجولات الستة، فمفيش أي تكرار جوه المباراة الواحدة.</p>
+        </details>
+      </div>
+
+      <div class="pc-links">
+        <a href="./guide-bank">دليل اللعبة الكامل</a>
+        <a href="./">كل الألعاب</a>
+        <a href="./articles">مقالات الكويرة</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل معنا</a>
+        <a href="./privacy">سياسة الخصوصية</a>
+      </div>
+
+      <section class="pc-en" lang="en" dir="ltr">
+        <h2>Bank — a risk and balance-doubling game</h2>
+        <p>
+          Bank is a two-team football game played on one device. A match has six
+          alternating rounds, and each round is 12 questions or two minutes, whichever
+          ends first. Every correct answer doubles the pending balance, and a wrong
+          answer wipes it, so calling “Bank” at the right moment locks in progress and
+          restarts the streak.
+        </p>
+        <p>
+          Read the full <a href="./guide-bank">game guide</a>.
+        </p>
+      </section>
+    </section>
     <script type="module" src="./src/entries/main-bank.jsx"></script>
   </body>
 </html>

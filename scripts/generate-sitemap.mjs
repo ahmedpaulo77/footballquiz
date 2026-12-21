@@ -52,12 +52,24 @@ export function pageMeta(fileName) {
     return { group: 21, priority: '0.7', changefreq: 'monthly' };
   }
 
+  if (name === 'articles') {
+    return { group: 22, priority: '0.8', changefreq: 'monthly' };
+  }
+
+  if (name.startsWith('article-')) {
+    return { group: 23, priority: '0.7', changefreq: 'monthly' };
+  }
+
   if (name === 'about') {
     return { group: 30, priority: '0.5', changefreq: 'monthly' };
   }
 
   if (name === 'privacy') {
     return { group: 31, priority: '0.4', changefreq: 'yearly' };
+  }
+
+  if (name === 'contact') {
+    return { group: 32, priority: '0.5', changefreq: 'yearly' };
   }
 
   return { group: 40, priority: '0.6', changefreq: 'monthly' };

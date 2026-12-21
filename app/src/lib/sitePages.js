@@ -6,6 +6,7 @@
 export const SITE_PAGES = [
   { href: './', ar: 'الرئيسية', en: 'Home' },
   { href: './guides', ar: 'دليل الألعاب', en: 'Game guides' },
+  { href: './articles', ar: 'المقالات', en: 'Articles' },
   { href: './guide-who-am-i', ar: 'دليل من أنا؟', en: 'Who Am I? guide' },
   { href: './guide-paths', ar: 'دليل المسار', en: 'The Path guide' },
   { href: './guide-risk', ar: 'دليل ريسك', en: 'Risk guide' },
@@ -15,6 +16,7 @@ export const SITE_PAGES = [
   { href: './guide-cards', ar: 'دليل الكروت', en: 'Cards guide' },
   { href: './guide-bank', ar: 'دليل بنك', en: 'Bank guide' },
   { href: './about', ar: 'عن الموقع', en: 'About' },
+  { href: './contact', ar: 'تواصل معنا', en: 'Contact' },
   { href: './privacy', ar: 'سياسة الخصوصية', en: 'Privacy Policy' },
 ];
 

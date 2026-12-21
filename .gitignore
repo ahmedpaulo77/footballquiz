@@ -10,3 +10,4 @@ dist-ssr
 .tmp
 coverage
 npm-debug.log*
+.trae-html-share-packages

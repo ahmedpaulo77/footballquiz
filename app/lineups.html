@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#06050f" />
 
-    <title>الكويرة</title>
+    <title>تشكيلات المباريات — خمّن تشكيل النهائيات | الكويرة</title>
     <meta name="description" content="لعبة تشكيلات المباريات — خمّن لاعبي المباريات المشهورة. نهائيات وكلاسيكيات الكورة." />
     <meta name="keywords" content="تشكيلات, مباريات مشهورة, نهائيات, لعبة كورة, الكويرة, lineups" />
     <meta name="robots" content="index, follow" />
@@ -29,9 +29,74 @@
     <meta name="twitter:image:alt" content="الكويرة — ألعاب كورة تفاعلية بالعربي" />
 
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./content.css" />
   </head>
   <body>
     <div id="root"></div>
+    <section class="page-content" aria-labelledby="pc-title">
+      <h2 id="pc-title">تشكيلات المباريات — خمّن تشكيل النهائيات</h2>
+      <p>
+        «تشكيلات المباريات» مكتبة كروت لمباريات مشهورة — نهائيات وكلاسيكيات. كل كارت
+        بيعرض الفريقين والسنة والنتيجة، ودوس عليه تشوف الـ١١ لاعب اللي بدأوا فعليًا في
+        كل فريق. اللعبة استعراض بقيادة المقدّم، مناسبة للمجموعات اللي بتحب التفاصيل
+        وتاريخ الكورة.
+      </p>
+
+      <h3>إزاي تلعب؟</h3>
+      <ol>
+        <li>افتح الصفحة واختار فلتر الصعوبة (سهل / متوسط / صعب) أو دوس «ماتش عشوائي».</li>
+        <li>اعرض الكارت وسيب الفريقين يخمّنوا التشكيل الأساسي للفريقين.</li>
+        <li>دوس على الكارت عشان تفتح الـ١١ لاعب لكل فريق، مقسّمين حراسة ودفاع ووسط وهجوم.</li>
+        <li>ادّي نقاط السؤال للفريق اللي قال أسماء أكتر، وفيه زرار تراجع لو حصل خطأ.</li>
+      </ol>
+
+      <h3>نصايح للمقدّم</h3>
+      <ul>
+        <li>ابدأ بفلتر «سهل» لو المجموعة مش متابعة، واطلع للمتوسط والصعب بعد كده.</li>
+        <li>اقرأ الفريقين والسنة والنتيجة قبل ما تسأل عن التشكيل — السياق بيفرق كتير.</li>
+        <li>ركّز على المراكز: مين كان الحرّاس؟ مين كان قلب الدفاع؟ التفاصيل دي بتفصل الفريقين.</li>
+      </ul>
+
+      <h3>أسئلة شائعة</h3>
+      <div class="pc-faq">
+        <details>
+          <summary>فيه بدلاء جوه التشكيل؟</summary>
+          <p>لا، اللعبة بتعرض التشكيلة الأساسية بس: ١١ لاعب لكل فريق من غير دكة ولا بدلاء.</p>
+        </details>
+        <details>
+          <summary>نقاط السؤال بتتحسب إزاي؟</summary>
+          <p>الحكم يدّي النقط للفريق اللي قال أسماء أكتر: ١٠ نقط للماتش السهل، ٢٠ للمتوسط، و٣٠ للصعب.</p>
+        </details>
+        <details>
+          <summary>التشكيلات مؤكدة؟</summary>
+          <p>أيوه، كل تشكيل متأكد من مصدره ومربوط بصفحة الماتش جوه الكارت، وكل الأسماء نصية من غير صور.</p>
+        </details>
+      </div>
+
+      <div class="pc-links">
+        <a href="./guide-lineups">دليل اللعبة الكامل</a>
+        <a href="./">كل الألعاب</a>
+        <a href="./articles">مقالات الكويرة</a>
+        <a href="./about">عن الموقع</a>
+        <a href="./contact">تواصل معنا</a>
+        <a href="./privacy">سياسة الخصوصية</a>
+      </div>
+
+      <section class="pc-en" lang="en" dir="ltr">
+        <h2>Match Lineups — guess the starting elevens</h2>
+        <p>
+          Match Lineups is a library of famous match cards — finals and classics. Each
+          card shows both teams, the year and the result, and tapping it opens the
+          starting eleven for each side, grouped by position with no substitutes. The
+          question is worth 10 points on easy, 20 on medium and 30 on hard, and the
+          host decides which team named more players. It suits groups who enjoy
+          details and football history.
+        </p>
+        <p>
+          Read the full <a href="./guide-lineups">game guide</a>.
+        </p>
+      </section>
+    </section>
     <script type="module" src="./src/entries/main-lineups.jsx"></script>
   </body>
 </html>
