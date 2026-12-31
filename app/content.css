@@ -126,6 +126,45 @@
   color: var(--muted, #a9a3c9);
 }
 
+/* أمثلة حقيقية من أسئلة اللعبة — نص HTML ظاهر للزائر وللمحرك */
+.page-content .pc-samples {
+  display: grid;
+  gap: 10px;
+  margin: 6px 0 22px;
+}
+
+.page-content .pc-sample {
+  padding: 12px 15px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  border-inline-start: 3px solid var(--brand, #b9a2ff);
+  border-radius: 12px;
+  background: var(--surface, rgba(255, 255, 255, 0.045));
+}
+
+.page-content .pc-sample p {
+  margin: 0 0 6px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.page-content .pc-sample p:last-child {
+  margin-bottom: 0;
+}
+
+.page-content .pc-sample .pc-sample-q {
+  font-weight: 700;
+}
+
+.page-content .pc-sample .pc-sample-a {
+  color: var(--muted, #a9a3c9);
+  font-size: 13.5px;
+}
+
+.page-content .pc-sample .pc-sample-a strong {
+  color: var(--accent, #67e8f9);
+  font-weight: 800;
+}
+
 /* روابط سريعة */
 .page-content .pc-links {
   display: flex;

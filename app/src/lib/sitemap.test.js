@@ -66,9 +66,26 @@ describe('السايت ماب (Sitemap)', () => {
     }
   });
 
+  it('صفحة 404 موجودة، ممنوعة من الفهرسة، ومش في السايتماب', async () => {
+    const html = await readFile(path.join(appDir, 'public', '404.html'), 'utf8');
+    const urls = await sitemapUrls();
+
+    expect(html).toMatch(/name="robots" content="noindex/);
+    expect(urls.some((url) => url.endsWith('/404'))).toBe(false);
+  });
+
+  it('صفحات الشروط وإخلاء المسؤولية في السايتماب بأولوية منخفضة', () => {
+    expect(pageMeta('terms.html').priority).toBe('0.4');
+    expect(pageMeta('disclaimer.html').priority).toBe('0.4');
+  });
+
   it('الرئيسية أعلى priority والألعاب قبل الأدلة', () => {
     expect(pageMeta('index.html').priority).toBe('1.0');
     expect(pageMeta('risk.html').priority).toBe('0.8');
+    expect(pageMeta('questions.html').priority).toBe('0.9');
+    expect(pageMeta('questions-bank-3.html').priority).toBe('0.7');
+    expect(pageMeta('players-cards.html').priority).toBe('0.7');
+    expect(pageMeta('lineups-matches-2.html').priority).toBe('0.7');
     expect(pageMeta('guides.html').priority).toBe('0.9');
     expect(pageMeta('guide-risk.html').priority).toBe('0.7');
     expect(pageMeta('privacy.html').priority).toBe('0.4');

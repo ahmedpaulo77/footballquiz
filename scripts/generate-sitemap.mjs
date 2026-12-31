@@ -52,6 +52,19 @@ export function pageMeta(fileName) {
     return { group: 21, priority: '0.7', changefreq: 'monthly' };
   }
 
+  // بنك الأسئلة: الصفحة الرئيسية للقسم أعلى من صفحات الأجزاء
+  if (name === 'questions') {
+    return { group: 15, priority: '0.9', changefreq: 'weekly' };
+  }
+
+  if (
+    name.startsWith('questions-') ||
+    name === 'players-cards' ||
+    name.startsWith('lineups-matches')
+  ) {
+    return { group: 16, priority: '0.7', changefreq: 'monthly' };
+  }
+
   if (name === 'articles') {
     return { group: 22, priority: '0.8', changefreq: 'monthly' };
   }
@@ -65,6 +78,10 @@ export function pageMeta(fileName) {
   }
 
   if (name === 'privacy') {
+    return { group: 31, priority: '0.4', changefreq: 'yearly' };
+  }
+
+  if (name === 'terms' || name === 'disclaimer') {
     return { group: 31, priority: '0.4', changefreq: 'yearly' };
   }
 

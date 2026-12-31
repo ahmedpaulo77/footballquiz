@@ -6,6 +6,7 @@
 export const SITE_PAGES = [
   { href: './', ar: 'الرئيسية', en: 'Home' },
   { href: './guides', ar: 'دليل الألعاب', en: 'Game guides' },
+  { href: './questions', ar: 'بنك الأسئلة', en: 'Question bank' },
   { href: './articles', ar: 'المقالات', en: 'Articles' },
   { href: './guide-who-am-i', ar: 'دليل من أنا؟', en: 'Who Am I? guide' },
   { href: './guide-paths', ar: 'دليل المسار', en: 'The Path guide' },
@@ -18,6 +19,8 @@ export const SITE_PAGES = [
   { href: './about', ar: 'عن الموقع', en: 'About' },
   { href: './contact', ar: 'تواصل معنا', en: 'Contact' },
   { href: './privacy', ar: 'سياسة الخصوصية', en: 'Privacy Policy' },
+  { href: './terms', ar: 'الشروط والأحكام', en: 'Terms & Conditions' },
+  { href: './disclaimer', ar: 'إخلاء المسؤولية', en: 'Disclaimer' },
 ];
 
 /** رابط بورتفليو المطوّر — بيظهر في فوتر كل الصفحات. */
