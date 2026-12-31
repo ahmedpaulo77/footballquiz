@@ -23,7 +23,8 @@
   box-sizing: border-box;
 }
 
-.page-content h2 {
+.page-content h2,
+.page-content h1 {
   margin: 42px 0 14px;
   padding-bottom: 9px;
   border-bottom: 1px solid var(--border, rgba(255, 255, 255, 0.1));
@@ -33,7 +34,8 @@
   color: var(--text, #f4f1ff);
 }
 
-.page-content h2:first-child {
+.page-content h2:first-child,
+.page-content h1:first-child {
   margin-top: 16px;
 }
 
